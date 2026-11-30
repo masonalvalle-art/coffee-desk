@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T01:36:26.828Z",
+  "generatedAt": "2026-11-30T18:00:02.582Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCZ26",
         "label": "Dec 2026",
-        "close": 280.85,
-        "volume": 1
+        "close": 276.95,
+        "volume": 8
       },
       "rolled": true,
       "mostActive": "KCH27",
@@ -35,66 +35,58 @@
         {
           "code": "KCZ26",
           "label": "Dec 2026",
-          "close": 280.85,
-          "volume": 1
+          "close": 276.95,
+          "volume": 8
         },
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 275.55,
-          "volume": 17633
+          "close": 267.65,
+          "volume": 14079
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 268.85,
-          "volume": 9027
+          "close": 261.95,
+          "volume": 6530
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 263.7,
-          "volume": 3065
+          "close": 257.3,
+          "volume": 2031
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 259.15,
-          "volume": 1351
+          "close": 253.45,
+          "volume": 1100
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 253.5,
-          "volume": 438
+          "close": 248.5,
+          "volume": 354
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 248.8,
-          "volume": 77
+          "close": 244.1,
+          "volume": 99
         }
       ],
       "quote": {
-        "last": 275.55,
-        "open": 260,
-        "high": 281.45001220703125,
-        "low": 273.54998779296875,
-        "previousClose": 270,
-        "change": 5.55,
-        "changePct": 2.056,
-        "volume": 17632,
-        "asOf": "2026-11-27T18:29:56.000Z"
+        "last": 267.1,
+        "open": 275.54998779296875,
+        "high": 279.04998779296875,
+        "low": 267.04998779296875,
+        "previousClose": 275.54998779296875,
+        "change": -8.45,
+        "changePct": -3.067,
+        "volume": 13935,
+        "asOf": "2026-11-30T17:39:53.000Z"
       },
       "bars": [
-        {
-          "date": "2025-08-21",
-          "open": 301.3999938964844,
-          "high": 304.3500061035156,
-          "low": 297.5,
-          "close": 303.70001220703125,
-          "volume": 1074
-        },
         {
           "date": "2025-08-22",
           "open": 300.95001220703125,
@@ -2641,18 +2633,26 @@
         },
         {
           "date": "2026-11-27",
-          "open": 260,
+          "open": 274.20001220703125,
           "high": 281.45001220703125,
           "low": 273.54998779296875,
           "close": 275.54998779296875,
-          "volume": 17632
+          "volume": 21296
+        },
+        {
+          "date": "2026-11-30",
+          "open": 275.54998779296875,
+          "high": 279.04998779296875,
+          "low": 267.04998779296875,
+          "close": 267.1000061035156,
+          "volume": 13935
         }
       ],
       "crossCheck": {
-        "tradingView": 275.55,
-        "yahoo": 275.55,
-        "diff": 0,
-        "diffPct": 0,
+        "tradingView": 267.65,
+        "yahoo": 267.1,
+        "diff": 0.55,
+        "diffPct": 0.206,
         "agree": true
       },
       "sources": [
@@ -2669,16 +2669,16 @@
       ],
       "technicals": {
         "observations": 502,
-        "sma20": 272.0874969482422,
-        "sma50": 278.73799987792967,
-        "sma200": 276.44874969482424,
-        "rsi14": 50.45031416318182,
+        "sma20": 271.60249786376954,
+        "sma50": 278.64099975585935,
+        "sma200": 276.3712496948242,
+        "rsi14": 43.72720608370918,
         "macd": {
-          "line": -2.9506685069517857,
-          "signal": -3.251509479094502,
-          "histogram": 0.3008409721427161
+          "line": -3.1155914337484774,
+          "signal": -3.224325870025297,
+          "histogram": 0.10873443627681967
         },
-        "atr14": 9.148515456728935,
+        "atr14": 9.35219292410544,
         "donchian20": {
           "high": 285.29998779296875,
           "low": 258.6499938964844,
@@ -2687,30 +2687,30 @@
         "levels": {
           "support": [
             {
-              "price": 270,
-              "date": "2026-02-06"
-            },
-            {
-              "price": 268.20001220703125,
-              "date": "2025-04-07"
-            },
-            {
               "price": 262.6000061035156,
               "date": "2026-09-23"
+            },
+            {
+              "price": 262.1499938964844,
+              "date": "2026-11-11"
+            },
+            {
+              "price": 261.1000061035156,
+              "date": "2026-03-16"
             }
           ],
           "resistance": [
             {
-              "price": 280.8500061035156,
-              "date": "2026-03-26"
+              "price": 268.6000061035156,
+              "date": "2025-07-16"
             },
             {
-              "price": 281.6000061035156,
-              "date": "2026-03-09"
+              "price": 272.6499938964844,
+              "date": "2026-04-15"
             },
             {
-              "price": 282.04998779296875,
-              "date": "2026-04-24"
+              "price": 275.04998779296875,
+              "date": "2026-05-05"
             }
           ]
         },
@@ -2726,22 +2726,18 @@
     }
   },
   "fx": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "pairs": {
       "GBPUSD": {
         "pair": "GBP/USD",
-        "rate": 1.3122,
-        "previous": 1.3104,
+        "rate": 1.3048,
+        "previous": 1.3122,
         "dp": 4,
         "note": "Sterling stronger means a dollar-priced contract costs a UK buyer less.",
-        "change": 0.0018,
-        "changePct": 0.137,
-        "change1m": -1.46,
+        "change": -0.0074,
+        "changePct": -0.564,
+        "change1m": -2.62,
         "history": [
-          {
-            "date": "2026-09-07",
-            "rate": 1.3531
-          },
           {
             "date": "2026-09-08",
             "rate": 1.3546
@@ -2977,23 +2973,23 @@
           {
             "date": "2026-11-27",
             "rate": 1.3122
+          },
+          {
+            "date": "2026-11-30",
+            "rate": 1.3048
           }
         ]
       },
       "USDBRL": {
         "pair": "USD/BRL",
-        "rate": 5.4984,
-        "previous": 5.7651,
+        "rate": 5.5593,
+        "previous": 5.4984,
         "dp": 4,
         "note": "A weaker real encourages Brazilian producer selling.",
-        "change": -0.2667,
-        "changePct": -4.626,
-        "change1m": 2.74,
+        "change": 0.0609,
+        "changePct": 1.108,
+        "change1m": 2.33,
         "history": [
-          {
-            "date": "2026-09-07",
-            "rate": 5.1261
-          },
           {
             "date": "2026-09-08",
             "rate": 5.1111
@@ -3229,14 +3225,18 @@
           {
             "date": "2026-11-27",
             "rate": 5.4984
+          },
+          {
+            "date": "2026-11-30",
+            "rate": 5.5593
           }
         ]
       }
     },
     "ptax": {
-      "buy": 5.5424,
-      "sell": 5.543,
-      "quotedAt": "2026-11-27 13:21:50.538969"
+      "buy": 5.5495,
+      "sell": 5.5501,
+      "quotedAt": "2026-11-30 13:07:36.316876"
     },
     "sources": [
       {
@@ -3251,35 +3251,367 @@
       }
     ]
   },
-  "weather": null,
+  "weather": {
+    "fetchedAt": "2026-11-30T17:59:59.471Z",
+    "thresholds": {
+      "frostC": 4,
+      "heavyRainMm": 50,
+      "dryMm": 5
+    },
+    "countryOrder": [
+      "Brazil",
+      "Vietnam",
+      "Colombia",
+      "Indonesia",
+      "Ethiopia",
+      "Honduras",
+      "Peru"
+    ],
+    "conditionMethod": "The condition icon reads the last three observed days: 30 mm of rain in total, 20 mm in any one day, or a heavy-rain code is very wet; 5 mm is wet; 60% mean cloud cover is cloudy; anything else is clear.",
+    "regions": [
+      {
+        "key": "sul-de-minas",
+        "name": "Sul de Minas",
+        "country": "Brazil",
+        "species": "Arabica",
+        "lat": -21.55,
+        "lon": -45.43,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 27.6,
+          "tMin": 19.3,
+          "rain": 9.9,
+          "code": 80,
+          "cloud": 80,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 128.5,
+        "rainForecast7": 132.2,
+        "minForecast7": 17.3,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "132 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
+      },
+      {
+        "key": "cerrado",
+        "name": "Cerrado Mineiro",
+        "country": "Brazil",
+        "species": "Arabica",
+        "lat": -18.94,
+        "lon": -46.99,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 28.5,
+          "tMin": 20.1,
+          "rain": 4.9,
+          "code": 95,
+          "cloud": 82,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 116.3,
+        "rainForecast7": 38.3,
+        "minForecast7": 19.2,
+        "alerts": []
+      },
+      {
+        "key": "espirito-santo",
+        "name": "Espírito Santo",
+        "country": "Brazil",
+        "species": "Robusta",
+        "lat": -19.39,
+        "lon": -40.07,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 33.3,
+          "tMin": 24,
+          "rain": 0,
+          "code": 3,
+          "cloud": 82,
+          "observed": true
+        },
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 114.2,
+        "rainForecast7": 14.9,
+        "minForecast7": 23,
+        "alerts": []
+      },
+      {
+        "key": "dak-lak",
+        "name": "Dak Lak",
+        "country": "Vietnam",
+        "species": "Robusta",
+        "lat": 12.68,
+        "lon": 108.05,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 26.9,
+          "tMin": 21.8,
+          "rain": 12.8,
+          "code": 81,
+          "cloud": 89,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 53.8,
+        "rainForecast7": 23.1,
+        "minForecast7": 22.1,
+        "alerts": []
+      },
+      {
+        "key": "lam-dong",
+        "name": "Lam Dong",
+        "country": "Vietnam",
+        "species": "Robusta",
+        "lat": 11.55,
+        "lon": 107.81,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 26.8,
+          "tMin": 19.5,
+          "rain": 0.5,
+          "code": 51,
+          "cloud": 78,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 38.5,
+        "rainForecast7": 39.2,
+        "minForecast7": 18,
+        "alerts": []
+      },
+      {
+        "key": "huila",
+        "name": "Huila",
+        "country": "Colombia",
+        "species": "Arabica",
+        "lat": 1.85,
+        "lon": -76.05,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 27.1,
+          "tMin": 18,
+          "rain": 7.7,
+          "code": 81,
+          "cloud": 88,
+          "observed": true
+        },
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 52.3,
+        "rainForecast7": 72.1,
+        "minForecast7": 18,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "72 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
+      },
+      {
+        "key": "antioquia",
+        "name": "Antioquia",
+        "country": "Colombia",
+        "species": "Arabica",
+        "lat": 6.25,
+        "lon": -75.56,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 29.4,
+          "tMin": 17.9,
+          "rain": 0,
+          "code": 45,
+          "cloud": 74,
+          "observed": true
+        },
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
+        "rain14": 40.7,
+        "rainForecast7": 86.1,
+        "minForecast7": 16.5,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "86 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
+      },
+      {
+        "key": "gayo",
+        "name": "Gayo Highlands",
+        "country": "Indonesia",
+        "species": "Arabica",
+        "lat": 4.63,
+        "lon": 96.85,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 23.2,
+          "tMin": 18,
+          "rain": 17.4,
+          "code": 81,
+          "cloud": 97,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 197.1,
+        "rainForecast7": 70.2,
+        "minForecast7": 16.6,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "70 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
+      },
+      {
+        "key": "lampung",
+        "name": "Lampung",
+        "country": "Indonesia",
+        "species": "Robusta",
+        "lat": -5.45,
+        "lon": 105.27,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 31.2,
+          "tMin": 25.8,
+          "rain": 4.2,
+          "code": 80,
+          "cloud": 99,
+          "observed": true
+        },
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 71.6,
+        "rainForecast7": 37.5,
+        "minForecast7": 25,
+        "alerts": []
+      },
+      {
+        "key": "jimma",
+        "name": "Jimma",
+        "country": "Ethiopia",
+        "species": "Arabica",
+        "lat": 7.67,
+        "lon": 36.83,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 24.4,
+          "tMin": 13.3,
+          "rain": 0.9,
+          "code": 51,
+          "cloud": 28,
+          "observed": true
+        },
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
+        "rain14": 5.9,
+        "rainForecast7": 25.2,
+        "minForecast7": 13.1,
+        "alerts": []
+      },
+      {
+        "key": "marcala",
+        "name": "Marcala",
+        "country": "Honduras",
+        "species": "Arabica",
+        "lat": 14.16,
+        "lon": -88.02,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 28.6,
+          "tMin": 15.3,
+          "rain": 0,
+          "code": 45,
+          "cloud": 59,
+          "observed": true
+        },
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 26,
+        "rainForecast7": 8.2,
+        "minForecast7": 14.4,
+        "alerts": []
+      },
+      {
+        "key": "chanchamayo",
+        "name": "Chanchamayo",
+        "country": "Peru",
+        "species": "Arabica",
+        "lat": -11.05,
+        "lon": -75.33,
+        "current": {
+          "date": "2026-11-29",
+          "tMax": 30.7,
+          "tMin": 20.8,
+          "rain": 11.9,
+          "code": 81,
+          "cloud": 89,
+          "observed": true
+        },
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 73.8,
+        "rainForecast7": 83.7,
+        "minForecast7": 20.6,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "84 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Open-Meteo forecast API",
+        "url": "https://open-meteo.com/",
+        "role": "observed + forecast temperature, precipitation and weather code"
+      }
+    ]
+  },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-11-28T01:35:55.482Z",
+      "fetchedAt": "2026-11-30T18:00:01.382Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Brazil pushes back on Macron calling its meat 'doped'",
-          "summary": "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products.",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Brazil legend Neymar passes 500 career goals",
+          "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "Brazil",
-          "published": "Fri, 27 Nov 2026 15:54:15 GMT"
+          "published": "Mon, 30 Nov 2026 08:07:46 GMT"
         },
         {
-          "title": "Heavy rain at peak tide leaves Ho Chi Minh City roads under half a meter of water",
-          "summary": "An hour of rain at peak tide left many streets in Ho Chi Minh City under half a meter of water, disrupting traffic on Friday night.",
-          "url": "https://e.vnexpress.net/photo/environment/heavy-rain-at-peak-tide-leaves-ho-chi-minh-city-roads-under-half-a-meter-of-water-5149825.html",
+          "title": "Gold prices dip",
+          "summary": "Vietnam's gold prices declined on Monday afternoon as the metal headed for its third monthly loss on global markets.",
+          "url": "https://e.vnexpress.net/news/business/markets/gold-prices-dip-5150600.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Sat, 28 Nov 2026 02:22:43 +0700"
+          "published": "Mon, 30 Nov 2026 17:13:47 +0700"
         },
         {
-          "title": "Indonesia confiscates nearly 40 kg of gold in money laundering case tied to ‘nickel king’",
-          "summary": "Indonesian investigators have named “nickel king” Arif Kurniawan a suspect in a money laundering scheme and seized 37.8 kilograms of gold among assets linked to the case.",
-          "url": "https://e.vnexpress.net/news/business/economy/indonesia-confiscates-nearly-40-kg-of-gold-in-money-laundering-case-tied-to-nickel-king-5149238.html",
-          "publisher": "VnExpress International",
+          "title": "Why is anyone running in Jakarta’s toxic air?",
+          "summary": "Fires that raged across Indonesia have created an environmental and public health crisis",
+          "url": "https://www.ft.com/content/4cbda306-d44b-4954-915f-e1bd10cee145?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "Indonesia",
-          "published": "Fri, 27 Nov 2026 06:45:36 +0700"
+          "published": "Mon, 30 Nov 2026 12:14:44 GMT"
         },
         {
           "title": "All hostages rescued after Colombian security forces storm supermarket, police say",
@@ -3290,20 +3622,20 @@
           "published": "Wed, 25 Nov 2026 20:20:23 GMT"
         },
         {
-          "title": "Francesca Albanese seeks apology from Costa Rica after entry ban",
-          "summary": "UN Special Rapporteur Francesca Albanese accuses Costa Rican authorities of defamation after being denied entry.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/francesca-albanese-seeks-apology-from-costa-rica-after-entry-ban?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Guatemala sacks 144 police officers over security concerns",
+          "summary": "Guatemala has been restructuring the force in the wake of the murder of a former anti-corruption prosecutor.",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "South & Central America",
-          "published": "Sat, 28 Nov 2026 00:12:20 +0000"
+          "published": "Mon, 30 Nov 2026 14:51:15 GMT"
         },
         {
-          "title": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
-          "summary": "Paul Mackenzie, already serving 200 years, is the founder and pastor of the Good News International Church.",
-          "url": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+          "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive…",
+          "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+          "publisher": "The Guardian",
           "region": "East Africa",
-          "published": "Fri, 27 Nov 2026 22:33:17 +0000"
+          "published": "Mon, 30 Nov 2026 05:00:30 GMT"
         },
         {
           "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
@@ -3314,44 +3646,44 @@
           "published": "Thu, 26 Nov 2026 12:00:22 GMT"
         },
         {
-          "title": "Gold prices extend gains to hit one-week high",
-          "summary": "Vietnam's gold prices rose further to a one-week high on Friday afternoon as the metal gained nearly 3% on global markets.",
-          "url": "https://e.vnexpress.net/news/business/markets/gold-prices-extend-gains-to-hit-one-week-high-5149678.html",
+          "title": "Hanoi’s economic growth expected to surpass 10% in 2026",
+          "summary": "Hanoi’s gross regional domestic product (GRDP) is estimated to grow 10.26% in 2026 thanks to a surge in speed in the fourth quarter.",
+          "url": "https://e.vnexpress.net/news/business/economy/hanoi-s-economic-growth-expected-to-surpass-10-in-2026-5150655.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Fri, 27 Nov 2026 15:53:05 +0700"
+          "published": "Mon, 30 Nov 2026 17:13:28 +0700"
         },
         {
-          "title": "Thirteen dead as mine disaster highlights illegal hunt for gold",
-          "summary": "Indonesian authorities say another 13 are missing in the illegal gold mine, which flooded on Monday.",
-          "url": "https://www.bbc.co.uk/news/articles/cmde1zr0nlyro?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Indonesia eyes up to 6% GDP growth in 2027",
+          "summary": "Indonesia's economy is expected to grow by up to 6% in 2027, driven by domestic activity, consumer spending and digital economy expansion, its central bank governor said.",
+          "url": "https://e.vnexpress.net/news/business/economy/indonesia-eyes-up-to-6-gdp-growth-in-2027-5150383.html",
+          "publisher": "VnExpress International",
           "region": "Indonesia",
-          "published": "Thu, 26 Nov 2026 07:31:24 GMT"
+          "published": "Mon, 30 Nov 2026 10:16:36 +0700"
         },
         {
-          "title": "Colombian police storm supermarket to free 76 held hostage for 17 hours",
-          "summary": "One gunman was killed after what the country's president described as a robbery of a cash-laden armoured car gone wrong.",
-          "url": "https://www.bbc.co.uk/news/articles/ckp80mjr9emyo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Colombia’s president arrives at scene of supermarket hostage siege in tourist city",
+          "summary": "Abelardo de la Espriella to take control of operation trying to free at least 20 hostages Colombia’s president has arrived at the scene of an hours-long standoff between security services and gunmen holding at least 20 people hostage inside a supermarket in…",
+          "url": "https://www.theguardian.com/world/2026/nov/24/cartagena-colombia-hostages-supermarket",
+          "publisher": "The Guardian",
           "region": "Colombia",
-          "published": "Wed, 25 Nov 2026 18:41:33 GMT"
+          "published": "Wed, 25 Nov 2026 03:57:11 GMT"
         },
         {
-          "title": "Venezuela to repeal law that bans opposition figures from office",
-          "summary": "It comes a month after opposition leader Maria Corina Machado returned to Venezuela.",
-          "url": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Eni to build world’s largest floating LNG project in race to diversify supplies",
+          "summary": "Argentina LNG could generate about $10bn a year in export revenues over two decades",
+          "url": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "South & Central America",
-          "published": "Fri, 27 Nov 2026 20:44:03 +0000"
+          "published": "Mon, 30 Nov 2026 14:06:07 GMT"
         },
         {
-          "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-          "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-          "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+          "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+          "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Fri, 27 Nov 2026 17:19:31 GMT"
+          "published": "Sun, 29 Nov 2026 00:58:01 GMT"
         },
         {
           "title": "How datacentres are driving an illegal mining rush in the Amazon ‘more devastating than gold’",
@@ -3362,15 +3694,15 @@
           "published": "Wed, 25 Nov 2026 13:00:27 GMT"
         },
         {
-          "title": "Ho Chi Minh City braces for heavy rain in middle of dry season",
-          "summary": "Ho Chi Minh City and southern Vietnam could experience downpours of up to 100 mm in a short period from Friday evening through Saturday morning, forecasters have warned.",
-          "url": "https://e.vnexpress.net/news/news/environment/ho-chi-minh-city-braces-for-heavy-rain-in-middle-of-dry-season-5149657.html",
+          "title": "Dollar slips against dong on black market",
+          "summary": "The U.S. dollar fell against the Vietnamese dong on the black market on Monday.",
+          "url": "https://e.vnexpress.net/news/business/markets/dollar-slips-against-dong-on-black-market-5150626.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Fri, 27 Nov 2026 15:16:40 +0700"
+          "published": "Mon, 30 Nov 2026 17:13:09 +0700"
         }
       ],
-      "totalTagged": 106,
+      "totalTagged": 98,
       "feedsQueried": 14,
       "errors": [
         {
@@ -3382,66 +3714,103 @@
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-11-28T01:35:54.777Z",
+      "fetchedAt": "2026-11-30T18:00:00.596Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
         "Fresh Cup",
+        "Specialty Coffee Association",
         "World Coffee Portal"
       ],
       "items": [
         {
-          "headline": "Weekly Coffee News: Coffee Barometer Germany + The Lefty Pourover",
-          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. The Coffee Barometer Visits Germany Zooming...",
-          "url": "https://dailycoffeenews.com/2026/11/27/weekly-coffee-news-coffee-barometer-germany-the-lefty-pourover/",
+          "headline": "Design Details: Turning a Private Villa Inside Out at Zest Café in Iran",
+          "summary": "Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior design, packaging design or branding. If you are a...",
+          "url": "https://dailycoffeenews.com/2026/11/30/design-details-turning-a-private-villa-inside-out-at-zest-cafe-in-iran/",
           "publisher": "Daily Coffee News",
-          "published": "Fri, 27 Nov 2026 20:06:16 +0000",
-          "date": "Fri, 27 Nov",
+          "published": "Mon, 30 Nov 2026 15:52:19 +0000",
+          "date": "Mon, 30 Nov",
           "section": "Top stories of the week"
         },
         {
-          "headline": "Fresh Cup’s 2026 Coffee Gift Guide",
-          "summary": "The Fresh Cup team and contributors share their favorite coffee gifts this year including a buy-it-for-life bottle, a rising star home coffee grinder, and an instant chai. The post Fresh Cup’s 2026 Coffee Gift Guide appeared first on Fresh Cup .",
-          "url": "https://freshcup.com/fresh-cups-2026-coffee-gift-guide/",
-          "publisher": "Fresh Cup",
-          "published": "Fri, 27 Nov 2026 13:08:00 +0000",
-          "date": "Fri, 27 Nov",
+          "headline": "Can Coffee Help Preserve Muscle? New Review Finds Clues, Not Proof",
+          "summary": "A new review found plausible links between coffee compounds and muscle health, though evidence that coffee preserves muscle mass or improves muscle function in humans remains thin. Published in August...",
+          "url": "https://dailycoffeenews.com/2026/11/30/can-coffee-help-preserve-muscle-new-review-finds-clues-not-proof/",
+          "publisher": "Daily Coffee News",
+          "published": "Mon, 30 Nov 2026 15:51:54 +0000",
+          "date": "Mon, 30 Nov",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Korean Roasters Drive the Coffee Program at Park at Kims in Manhattan",
+          "summary": "Near the blurred borders of Nolita, Little Italy and Chinatown in Lower Manhattan, a new multiroaster coffee shop has a sharp focus on coffees reflecting Korean roasting culture. Park at...",
+          "url": "https://dailycoffeenews.com/2026/11/30/korean-roasters-drive-the-coffee-program-at-park-at-kims-in-manhattan/",
+          "publisher": "Daily Coffee News",
+          "published": "Mon, 30 Nov 2026 15:48:16 +0000",
+          "date": "Mon, 30 Nov",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Oliver Stormshak Launches Green Coffee Sourcing Service SourceOS",
+          "summary": "Specialty coffee veteran Oliver Stormshak launched SourceOS this month, offering roasting companies an outsourced option for green coffee buying. Aimed at companies buying 20,000 to 5 million pounds of green...",
+          "url": "https://dailycoffeenews.com/2026/11/30/oliver-stormshak-launches-green-coffee-sourcing-service-sourceos/",
+          "publisher": "Daily Coffee News",
+          "published": "Mon, 30 Nov 2026 13:51:35 +0000",
+          "date": "Mon, 30 Nov",
           "section": "Top stories of the week"
         },
         {
-          "headline": "The European Coffee & Hospitality Awards 2026 – Full winners list",
-          "summary": "In partnership with Coffee Ventures Europe and 5THWAVE, World Coffee Portal proudly reveals the winners of the European Coffee & Hospitality Awards 2026",
-          "url": "https://www.worldcoffeeportal.com/news/the-european-coffee-hospitality-awards-2026-full-winners-list/",
-          "publisher": "World Coffee Portal",
-          "published": "Fri, 27 Nov 2026 12:57:42 GMT",
-          "date": "Fri, 27 Nov",
-          "section": "Roasting & retail"
+          "headline": "2027 Warning Signs From Field Observations in Brazil",
+          "summary": "Anyone closely following the coffee sector knows that a crop is never defined at harvest. It is built, or compromised, months in advance. During my recent technical visits across Brazil’s...",
+          "url": "https://dailycoffeenews.com/2026/11/30/2027-warning-signs-from-field-observations-in-brazil/",
+          "publisher": "Daily Coffee News",
+          "published": "Mon, 30 Nov 2026 13:51:10 +0000",
+          "date": "Mon, 30 Nov",
+          "section": "Top stories of the week"
         },
         {
-          "headline": "Lavazza gets green light for 2027 IVS Group takeover",
-          "summary": "The acquisition makes the Italian coffee roaster one of Europe’s largest vending machine operators",
-          "url": "https://www.worldcoffeeportal.com/news/lavazza-gets-green-light-for-2027-ivs-group-takeover/",
-          "publisher": "World Coffee Portal",
-          "published": "Fri, 27 Nov 2026 12:55:30 GMT",
-          "date": "Fri, 27 Nov",
-          "section": "Roasting & retail"
+          "headline": "Coffee Production in India Down Nearly 7% as Arabica Declines",
+          "summary": "India’s coffee production is forecast to decline 6.8% to 6.17 million 60-kilogram bags in market year 2026/27, driven by weather-related arabica losses, according to a new USDA Foreign Agricultural Service...",
+          "url": "https://dailycoffeenews.com/2026/11/30/coffee-production-in-india-down-nearly-7-as-arabica-declines/",
+          "publisher": "Daily Coffee News",
+          "published": "Mon, 30 Nov 2026 13:50:44 +0000",
+          "date": "Mon, 30 Nov",
+          "section": "Top stories of the week"
         },
         {
-          "headline": "Julius Meinl completes largest acquisition in its 164-year history",
-          "summary": "The Vienna-based coffee group has added $35m in net sales – 10% of its total 2025 revenues – to its books with a two-brand acquisition in neighbouring Italy",
-          "url": "https://www.worldcoffeeportal.com/news/julius-meinl-completes-largest-acquisition-in-its-164-year-history/",
-          "publisher": "World Coffee Portal",
-          "published": "Thu, 26 Nov 2026 16:07:11 GMT",
-          "date": "Thu, 26 Nov",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "What’s in a Name? How Coffee Businesses Shape Their Identity",
-          "summary": "A pet parrot, a beloved town, a fresh start: four coffee business owners share how heritage and craft philosophy shaped the names that extend beyond borders. The post What’s in a Name? How Coffee Businesses Shape Their Identity appeared first on Fresh Cup .",
-          "url": "https://freshcup.com/whats-in-a-name-how-coffee-businesses-shape-their-identity/",
+          "headline": "News Club: Week of November 30",
+          "summary": "Coffee farmers protest Nestlé in Mexico. Plus, Chicago cafe workers walk out over the owner's alleged ICE ties, and research links coffee to lower stroke risk. The post News Club: Week of November 30 appeared first on Fresh Cup .",
+          "url": "https://freshcup.com/news-club-week-of-november-30/",
           "publisher": "Fresh Cup",
-          "published": "Thu, 26 Nov 2026 13:30:00 +0000",
-          "date": "Thu, 26 Nov",
+          "published": "Mon, 30 Nov 2026 12:56:00 +0000",
+          "date": "Mon, 30 Nov",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "The Week in Coffee, 23-29 November 2026",
+          "summary": "Your weekly round-up of the five biggest stories from across the global coffee industry...",
+          "url": "https://www.worldcoffeeportal.com/news/the-week-in-coffee-23-29-november-2026/",
+          "publisher": "World Coffee Portal",
+          "published": "Mon, 30 Nov 2026 12:42:47 GMT",
+          "date": "Mon, 30 Nov",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Bean Voyage: Winners of the 2026 SCA Sustainability Awards, Nonprofit Category",
+          "summary": "Sunghee Tark and Abhinav Khanal, co-founders of the 2026 SCA Non-Profit Sustainability Award Winners, Bean Voyage, in conversation with Laurel Carmichael, Content Development Manager at the Specialty Coffee Association.",
+          "url": "https://sca.coffee/sca-news/2026-sustainability-award-interview-bean-voyage",
+          "publisher": "Specialty Coffee Association",
+          "published": "Mon, 30 Nov 2026 12:34:40 +0000",
+          "date": "Mon, 30 Nov",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Coffee Circle: Winners of the 2026 SCA Sustainability Awards, For-Profit Category",
+          "summary": "Martin Elwert, Founder and CEO of Coffee Circle, in conversation with Laurel Carmichael, Content Development Manager at the Specialty Coffee Association (SCA).",
+          "url": "https://sca.coffee/sca-news/2026-sustainability-award-interview-coffee-circle",
+          "publisher": "Specialty Coffee Association",
+          "published": "Mon, 30 Nov 2026 12:32:34 +0000",
+          "date": "Mon, 30 Nov",
           "section": "Roasting & retail"
         },
         {
@@ -3451,42 +3820,6 @@
           "publisher": "Daily Coffee News",
           "published": "Wed, 25 Nov 2026 15:48:31 +0000",
           "date": "Wed, 25 Nov",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "Seattle’s Barometer Coffee Sets Sail with Pressure-Free Local Delivery",
-          "summary": "By bike, van and even dinghy to boats along Seattle’s waterways, new Ballard roasting company Barometer Coffee is gauging customers’ thirst for affordable, high-quality coffee delivered to their doors. Founder...",
-          "url": "https://dailycoffeenews.com/2026/11/25/seattles-barometer-coffee-sets-sail-with-pressure-free-local-delivery/",
-          "publisher": "Daily Coffee News",
-          "published": "Wed, 25 Nov 2026 14:14:10 +0000",
-          "date": "Wed, 25 Nov",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "Italy’s illycaffè reportedly working towards 2027 public listing",
-          "summary": "CEO Cristina Scocchia has repeatedly highlighted a stock market debut as a strategic option for the premium coffee roaster",
-          "url": "https://www.worldcoffeeportal.com/news/italys-illycaffe-reportedly-working-towards-2027-public-listing/",
-          "publisher": "World Coffee Portal",
-          "published": "Tue, 24 Nov 2026 15:23:22 GMT",
-          "date": "Tue, 24 Nov",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "USDA Cuts Colombia Coffee Export Forecast by 760,000 Bags",
-          "summary": "Colombia’s coffee production is forecast to increase by 5.9% to 13.4 million 60-kilogram bags in market year 2026/27, but the country’s export forecast has been cut by 760,000 bags from...",
-          "url": "https://dailycoffeenews.com/2026/11/24/usda-cuts-colombia-coffee-export-forecast-by-760000-bags/",
-          "publisher": "Daily Coffee News",
-          "published": "Tue, 24 Nov 2026 12:42:54 +0000",
-          "date": "Tue, 24 Nov",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "Coffee News Club: November 23rd",
-          "summary": "This year’s hottest coffee brewer is plastic-free. Plus, Fair Trade USA raises minimum prices, and the Starbucks Workers United boycott truck is on tour. The post Coffee News Club: November 23rd appeared first on Fresh Cup .",
-          "url": "https://freshcup.com/coffee-news-club-november-23rd/",
-          "publisher": "Fresh Cup",
-          "published": "Mon, 23 Nov 2026 12:50:00 +0000",
-          "date": "Mon, 23 Nov",
           "section": "Top stories of the week"
         }
       ],
@@ -3499,7 +3832,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-11-28T01:35:53.704Z",
+      "fetchedAt": "2026-11-30T17:59:59.478Z",
       "article": {
         "title": "Indonesia Coffee Production Down 8.2% Due to Weather",
         "summary": "Indonesia’s green coffee production is forecast to decline 8.2% to 11.35 million 60-kilogram bags in market year 2026/27, due primarily to weather events including flooding and extended dry spells, according...",
@@ -3825,41 +4158,40 @@
   },
   "status": [
     {
+      "source": "weather",
+      "ok": true,
+      "ms": 248
+    },
+    {
       "source": "daily-read",
       "ok": true,
-      "ms": 156
+      "ms": 247
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 408
-    },
-    {
-      "source": "weekly-recap",
-      "ok": true,
-      "ms": 1231
-    },
-    {
-      "source": "origin-wire",
-      "ok": true,
-      "ms": 1939
+      "ms": 362
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 2209
+      "ms": 867
+    },
+    {
+      "source": "weekly-recap",
+      "ok": true,
+      "ms": 1368
+    },
+    {
+      "source": "origin-wire",
+      "ok": true,
+      "ms": 2158
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 2457,
+      "ms": 3343,
       "error": "Table 5 (certified stocks) not found"
-    },
-    {
-      "source": "weather",
-      "ok": false,
-      "ms": 33283,
-      "error": "fetch failed"
     }
   ]
 }

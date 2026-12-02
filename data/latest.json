@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:52:57.204Z",
+  "generatedAt": "2026-12-02T15:15:18.475Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCZ26",
         "label": "Dec 2026",
-        "close": 267.25,
-        "volume": 8
+        "close": 269.95,
+        "volume": 2
       },
       "rolled": true,
       "mostActive": "KCH27",
@@ -35,66 +35,58 @@
         {
           "code": "KCZ26",
           "label": "Dec 2026",
-          "close": 267.25,
-          "volume": 8
+          "close": 269.95,
+          "volume": 2
         },
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 263.8,
-          "volume": 13489
+          "close": 267.9,
+          "volume": 6207
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 257.85,
-          "volume": 6339
+          "close": 262.2,
+          "volume": 2917
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 253.2,
-          "volume": 2541
+          "close": 257.75,
+          "volume": 802
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 249.4,
-          "volume": 975
+          "close": 253.8,
+          "volume": 391
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 244.7,
-          "volume": 322
+          "close": 249.15,
+          "volume": 103
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 240.5,
-          "volume": 214
+          "close": 243.05,
+          "volume": 11
         }
       ],
       "quote": {
-        "last": 263.8,
-        "open": 270.5,
-        "high": 270.95001220703125,
-        "low": 262.6499938964844,
-        "previousClose": 268.20001220703125,
-        "change": -4.4,
-        "changePct": -1.641,
-        "volume": 0,
-        "asOf": "2026-12-01T18:29:55.000Z"
+        "last": 266.55,
+        "open": 264.75,
+        "high": 267.5,
+        "low": 263.3999938964844,
+        "previousClose": 263.45001220703125,
+        "change": 3.1,
+        "changePct": 1.177,
+        "volume": 5565,
+        "asOf": "2026-12-02T14:55:03.000Z"
       },
       "bars": [
-        {
-          "date": "2025-08-25",
-          "open": 311.3999938964844,
-          "high": 318.6499938964844,
-          "low": 311.3999938964844,
-          "close": 313.1000061035156,
-          "volume": 258
-        },
         {
           "date": "2025-08-26",
           "open": 310.54998779296875,
@@ -2637,22 +2629,30 @@
           "high": 279.04998779296875,
           "low": 267.04998779296875,
           "close": 268.20001220703125,
-          "volume": 17633
+          "volume": 15243
         },
         {
           "date": "2026-12-01",
           "open": 270.5,
           "high": 270.95001220703125,
-          "low": 262.6499938964844,
-          "close": 263.79998779296875,
-          "volume": 0
+          "low": 262.6000061035156,
+          "close": 263.45001220703125,
+          "volume": 15243
+        },
+        {
+          "date": "2026-12-02",
+          "open": 264.75,
+          "high": 267.5,
+          "low": 263.3999938964844,
+          "close": 266.54998779296875,
+          "volume": 5565
         }
       ],
       "crossCheck": {
-        "tradingView": 263.8,
-        "yahoo": 263.8,
-        "diff": 0,
-        "diffPct": 0,
+        "tradingView": 267.9,
+        "yahoo": 266.55,
+        "diff": 1.35,
+        "diffPct": 0.506,
         "agree": true
       },
       "sources": [
@@ -2668,19 +2668,19 @@
         }
       ],
       "technicals": {
-        "observations": 503,
-        "sma20": 270.8199981689453,
-        "sma50": 278.56999938964844,
-        "sma200": 276.2812496948242,
-        "rsi14": 41.35424433485415,
+        "observations": 504,
+        "sma20": 270.3999984741211,
+        "sma50": 278.5999993896484,
+        "sma200": 276.26449981689456,
+        "rsi14": 44.103621456433416,
         "macd": {
-          "line": -3.404798735463885,
-          "signal": -3.2463804791707007,
-          "histogram": -0.15841825629318418
+          "line": -3.463516271171045,
+          "signal": -3.294274562428322,
+          "histogram": -0.16924170874272315
         },
-        "atr14": 9.277037594565542,
+        "atr14": 8.9105651477997,
         "donchian20": {
-          "high": 284.6499938964844,
+          "high": 283.3500061035156,
           "low": 258.6499938964844,
           "period": 20
         },
@@ -2701,16 +2701,16 @@
           ],
           "resistance": [
             {
-              "price": 264.8999938964844,
-              "date": "2025-07-28"
-            },
-            {
-              "price": 264.95001220703125,
-              "date": "2026-06-18"
-            },
-            {
               "price": 268.6000061035156,
               "date": "2025-07-16"
+            },
+            {
+              "price": 272.6499938964844,
+              "date": "2026-04-15"
+            },
+            {
+              "price": 275.04998779296875,
+              "date": "2026-05-05"
             }
           ]
         },
@@ -2719,29 +2719,25 @@
           "low": 222.75
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
-        "basis": "503 daily bars for KCH27"
+        "basis": "504 daily bars for KCH27"
       },
       "barsPublished": 320,
-      "barsAnalysed": 503
+      "barsAnalysed": 504
     }
   },
   "fx": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "pairs": {
       "GBPUSD": {
         "pair": "GBP/USD",
-        "rate": 1.3056,
-        "previous": 1.3048,
+        "rate": 1.3019,
+        "previous": 1.3056,
         "dp": 4,
         "note": "Sterling stronger means a dollar-priced contract costs a UK buyer less.",
-        "change": 0.0008,
-        "changePct": 0.061,
-        "change1m": -2.71,
+        "change": -0.0037,
+        "changePct": -0.283,
+        "change1m": -2.92,
         "history": [
-          {
-            "date": "2026-09-09",
-            "rate": 1.3565
-          },
           {
             "date": "2026-09-10",
             "rate": 1.352
@@ -2977,23 +2973,23 @@
           {
             "date": "2026-12-01",
             "rate": 1.3056
+          },
+          {
+            "date": "2026-12-02",
+            "rate": 1.3019
           }
         ]
       },
       "USDBRL": {
         "pair": "USD/BRL",
-        "rate": 5.5566,
-        "previous": 5.5593,
+        "rate": 5.5928,
+        "previous": 5.5566,
         "dp": 4,
         "note": "A weaker real encourages Brazilian producer selling.",
-        "change": -0.0027,
-        "changePct": -0.049,
-        "change1m": 2.18,
+        "change": 0.0362,
+        "changePct": 0.651,
+        "change1m": 1.81,
         "history": [
-          {
-            "date": "2026-09-09",
-            "rate": 5.0889
-          },
           {
             "date": "2026-09-10",
             "rate": 5.1247
@@ -3229,6 +3225,10 @@
           {
             "date": "2026-12-01",
             "rate": 5.5566
+          },
+          {
+            "date": "2026-12-02",
+            "rate": 5.5928
           }
         ]
       }
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-02T00:52:57.202Z",
+    "fetchedAt": "2026-12-02T15:15:13.334Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3287,14 +3287,14 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 127.2,
-        "rainForecast7": 87.4,
-        "minForecast7": 16.1,
+        "rain14": 126.4,
+        "rainForecast7": 92.9,
+        "minForecast7": 16.9,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "87 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "93 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3311,14 +3311,14 @@
           "tMin": 19.3,
           "rain": 1.9,
           "code": 55,
-          "cloud": 84,
+          "cloud": 82,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 107.8,
-        "rainForecast7": 48.8,
-        "minForecast7": 18.8,
+        "rain14": 103.7,
+        "rainForecast7": 45.3,
+        "minForecast7": 18.3,
         "alerts": []
       },
       {
@@ -3334,14 +3334,14 @@
           "tMin": 24.3,
           "rain": 1.9,
           "code": 51,
-          "cloud": 89,
+          "cloud": 91,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 106.9,
-        "rainForecast7": 6.5,
-        "minForecast7": 22.9,
+        "rain14": 95.2,
+        "rainForecast7": 25.4,
+        "minForecast7": 23,
         "alerts": []
       },
       {
@@ -3363,8 +3363,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 54.3,
-        "rainForecast7": 5.6,
-        "minForecast7": 21.8,
+        "rainForecast7": 17.1,
+        "minForecast7": 21.9,
         "alerts": []
       },
       {
@@ -3386,8 +3386,8 @@
         "condition": "dry",
         "conditionLabel": "Clear / dry",
         "rain14": 40.6,
-        "rainForecast7": 25.5,
-        "minForecast7": 18.3,
+        "rainForecast7": 30.1,
+        "minForecast7": 16.1,
         "alerts": []
       },
       {
@@ -3400,24 +3400,18 @@
         "current": {
           "date": "2026-12-01",
           "tMax": 27.2,
-          "tMin": 19,
-          "rain": 6.5,
-          "code": 81,
+          "tMin": 19.5,
+          "rain": 3.7,
+          "code": 80,
           "cloud": 93,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 58.1,
-        "rainForecast7": 54.4,
-        "minForecast7": 17,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "54 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "rain14": 53.9,
+        "rainForecast7": 49.2,
+        "minForecast7": 17.1,
+        "alerts": []
       },
       {
         "key": "antioquia",
@@ -3429,7 +3423,7 @@
         "current": {
           "date": "2026-12-01",
           "tMax": 27,
-          "tMin": 18.8,
+          "tMin": 18.6,
           "rain": 10.4,
           "code": 81,
           "cloud": 96,
@@ -3437,9 +3431,9 @@
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 51.3,
-        "rainForecast7": 99.3,
-        "minForecast7": 16.6,
+        "rain14": 51,
+        "rainForecast7": 98.9,
+        "minForecast7": 17.1,
         "alerts": [
           {
             "type": "wet",
@@ -3467,13 +3461,13 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 199.4,
-        "rainForecast7": 72.4,
+        "rainForecast7": 74.2,
         "minForecast7": 16.7,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "72 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "74 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3496,8 +3490,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 81.7,
-        "rainForecast7": 34.7,
-        "minForecast7": 24.4,
+        "rainForecast7": 41,
+        "minForecast7": 24.2,
         "alerts": []
       },
       {
@@ -3519,8 +3513,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 5.8,
-        "rainForecast7": 9.8,
-        "minForecast7": 12.4,
+        "rainForecast7": 23.8,
+        "minForecast7": 12.9,
         "alerts": []
       },
       {
@@ -3534,16 +3528,16 @@
           "date": "2026-12-01",
           "tMax": 25.8,
           "tMin": 17.3,
-          "rain": 2.5,
+          "rain": 2.2,
           "code": 51,
-          "cloud": 60,
+          "cloud": 63,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 30.9,
-        "rainForecast7": 5.6,
-        "minForecast7": 14.3,
+        "rain14": 29.5,
+        "rainForecast7": 6.9,
+        "minForecast7": 14.1,
         "alerts": []
       },
       {
@@ -3557,21 +3551,21 @@
           "date": "2026-12-01",
           "tMax": 31.3,
           "tMin": 20.4,
-          "rain": 6.7,
-          "code": 80,
-          "cloud": 84,
+          "rain": 3.3,
+          "code": 55,
+          "cloud": 82,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 100.8,
-        "rainForecast7": 94.7,
-        "minForecast7": 20.2,
+        "rain14": 94.7,
+        "rainForecast7": 148.3,
+        "minForecast7": 19.9,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "95 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "148 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3586,7 +3580,7 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-02T00:52:35.806Z",
+      "fetchedAt": "2026-12-02T15:15:15.892Z",
       "lookbackHours": 504,
       "headlines": [
         {
@@ -3598,20 +3592,20 @@
           "published": "Tue, 01 Dec 2026 17:18:09 GMT"
         },
         {
-          "title": "Residents chase down 70-year-old gunman after deadly attack on 3 women in Vietnam",
-          "summary": "A 70-year-old man allegedly shot dead a woman and wounded two others in Vietnam's northern city of Hai Phong on Tuesday evening before residents chased him down and caught him at the scene.",
-          "url": "https://e.vnexpress.net/news/news/crime/residents-chase-down-70-year-old-gunman-after-deadly-attack-on-3-women-in-vietnam-5151206.html",
+          "title": "Durian exports skyrocket to surpass 2025 full-year record",
+          "summary": "Vietnam exported $4 billion worth of durian in the first 10 months of this year, surpassing the record $3.86 billion it achieved in full-year 2025.",
+          "url": "https://e.vnexpress.net/news/business/economy/durian-exports-skyrocket-to-surpass-2025-full-year-record-5151450.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 01 Dec 2026 22:32:02 +0700"
+          "published": "Wed, 02 Dec 2026 16:38:29 +0700"
         },
         {
-          "title": "Indonesia eyes up to 6% GDP growth in 2027",
-          "summary": "Indonesia's economy is expected to grow by up to 6% in 2027, driven by domestic activity, consumer spending and digital economy expansion, its central bank governor said.",
-          "url": "https://e.vnexpress.net/news/business/economy/indonesia-eyes-up-to-6-gdp-growth-in-2027-5150383.html",
+          "title": "Indonesian rupiah, Asia's worst-performing currency this year, hits record low",
+          "summary": "Indonesia's rupiah, Asia's worst-performing currency this year, hit a fresh record low against the dollar even as the central bank worked to shield the currency amid surging energy costs.",
+          "url": "https://e.vnexpress.net/news/business/markets/indonesian-rupiah-asia-s-worst-performing-currency-this-year-hits-record-low-5151482.html",
           "publisher": "VnExpress International",
           "region": "Indonesia",
-          "published": "Mon, 30 Nov 2026 10:16:36 +0700"
+          "published": "Wed, 02 Dec 2026 15:40:25 +0700"
         },
         {
           "title": "All hostages rescued after Colombian security forces storm supermarket, police say",
@@ -3622,44 +3616,44 @@
           "published": "Wed, 25 Nov 2026 20:20:23 GMT"
         },
         {
-          "title": "Mass trial of El Salvador ‘gang members’",
-          "summary": "El Salvador held a mass trial for 564 suspected members of one of Central America’s most powerful gangs.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss",
+          "title": "Deadly floods across southern California and northern Mexico",
+          "summary": "Floods and landslides were triggered in Tijuana, Mexico and parts of southern California.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
           "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Wed, 02 Dec 2026 00:07:40 +0000"
+          "published": "Wed, 02 Dec 2026 08:49:38 +0000"
         },
         {
-          "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
-          "summary": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance.",
-          "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Father and priest sentenced to death over murder of girl with albinism in Tanzania",
+          "summary": "The girl was abducted from her home in the northern Kagera region and later found dead.",
+          "url": "https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Tue, 01 Dec 2026 16:54:50 GMT"
+          "published": "Wed, 02 Dec 2026 09:59:50 GMT"
         },
         {
-          "title": "Brazil legend Neymar passes 500 career goals",
-          "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
+          "summary": "Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’ Trump proposing new tariffs on 14 partners including China and EU Beijing has said it reserves the right to take “necessary measures” after Donald…",
+          "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
+          "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Mon, 30 Nov 2026 08:07:46 GMT"
+          "published": "Thu, 26 Nov 2026 12:00:22 GMT"
         },
         {
-          "title": "The expanding road network linking HCMC to Long Thanh airport",
-          "summary": "New expressways, upgraded highways and connecting roads are nearing completion, improving access from Ho Chi Minh City to Long Thanh Airport, scheduled to open commercially in 2026.",
-          "url": "https://e.vnexpress.net/photo/traffic/the-expanding-road-network-linking-hcmc-to-long-thanh-airport-5151032.html",
+          "title": "Singapore PM Lawrence Wong to visit Ho Chi Minh City",
+          "summary": "Singaporean Prime Minister and Minister for Finance Lawrence Wong will make an official visit to Ho Chi Minh City on Thursday at the invitation of Vietnamese Prime Minister Le Minh Hung.",
+          "url": "https://e.vnexpress.net/news/news/politics/singapore-pm-lawrence-wong-to-visit-ho-chi-minh-city-5151491.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 01 Dec 2026 19:30:00 +0700"
+          "published": "Wed, 02 Dec 2026 15:13:16 +0700"
         },
         {
-          "title": "Indonesia confiscates nearly 40 kg of gold in money laundering case tied to ‘nickel king’",
-          "summary": "Indonesian investigators have named “nickel king” Arif Kurniawan a suspect in a money laundering scheme and seized 37.8 kilograms of gold among assets linked to the case.",
-          "url": "https://e.vnexpress.net/news/business/economy/indonesia-confiscates-nearly-40-kg-of-gold-in-money-laundering-case-tied-to-nickel-king-5149238.html",
+          "title": "Indonesia eyes up to 6% GDP growth in 2027",
+          "summary": "Indonesia's economy is expected to grow by up to 6% in 2027, driven by domestic activity, consumer spending and digital economy expansion, its central bank governor said.",
+          "url": "https://e.vnexpress.net/news/business/economy/indonesia-eyes-up-to-6-gdp-growth-in-2027-5150383.html",
           "publisher": "VnExpress International",
           "region": "Indonesia",
-          "published": "Fri, 27 Nov 2026 06:45:36 +0700"
+          "published": "Mon, 30 Nov 2026 10:16:36 +0700"
         },
         {
           "title": "Colombia’s president arrives at scene of supermarket hostage siege in tourist city",
@@ -3678,46 +3672,95 @@
           "published": "Tue, 01 Dec 2026 22:32:29 GMT"
         },
         {
-          "title": "Kenya part company with McCarthy seven months before Afcon",
-          "summary": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host.",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Ugandan music legend Jose Chameleone dies aged 47",
+          "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Tue, 01 Dec 2026 16:01:05 GMT"
+          "published": "Wed, 02 Dec 2026 09:25:26 GMT"
         },
         {
-          "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-          "summary": "Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’ Trump proposing new tariffs on 14 partners including China and EU Beijing has said it reserves the right to take “necessary measures” after Donald…",
-          "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
+          "title": "How datacentres are driving an illegal mining rush in the Amazon ‘more devastating than gold’",
+          "summary": "As demand for tin ores pushes up prices, criminal gangs are exploiting Indigenous lands and weak regulation to profit from Brazil’s abundant cassiterite While searching for documents tied to an illegal cassiterite export network last September, Brazilian…",
+          "url": "https://www.theguardian.com/global-development/2026/nov/25/tin-cassiterite-brazil-amazon-illegal-mining-datacentres-evs",
           "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Thu, 26 Nov 2026 12:00:22 GMT"
+          "published": "Wed, 25 Nov 2026 13:00:27 GMT"
         },
         {
-          "title": "Long Thanh emerges as potential hyperscale data center hub amid AI boom",
-          "summary": "Long Thanh is emerging as a potential destination in Vietnam as AI is driving demand for data centers across Southeast Asia, making reliable power, cooling, connectivity and industrial land key investment factors.",
-          "url": "https://e.vnexpress.net/news/business/long-thanh-emerges-as-potential-hyperscale-data-center-hub-amid-ai-boom-5151117.html",
+          "title": "HCMC metro line adds daily services, extends operating hours to meet rising demand",
+          "summary": "Ho Chi Minh City’s Ben Thanh–Suoi Tien, curently the city's only metro line, is adding 18 to 20 daily train services starting Wednesday and extending operating hours on weekends and holidays to meet growing travel demand.",
+          "url": "https://e.vnexpress.net/news/news/traffic/hcmc-metro-line-adds-daily-services-extends-operating-hours-to-meet-rising-demand-5151460.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 01 Dec 2026 18:00:00 +0700"
+          "published": "Wed, 02 Dec 2026 14:04:09 +0700"
         }
       ],
-      "totalTagged": 106,
+      "totalTagged": 92,
       "feedsQueried": 14,
-      "errors": [],
+      "errors": [
+        {
+          "feed": "The Guardian / Americas",
+          "error": "HTTP 403 for https://www.theguardian.com/world/americas/rss"
+        }
+      ],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-02T00:52:35.018Z",
+      "fetchedAt": "2026-12-02T15:15:14.411Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
         "Fresh Cup",
-        "Specialty Coffee Association",
         "World Coffee Portal"
       ],
       "items": [
+        {
+          "headline": "Millions of Smallholders Lack Support as Historic El Niño Arrives",
+          "summary": "Smallholder farmers produce significant percentages of the world’s food supply, including rice, cassava, cocoa, coffee and much more. This year’s historic El Niño is already adversely impacting smallholders in nations...",
+          "url": "https://dailycoffeenews.com/2026/12/02/millions-of-smallholders-lack-support-as-historic-el-nino-arrives/",
+          "publisher": "Daily Coffee News",
+          "published": "Wed, 02 Dec 2026 14:59:06 +0000",
+          "date": "Wed, 2 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "At a glance – the Middle East Branded Coffee Shop Market",
+          "summary": "Project Café Middle East 2027 © World Coffee Portal Project Café Middle East 2027 © World Coffee Portal.pdf 166 KB .a{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5px;} download-circle",
+          "url": "https://www.worldcoffeeportal.com/infographic/at-a-glance-the-middle-east-branded-coffee-shop-market/",
+          "publisher": "World Coffee Portal",
+          "published": "Wed, 02 Dec 2026 13:11:28 GMT",
+          "date": "Wed, 2 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "Kaladi Brothers Opens Bigger Roastery and Tasting Bar in Anchorage",
+          "summary": "On a snowy mid-November day in Anchorage, Alaska, Kaladi Brothers Coffee opened the doors to its expansive new roastery, inviting guests in for warm sips of freshly roasted and brewed...",
+          "url": "https://dailycoffeenews.com/2026/12/02/kaladi-brothers-opens-bigger-roastery-and-tasting-bar-in-anchorage/",
+          "publisher": "Daily Coffee News",
+          "published": "Wed, 02 Dec 2026 12:55:48 +0000",
+          "date": "Wed, 2 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Nestlé unveils $20m Nescafé production upgrade in Australia",
+          "summary": "The Swiss food and beverage giant is betting big on rising demand for affordable coffee at home with a multi-million-dollar sachet investment",
+          "url": "https://www.worldcoffeeportal.com/news/nestle-unveils-20m-nescafe-production-upgrade-in-australia/",
+          "publisher": "World Coffee Portal",
+          "published": "Wed, 02 Dec 2026 12:51:30 GMT",
+          "date": "Wed, 2 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "Episode 229: The hidden cost of poor water management – a conversation with BRITA",
+          "summary": "In this episode, we speak with Emma Field, Business Account Manager at BRITA Professional Celebrating its 60th anniversary this year, BRITA has spent six decades developing water filtration solutions and operates across 70 countries worldwide. In this…",
+          "url": "https://www.worldcoffeeportal.com/episode-229-the-hidden-cost-of-poor-water-management-a-conversation-with-brita/",
+          "publisher": "World Coffee Portal",
+          "published": "Wed, 02 Dec 2026 07:00:00 GMT",
+          "date": "Wed, 2 Dec",
+          "section": "Roasting & retail"
+        },
         {
           "headline": "BRITA sets Brighton’s coffee community in motion with inaugural Coffee Run and Water Lab",
           "summary": "The event welcomed local coffee professionals for a morning of movement, coffee tasting and fundraising for coffee-growing communities through Project Waterfall BRITA Professional has hosted its first-ever Coffee Run + Water Lab at FIKA Sea Lanes in Brighton…",
@@ -3725,7 +3768,7 @@
           "publisher": "World Coffee Portal",
           "published": "Tue, 01 Dec 2026 16:17:30 GMT",
           "date": "Tue, 1 Dec",
-          "section": "Top stories of the week"
+          "section": "Roasting & retail"
         },
         {
           "headline": "Small Study Finds Mood Improves After Five Minutes of Coffee Aroma",
@@ -3746,15 +3789,6 @@
           "section": "Roasting & retail"
         },
         {
-          "headline": "Sparrow Coffee Spares No Details at Second Cafe Outside Chicago",
-          "summary": "Flying to new heights in coffee quality and precision, Chicago-based Sparrow Coffee opened its expansive second cafe Oct. 21 in suburban Clarendon Hills. Black steel I-beams and backlit golden accent...",
-          "url": "https://dailycoffeenews.com/2026/12/01/sparrow-coffee-spares-no-details-at-second-cafe-outside-chicago/",
-          "publisher": "Daily Coffee News",
-          "published": "Tue, 01 Dec 2026 13:41:15 +0000",
-          "date": "Tue, 1 Dec",
-          "section": "Roasting & retail"
-        },
-        {
           "headline": "‘The Everyday Consumer Took the Brunt’: Blueprint Coffee Returns Tariff Refunds",
           "summary": "Blueprint’s Nora Brady said the St. Louis roaster is passing importer refunds to customers, with bigger coupons for its top spenders. The post ‘The Everyday Consumer Took the Brunt’: Blueprint Coffee Returns Tariff Refunds appeared first on Fresh Cup .",
           "url": "https://freshcup.com/the-everyday-consumer-took-the-brunt-blueprint-coffee-returns-tariff-refunds/",
@@ -3762,24 +3796,6 @@
           "published": "Tue, 01 Dec 2026 12:56:00 +0000",
           "date": "Tue, 1 Dec",
           "section": "Top stories of the week"
-        },
-        {
-          "headline": "New CEO for Dunkin’ and Baskin-Robbins owner Inspire Brands",
-          "summary": "Leadership change comes as the Atlanta-based QSR giant prepares for a $20bn public listing in 2027",
-          "url": "https://www.worldcoffeeportal.com/news/new-ceo-for-dunkin-and-baskin-robbins-owner-inspire-brands/",
-          "publisher": "World Coffee Portal",
-          "published": "Tue, 01 Dec 2026 10:42:18 GMT",
-          "date": "Tue, 1 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "The “Other” Coffee Sciences: Understanding the Importance of the Social Sciences in Specialty Coffee",
-          "summary": "Welcome to Coffee, Decoded, the Specialty Coffee Association’s weekly column on science, research, and all things coffee knowledge. This week, PETER GIULIANO discusses the value of studying coffee through the social sciences.",
-          "url": "https://sca.coffee/sca-news/coffee-decoded-27-coffee-social-sciences",
-          "publisher": "Specialty Coffee Association",
-          "published": "Tue, 01 Dec 2026 08:20:28 +0000",
-          "date": "Tue, 1 Dec",
-          "section": "Roasting & retail"
         },
         {
           "headline": "Oliver Stormshak Launches Green Coffee Sourcing Service SourceOS",
@@ -3800,22 +3816,13 @@
           "section": "Top stories of the week"
         },
         {
-          "headline": "Coffee Production in India Down Nearly 7% as Arabica Declines",
-          "summary": "India’s coffee production is forecast to decline 6.8% to 6.17 million 60-kilogram bags in market year 2026/27, driven by weather-related arabica losses, according to a new USDA Foreign Agricultural Service...",
-          "url": "https://dailycoffeenews.com/2026/11/30/coffee-production-in-india-down-nearly-7-as-arabica-declines/",
-          "publisher": "Daily Coffee News",
-          "published": "Mon, 30 Nov 2026 13:50:44 +0000",
-          "date": "Mon, 30 Nov",
-          "section": "Top stories of the week"
-        },
-        {
           "headline": "News Club: Week of November 30",
           "summary": "Coffee farmers protest Nestlé in Mexico. Plus, Chicago cafe workers walk out over the owner's alleged ICE ties, and research links coffee to lower stroke risk. The post News Club: Week of November 30 appeared first on Fresh Cup .",
           "url": "https://freshcup.com/news-club-week-of-november-30/",
           "publisher": "Fresh Cup",
           "published": "Mon, 30 Nov 2026 12:56:00 +0000",
           "date": "Mon, 30 Nov",
-          "section": "Top stories of the week"
+          "section": "Trade & production"
         }
       ],
       "errors": [
@@ -3827,7 +3834,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-02T00:52:33.341Z",
+      "fetchedAt": "2026-12-02T15:15:13.404Z",
       "article": {
         "title": "Coffee Production in India Down Nearly 7% as Arabica Declines",
         "summary": "India’s coffee production is forecast to decline 6.8% to 6.17 million 60-kilogram bags in market year 2026/27, driven by weather-related arabica losses, according to a new USDA Foreign Agricultural Service...",
@@ -4153,40 +4160,40 @@
   },
   "status": [
     {
+      "source": "weather",
+      "ok": true,
+      "ms": 163
+    },
+    {
       "source": "daily-read",
       "ok": true,
-      "ms": 269
+      "ms": 227
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 649
+      "ms": 556
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1949
+      "ms": 1236
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 2642
+      "ms": 2132
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2741
+      "ms": 2720
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 3283,
+      "ms": 5291,
       "error": "Table 5 (certified stocks) not found"
-    },
-    {
-      "source": "weather",
-      "ok": true,
-      "ms": 24138
     }
   ]
 }

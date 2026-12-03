@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:15:18.475Z",
+  "generatedAt": "2026-12-03T06:00:57.898Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,7 +26,7 @@
       "frontMonth": {
         "code": "KCZ26",
         "label": "Dec 2026",
-        "close": 269.95,
+        "close": 270.35,
         "volume": 2
       },
       "rolled": true,
@@ -35,56 +35,56 @@
         {
           "code": "KCZ26",
           "label": "Dec 2026",
-          "close": 269.95,
+          "close": 270.35,
           "volume": 2
         },
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 267.9,
-          "volume": 6207
+          "close": 266.6,
+          "volume": 13576
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 262.2,
-          "volume": 2917
+          "close": 261,
+          "volume": 7621
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 257.75,
-          "volume": 802
+          "close": 256.45,
+          "volume": 2931
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 253.8,
-          "volume": 391
+          "close": 252.5,
+          "volume": 1091
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 249.15,
-          "volume": 103
+          "close": 247.8,
+          "volume": 391
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 243.05,
-          "volume": 11
+          "close": 243.85,
+          "volume": 130
         }
       ],
       "quote": {
-        "last": 266.55,
+        "last": 266.45,
         "open": 264.75,
-        "high": 267.5,
+        "high": 268.45001220703125,
         "low": 263.3999938964844,
         "previousClose": 263.45001220703125,
-        "change": 3.1,
-        "changePct": 1.177,
-        "volume": 5565,
-        "asOf": "2026-12-02T14:55:03.000Z"
+        "change": 3,
+        "changePct": 1.139,
+        "volume": 13489,
+        "asOf": "2026-12-02T18:29:55.000Z"
       },
       "bars": [
         {
@@ -2637,22 +2637,22 @@
           "high": 270.95001220703125,
           "low": 262.6000061035156,
           "close": 263.45001220703125,
-          "volume": 15243
+          "volume": 13489
         },
         {
           "date": "2026-12-02",
           "open": 264.75,
-          "high": 267.5,
+          "high": 268.45001220703125,
           "low": 263.3999938964844,
-          "close": 266.54998779296875,
-          "volume": 5565
+          "close": 266.6000061035156,
+          "volume": 13489
         }
       ],
       "crossCheck": {
-        "tradingView": 267.9,
-        "yahoo": 266.55,
-        "diff": 1.35,
-        "diffPct": 0.506,
+        "tradingView": 266.6,
+        "yahoo": 266.45,
+        "diff": 0.15,
+        "diffPct": 0.056,
         "agree": true
       },
       "sources": [
@@ -2668,17 +2668,17 @@
         }
       ],
       "technicals": {
-        "observations": 504,
-        "sma20": 270.3999984741211,
-        "sma50": 278.5999993896484,
-        "sma200": 276.26449981689456,
-        "rsi14": 44.103621456433416,
+        "observations": 503,
+        "sma20": 270.4024993896484,
+        "sma50": 278.6009997558594,
+        "sma200": 276.26474990844724,
+        "rsi14": 44.14924093865563,
         "macd": {
-          "line": -3.463516271171045,
-          "signal": -3.294274562428322,
-          "histogram": -0.16924170874272315
+          "line": -3.4595262065120664,
+          "signal": -3.293476549496526,
+          "histogram": -0.1660496570155403
         },
-        "atr14": 8.9105651477997,
+        "atr14": 8.978423162587646,
         "donchian20": {
           "high": 283.3500061035156,
           "low": 258.6499938964844,
@@ -2719,10 +2719,10 @@
           "low": 222.75
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
-        "basis": "504 daily bars for KCH27"
+        "basis": "503 daily bars for KCH27"
       },
       "barsPublished": 320,
-      "barsAnalysed": 504
+      "barsAnalysed": 503
     }
   },
   "fx": {
@@ -3234,9 +3234,9 @@
       }
     },
     "ptax": {
-      "buy": 5.568,
-      "sell": 5.5686,
-      "quotedAt": "2026-12-01 13:08:23.32688"
+      "buy": 5.5906,
+      "sell": 5.5912,
+      "quotedAt": "2026-12-02 13:03:17.77758"
     },
     "sources": [
       {
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-02T15:15:13.334Z",
+    "fetchedAt": "2026-12-03T06:00:57.895Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3277,24 +3277,24 @@
         "lat": -21.55,
         "lon": -45.43,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 27.5,
-          "tMin": 18.7,
-          "rain": 4,
-          "code": 80,
-          "cloud": 92,
+          "date": "2026-12-02",
+          "tMax": 28.3,
+          "tMin": 19.8,
+          "rain": 11.5,
+          "code": 81,
+          "cloud": 88,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 126.4,
-        "rainForecast7": 92.9,
+        "rain14": 128,
+        "rainForecast7": 107.9,
         "minForecast7": 16.9,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "93 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "108 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3306,20 +3306,26 @@
         "lat": -18.94,
         "lon": -46.99,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 27.9,
-          "tMin": 19.3,
-          "rain": 1.9,
-          "code": 55,
-          "cloud": 82,
+          "date": "2026-12-02",
+          "tMax": 28.7,
+          "tMin": 18.3,
+          "rain": 14.1,
+          "code": 95,
+          "cloud": 84,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 103.7,
-        "rainForecast7": 45.3,
-        "minForecast7": 18.3,
-        "alerts": []
+        "rain14": 107.3,
+        "rainForecast7": 74.6,
+        "minForecast7": 18.9,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "75 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "espirito-santo",
@@ -3329,19 +3335,19 @@
         "lat": -19.39,
         "lon": -40.07,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 32.3,
-          "tMin": 24.3,
-          "rain": 1.9,
-          "code": 51,
-          "cloud": 91,
+          "date": "2026-12-02",
+          "tMax": 33.5,
+          "tMin": 24.5,
+          "rain": 0,
+          "code": 3,
+          "cloud": 87,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 95.2,
-        "rainForecast7": 25.4,
-        "minForecast7": 23,
+        "rain14": 94.4,
+        "rainForecast7": 46.6,
+        "minForecast7": 22.4,
         "alerts": []
       },
       {
@@ -3352,19 +3358,19 @@
         "lat": 12.68,
         "lon": 108.05,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 28.8,
-          "tMin": 22.5,
-          "rain": 0.1,
+          "date": "2026-12-02",
+          "tMax": 28.3,
+          "tMin": 22.1,
+          "rain": 0.5,
           "code": 51,
-          "cloud": 82,
+          "cloud": 79,
           "observed": true
         },
-        "condition": "wet",
-        "conditionLabel": "Wet",
-        "rain14": 54.3,
-        "rainForecast7": 17.1,
-        "minForecast7": 21.9,
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
+        "rain14": 54.8,
+        "rainForecast7": 7.5,
+        "minForecast7": 22,
         "alerts": []
       },
       {
@@ -3375,19 +3381,19 @@
         "lat": 11.55,
         "lon": 107.81,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 29.2,
-          "tMin": 18.8,
-          "rain": 0.4,
-          "code": 51,
-          "cloud": 58,
+          "date": "2026-12-02",
+          "tMax": 26.9,
+          "tMin": 18.5,
+          "rain": 0,
+          "code": 45,
+          "cloud": 79,
           "observed": true
         },
-        "condition": "dry",
-        "conditionLabel": "Clear / dry",
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
         "rain14": 40.6,
-        "rainForecast7": 30.1,
-        "minForecast7": 16.1,
+        "rainForecast7": 22.5,
+        "minForecast7": 15.2,
         "alerts": []
       },
       {
@@ -3398,18 +3404,18 @@
         "lat": 1.85,
         "lon": -76.05,
         "current": {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "tMax": 27.2,
-          "tMin": 19.5,
-          "rain": 3.7,
+          "tMin": 18.9,
+          "rain": 7.7,
           "code": 80,
-          "cloud": 93,
+          "cloud": 85,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 53.9,
-        "rainForecast7": 49.2,
+        "rain14": 56.1,
+        "rainForecast7": 33.5,
         "minForecast7": 17.1,
         "alerts": []
       },
@@ -3421,24 +3427,24 @@
         "lat": 6.25,
         "lon": -75.56,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 27,
-          "tMin": 18.6,
-          "rain": 10.4,
-          "code": 81,
-          "cloud": 96,
+          "date": "2026-12-02",
+          "tMax": 27.4,
+          "tMin": 18.5,
+          "rain": 13.3,
+          "code": 95,
+          "cloud": 95,
           "observed": true
         },
-        "condition": "wet",
-        "conditionLabel": "Wet",
-        "rain14": 51,
-        "rainForecast7": 98.9,
-        "minForecast7": 17.1,
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 61.4,
+        "rainForecast7": 96.8,
+        "minForecast7": 16.4,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "99 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "97 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3450,24 +3456,24 @@
         "lat": 4.63,
         "lon": 96.85,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 25.9,
-          "tMin": 16.5,
-          "rain": 7.1,
-          "code": 80,
-          "cloud": 80,
+          "date": "2026-12-02",
+          "tMax": 26.6,
+          "tMin": 16.9,
+          "rain": 15.7,
+          "code": 81,
+          "cloud": 84,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 199.4,
-        "rainForecast7": 74.2,
+        "rain14": 186.8,
+        "rainForecast7": 58,
         "minForecast7": 16.7,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "74 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "58 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3479,20 +3485,26 @@
         "lat": -5.45,
         "lon": 105.27,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 31.9,
-          "tMin": 25.8,
-          "rain": 3.4,
+          "date": "2026-12-02",
+          "tMax": 34.5,
+          "tMin": 25.7,
+          "rain": 6.8,
           "code": 80,
-          "cloud": 89,
+          "cloud": 90,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 81.7,
-        "rainForecast7": 41,
-        "minForecast7": 24.2,
-        "alerts": []
+        "rain14": 84.4,
+        "rainForecast7": 50.6,
+        "minForecast7": 24.9,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "51 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "jimma",
@@ -3502,19 +3514,19 @@
         "lat": 7.67,
         "lon": 36.83,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 26.2,
-          "tMin": 13.9,
+          "date": "2026-12-02",
+          "tMax": 26,
+          "tMin": 14.4,
           "rain": 0,
           "code": 3,
-          "cloud": 44,
+          "cloud": 53,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 5.8,
-        "rainForecast7": 23.8,
-        "minForecast7": 12.9,
+        "rainForecast7": 6.2,
+        "minForecast7": 13.2,
         "alerts": []
       },
       {
@@ -3525,19 +3537,19 @@
         "lat": 14.16,
         "lon": -88.02,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 25.8,
-          "tMin": 17.3,
-          "rain": 2.2,
+          "date": "2026-12-02",
+          "tMax": 25.2,
+          "tMin": 16.4,
+          "rain": 2.3,
           "code": 51,
-          "cloud": 63,
+          "cloud": 60,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 29.5,
-        "rainForecast7": 6.9,
-        "minForecast7": 14.1,
+        "rain14": 29.3,
+        "rainForecast7": 6.3,
+        "minForecast7": 14.3,
         "alerts": []
       },
       {
@@ -3548,24 +3560,24 @@
         "lat": -11.05,
         "lon": -75.33,
         "current": {
-          "date": "2026-12-01",
-          "tMax": 31.3,
-          "tMin": 20.4,
-          "rain": 3.3,
-          "code": 55,
-          "cloud": 82,
+          "date": "2026-12-02",
+          "tMax": 27.3,
+          "tMin": 20.9,
+          "rain": 15.7,
+          "code": 81,
+          "cloud": 90,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 94.7,
-        "rainForecast7": 148.3,
-        "minForecast7": 19.9,
+        "rain14": 107.4,
+        "rainForecast7": 145.6,
+        "minForecast7": 20.3,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "148 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "146 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3580,7 +3592,7 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-02T15:15:15.892Z",
+      "fetchedAt": "2026-12-03T06:00:37.562Z",
       "lookbackHours": 504,
       "headlines": [
         {
@@ -3592,20 +3604,20 @@
           "published": "Tue, 01 Dec 2026 17:18:09 GMT"
         },
         {
-          "title": "Durian exports skyrocket to surpass 2025 full-year record",
-          "summary": "Vietnam exported $4 billion worth of durian in the first 10 months of this year, surpassing the record $3.86 billion it achieved in full-year 2025.",
-          "url": "https://e.vnexpress.net/news/business/economy/durian-exports-skyrocket-to-surpass-2025-full-year-record-5151450.html",
+          "title": "Gold prices rise",
+          "summary": "Vietnam gold prices increased Thursday morning as global rates remained flat, following a hike in the previous session.",
+          "url": "https://e.vnexpress.net/news/business/markets/gold-prices-rise-5151858.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 02 Dec 2026 16:38:29 +0700"
+          "published": "Thu, 03 Dec 2026 11:38:30 +0700"
         },
         {
-          "title": "Indonesian rupiah, Asia's worst-performing currency this year, hits record low",
-          "summary": "Indonesia's rupiah, Asia's worst-performing currency this year, hit a fresh record low against the dollar even as the central bank worked to shield the currency amid surging energy costs.",
-          "url": "https://e.vnexpress.net/news/business/markets/indonesian-rupiah-asia-s-worst-performing-currency-this-year-hits-record-low-5151482.html",
-          "publisher": "VnExpress International",
+          "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+          "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence Violence swept across Indonesia’s Papua region on Wednesday, with angry mobs burning homes, shops and vehicles and killing at least 17 people amid heightened…",
+          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+          "publisher": "The Guardian",
           "region": "Indonesia",
-          "published": "Wed, 02 Dec 2026 15:40:25 +0700"
+          "published": "Thu, 03 Dec 2026 02:48:06 GMT"
         },
         {
           "title": "All hostages rescued after Colombian security forces storm supermarket, police say",
@@ -3616,20 +3628,20 @@
           "published": "Wed, 25 Nov 2026 20:20:23 GMT"
         },
         {
-          "title": "Deadly floods across southern California and northern Mexico",
-          "summary": "Floods and landslides were triggered in Tijuana, Mexico and parts of southern California.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
+          "title": "Paraguay’s former first lady charged with money laundering",
+          "summary": "Paraguay’s former first lady faces money laundering charges over alleged cash payments to furnish her summer home.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
           "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Wed, 02 Dec 2026 08:49:38 +0000"
+          "published": "Thu, 03 Dec 2026 00:36:27 +0000"
         },
         {
-          "title": "Father and priest sentenced to death over murder of girl with albinism in Tanzania",
-          "summary": "The girl was abducted from her home in the northern Kagera region and later found dead.",
-          "url": "https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
+          "summary": "Antonio Guterres calls for urgent action, saying millions in the three African countries were facing acute hunger.",
+          "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "East Africa",
-          "published": "Wed, 02 Dec 2026 09:59:50 GMT"
+          "published": "Thu, 03 Dec 2026 00:15:55 +0000"
         },
         {
           "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
@@ -3640,20 +3652,20 @@
           "published": "Thu, 26 Nov 2026 12:00:22 GMT"
         },
         {
-          "title": "Singapore PM Lawrence Wong to visit Ho Chi Minh City",
-          "summary": "Singaporean Prime Minister and Minister for Finance Lawrence Wong will make an official visit to Ho Chi Minh City on Thursday at the invitation of Vietnamese Prime Minister Le Minh Hung.",
-          "url": "https://e.vnexpress.net/news/news/politics/singapore-pm-lawrence-wong-to-visit-ho-chi-minh-city-5151491.html",
+          "title": "Dollar strengthens against dong",
+          "summary": "The U.S. dollar rose against the Vietnamese dong Thursday morning as the greenback reached a 21-month high against major peers.",
+          "url": "https://e.vnexpress.net/news/business/markets/dollar-strengthens-against-dong-5151868.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 02 Dec 2026 15:13:16 +0700"
+          "published": "Thu, 03 Dec 2026 11:38:19 +0700"
         },
         {
-          "title": "Indonesia eyes up to 6% GDP growth in 2027",
-          "summary": "Indonesia's economy is expected to grow by up to 6% in 2027, driven by domestic activity, consumer spending and digital economy expansion, its central bank governor said.",
-          "url": "https://e.vnexpress.net/news/business/economy/indonesia-eyes-up-to-6-gdp-growth-in-2027-5150383.html",
+          "title": "Indonesian rupiah, Asia's worst-performing currency this year, hits record low",
+          "summary": "Indonesia's rupiah, Asia's worst-performing currency this year, hit a fresh record low against the dollar even as the central bank worked to shield the currency amid surging energy costs.",
+          "url": "https://e.vnexpress.net/news/business/markets/indonesian-rupiah-asia-s-worst-performing-currency-this-year-hits-record-low-5151482.html",
           "publisher": "VnExpress International",
           "region": "Indonesia",
-          "published": "Mon, 30 Nov 2026 10:16:36 +0700"
+          "published": "Wed, 02 Dec 2026 15:40:25 +0700"
         },
         {
           "title": "Colombia’s president arrives at scene of supermarket hostage siege in tourist city",
@@ -3664,20 +3676,20 @@
           "published": "Wed, 25 Nov 2026 03:57:11 GMT"
         },
         {
-          "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-          "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-          "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Paraguay charges ex-first lady with laundering money through summer house",
+          "summary": "Prosecutors widen probe to include former president Santiago Peña’s wife after bank collapse",
+          "url": "https://www.ft.com/content/abe76523-8a84-4652-8d5f-d68d7e0849bf?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "South & Central America",
-          "published": "Tue, 01 Dec 2026 22:32:29 GMT"
+          "published": "Wed, 02 Dec 2026 23:04:46 GMT"
         },
         {
-          "title": "Ugandan music legend Jose Chameleone dies aged 47",
-          "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Father and priest sentenced to death over murder of girl with albinism in Tanzania",
+          "summary": "The girl was abducted from her home in the northern Kagera region and later found dead.",
+          "url": "https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Wed, 02 Dec 2026 09:25:26 GMT"
+          "published": "Wed, 02 Dec 2026 09:59:50 GMT"
         },
         {
           "title": "How datacentres are driving an illegal mining rush in the Amazon ‘more devastating than gold’",
@@ -3688,27 +3700,22 @@
           "published": "Wed, 25 Nov 2026 13:00:27 GMT"
         },
         {
-          "title": "HCMC metro line adds daily services, extends operating hours to meet rising demand",
-          "summary": "Ho Chi Minh City’s Ben Thanh–Suoi Tien, curently the city's only metro line, is adding 18 to 20 daily train services starting Wednesday and extending operating hours on weekends and holidays to meet growing travel demand.",
-          "url": "https://e.vnexpress.net/news/news/traffic/hcmc-metro-line-adds-daily-services-extends-operating-hours-to-meet-rising-demand-5151460.html",
+          "title": "English to become compulsory from grade 1 in Vietnam",
+          "summary": "English will become a compulsory subject for students in grades 1 and 2 in Vietnam starting in the 2028-2029 academic year, replacing its current status as an optional class, while grade 6 students will be allowed to take a second foreign language.",
+          "url": "https://e.vnexpress.net/news/news/education/english-to-become-compulsory-from-grade-1-in-vietnam-5151830.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 02 Dec 2026 14:04:09 +0700"
+          "published": "Thu, 03 Dec 2026 10:55:21 +0700"
         }
       ],
-      "totalTagged": 92,
+      "totalTagged": 100,
       "feedsQueried": 14,
-      "errors": [
-        {
-          "feed": "The Guardian / Americas",
-          "error": "HTTP 403 for https://www.theguardian.com/world/americas/rss"
-        }
-      ],
+      "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-02T15:15:14.411Z",
+      "fetchedAt": "2026-12-03T06:00:36.428Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3834,13 +3841,13 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-02T15:15:13.404Z",
+      "fetchedAt": "2026-12-03T06:00:35.351Z",
       "article": {
-        "title": "Coffee Production in India Down Nearly 7% as Arabica Declines",
-        "summary": "India’s coffee production is forecast to decline 6.8% to 6.17 million 60-kilogram bags in market year 2026/27, driven by weather-related arabica losses, according to a new USDA Foreign Agricultural Service...",
-        "url": "https://dailycoffeenews.com/2026/11/30/coffee-production-in-india-down-nearly-7-as-arabica-declines/",
+        "title": "Millions of Smallholders Lack Support as Historic El Niño Arrives",
+        "summary": "Smallholder farmers produce significant percentages of the world’s food supply, including rice, cassava, cocoa, coffee and much more. This year’s historic El Niño is already adversely impacting smallholders in nations...",
+        "url": "https://dailycoffeenews.com/2026/12/02/millions-of-smallholders-lack-support-as-historic-el-nino-arrives/",
         "publisher": "Daily Coffee News",
-        "published": "Mon, 30 Nov 2026 13:50:44 +0000"
+        "published": "Wed, 02 Dec 2026 14:59:06 +0000"
       },
       "considered": 10
     }
@@ -4160,40 +4167,40 @@
   },
   "status": [
     {
-      "source": "weather",
-      "ok": true,
-      "ms": 163
-    },
-    {
       "source": "daily-read",
       "ok": true,
-      "ms": 227
+      "ms": 276
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 556
+      "ms": 601
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1236
-    },
-    {
-      "source": "fx",
-      "ok": true,
-      "ms": 2132
+      "ms": 1355
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2720
+      "ms": 2492
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 5291,
+      "ms": 3217,
       "error": "Table 5 (certified stocks) not found"
+    },
+    {
+      "source": "fx",
+      "ok": true,
+      "ms": 16422
+    },
+    {
+      "source": "weather",
+      "ok": true,
+      "ms": 22826
     }
   ]
 }

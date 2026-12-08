@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:07:02.777Z",
+  "generatedAt": "2026-12-08T06:13:23.659Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,7 +26,7 @@
       "frontMonth": {
         "code": "KCZ26",
         "label": "Dec 2026",
-        "close": 269,
+        "close": 273.1,
         "volume": 3
       },
       "rolled": true,
@@ -35,56 +35,56 @@
         {
           "code": "KCZ26",
           "label": "Dec 2026",
-          "close": 269,
+          "close": 273.1,
           "volume": 3
         },
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 267.35,
-          "volume": 14650
+          "close": 269.4,
+          "volume": 15052
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 261.55,
-          "volume": 6154
+          "close": 263.2,
+          "volume": 6400
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 256.55,
-          "volume": 2155
+          "close": 258.05,
+          "volume": 2198
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 253.3,
-          "volume": 1080
+          "close": 253.35,
+          "volume": 1092
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 248.1,
-          "volume": 338
+          "close": 248.25,
+          "volume": 343
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 243.5,
-          "volume": 112
+          "close": 244,
+          "volume": 113
         }
       ],
       "quote": {
-        "last": 267.45,
+        "last": 267.8,
         "open": 267.45001220703125,
         "high": 270.29998779296875,
         "low": 263.1499938964844,
         "previousClose": 267.95001220703125,
-        "change": -0.5,
-        "changePct": -0.187,
-        "volume": 14543,
-        "asOf": "2026-12-07T17:45:28.000Z"
+        "change": -0.15,
+        "changePct": -0.056,
+        "volume": 10839,
+        "asOf": "2026-12-07T18:29:59.000Z"
       },
       "bars": [
         {
@@ -2637,22 +2637,22 @@
           "high": 272.3500061035156,
           "low": 267,
           "close": 267.95001220703125,
-          "volume": 13085
+          "volume": 10839
         },
         {
           "date": "2026-12-07",
           "open": 267.45001220703125,
           "high": 270.29998779296875,
           "low": 263.1499938964844,
-          "close": 267.45001220703125,
-          "volume": 14543
+          "close": 269.3999938964844,
+          "volume": 10839
         }
       ],
       "crossCheck": {
-        "tradingView": 267.35,
-        "yahoo": 267.45,
-        "diff": -0.1,
-        "diffPct": -0.037,
+        "tradingView": 269.4,
+        "yahoo": 267.8,
+        "diff": 1.6,
+        "diffPct": 0.597,
         "agree": true
       },
       "sources": [
@@ -2669,14 +2669,14 @@
       ],
       "technicals": {
         "observations": 502,
-        "sma20": 270.17250061035156,
-        "sma50": 278.6029998779297,
-        "sma200": 276.24699996948243,
-        "rsi14": 45.37275773743866,
+        "sma20": 270.2699996948242,
+        "sma50": 278.6419995117187,
+        "sma200": 276.2567498779297,
+        "rsi14": 47.11223901417407,
         "macd": {
-          "line": -2.913324188162676,
-          "signal": -3.1298097959533324,
-          "histogram": 0.2164856077906565
+          "line": -2.757770093277543,
+          "signal": -3.098698976976306,
+          "histogram": 0.34092888369876295
         },
         "atr14": 8.682397108507333,
         "donchian20": {
@@ -2687,23 +2687,19 @@
         "levels": {
           "support": [
             {
+              "price": 268.20001220703125,
+              "date": "2025-04-07"
+            },
+            {
               "price": 262.6000061035156,
               "date": "2026-09-23"
             },
             {
               "price": 262.1499938964844,
               "date": "2026-11-11"
-            },
-            {
-              "price": 261.1000061035156,
-              "date": "2026-03-16"
             }
           ],
           "resistance": [
-            {
-              "price": 268.6000061035156,
-              "date": "2025-07-16"
-            },
             {
               "price": 272.6499938964844,
               "date": "2026-04-15"
@@ -2711,6 +2707,10 @@
             {
               "price": 275.04998779296875,
               "date": "2026-05-05"
+            },
+            {
+              "price": 280.8500061035156,
+              "date": "2026-03-26"
             }
           ]
         },
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-07T18:05:57.976Z",
+    "fetchedAt": "2026-12-08T06:13:20.939Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3277,24 +3277,24 @@
         "lat": -21.55,
         "lon": -45.43,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 20.7,
-          "tMin": 16,
-          "rain": 11.5,
-          "code": 80,
-          "cloud": 100,
+          "date": "2026-12-07",
+          "tMax": 22.3,
+          "tMin": 17.7,
+          "rain": 20,
+          "code": 95,
+          "cloud": 95,
           "observed": true
         },
-        "condition": "wet",
-        "conditionLabel": "Wet",
-        "rain14": 136.4,
-        "rainForecast7": 74.5,
-        "minForecast7": 17.5,
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 142.5,
+        "rainForecast7": 70.5,
+        "minForecast7": 17.3,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "75 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "71 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3306,24 +3306,24 @@
         "lat": -18.94,
         "lon": -46.99,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 23.6,
-          "tMin": 18.8,
-          "rain": 8.7,
-          "code": 81,
-          "cloud": 99,
+          "date": "2026-12-07",
+          "tMax": 22.8,
+          "tMin": 18.9,
+          "rain": 12.3,
+          "code": 95,
+          "cloud": 100,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 128.2,
-        "rainForecast7": 61.3,
-        "minForecast7": 18.5,
+        "rain14": 135,
+        "rainForecast7": 55.2,
+        "minForecast7": 18.4,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "61 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "55 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3335,19 +3335,19 @@
         "lat": -19.39,
         "lon": -40.07,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 26.8,
-          "tMin": 22,
-          "rain": 1.3,
+          "date": "2026-12-07",
+          "tMax": 32.1,
+          "tMin": 22.9,
+          "rain": 1.1,
           "code": 51,
-          "cloud": 96,
+          "cloud": 75,
           "observed": true
         },
-        "condition": "wet",
-        "conditionLabel": "Wet",
-        "rain14": 40.6,
-        "rainForecast7": 9.1,
-        "minForecast7": 22.9,
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
+        "rain14": 39.7,
+        "rainForecast7": 15.4,
+        "minForecast7": 23.3,
         "alerts": []
       },
       {
@@ -3358,19 +3358,19 @@
         "lat": 12.68,
         "lon": 108.05,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 29.9,
-          "tMin": 22,
-          "rain": 0.1,
+          "date": "2026-12-07",
+          "tMax": 31,
+          "tMin": 22.7,
+          "rain": 0.8,
           "code": 51,
-          "cloud": 59,
+          "cloud": 42,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 54.6,
-        "rainForecast7": 8.4,
-        "minForecast7": 22,
+        "rain14": 55.4,
+        "rainForecast7": 4.2,
+        "minForecast7": 22.7,
         "alerts": []
       },
       {
@@ -3381,19 +3381,19 @@
         "lat": 11.55,
         "lon": 107.81,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 28.9,
-          "tMin": 19.9,
-          "rain": 1.9,
+          "date": "2026-12-07",
+          "tMax": 28.8,
+          "tMin": 20.5,
+          "rain": 0.3,
           "code": 51,
-          "cloud": 70,
+          "cloud": 47,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 40.4,
-        "rainForecast7": 24.4,
-        "minForecast7": 17.8,
+        "rain14": 40.7,
+        "rainForecast7": 20.3,
+        "minForecast7": 18.3,
         "alerts": []
       },
       {
@@ -3404,20 +3404,26 @@
         "lat": 1.85,
         "lon": -76.05,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 28.2,
-          "tMin": 18.5,
-          "rain": 2.7,
-          "code": 80,
-          "cloud": 87,
+          "date": "2026-12-07",
+          "tMax": 24.7,
+          "tMin": 17.5,
+          "rain": 10.4,
+          "code": 81,
+          "cloud": 92,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 74.9,
-        "rainForecast7": 48.4,
-        "minForecast7": 17.3,
-        "alerts": []
+        "rain14": 79,
+        "rainForecast7": 63.8,
+        "minForecast7": 16.9,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "64 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "antioquia",
@@ -3427,19 +3433,19 @@
         "lat": 6.25,
         "lon": -75.56,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 25.4,
-          "tMin": 19.2,
-          "rain": 30,
-          "code": 81,
-          "cloud": 99,
+          "date": "2026-12-07",
+          "tMax": 25.9,
+          "tMin": 18,
+          "rain": 11.3,
+          "code": 80,
+          "cloud": 85,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 95.4,
-        "rainForecast7": 40.1,
-        "minForecast7": 17.1,
+        "rain14": 105.7,
+        "rainForecast7": 35.1,
+        "minForecast7": 16.8,
         "alerts": []
       },
       {
@@ -3450,24 +3456,24 @@
         "lat": 4.63,
         "lon": 96.85,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 24,
-          "tMin": 18,
-          "rain": 16.1,
+          "date": "2026-12-07",
+          "tMax": 25.4,
+          "tMin": 17.7,
+          "rain": 10.4,
           "code": 81,
-          "cloud": 96,
+          "cloud": 80,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 192.9,
-        "rainForecast7": 61.3,
-        "minForecast7": 16.8,
+        "rain14": 203.3,
+        "rainForecast7": 84.7,
+        "minForecast7": 16.7,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "61 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "85 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3479,24 +3485,24 @@
         "lat": -5.45,
         "lon": 105.27,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 33.4,
-          "tMin": 27.4,
-          "rain": 2.7,
-          "code": 53,
-          "cloud": 90,
+          "date": "2026-12-07",
+          "tMax": 33.2,
+          "tMin": 26.7,
+          "rain": 9.8,
+          "code": 81,
+          "cloud": 81,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 49.1,
-        "rainForecast7": 106.8,
-        "minForecast7": 24.1,
+        "rain14": 58.9,
+        "rainForecast7": 63.7,
+        "minForecast7": 24.6,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "107 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "64 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3508,19 +3514,19 @@
         "lat": 7.67,
         "lon": 36.83,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 24,
-          "tMin": 12.9,
-          "rain": 1.4,
+          "date": "2026-12-07",
+          "tMax": 25.6,
+          "tMin": 13.3,
+          "rain": 0.3,
           "code": 51,
-          "cloud": 80,
+          "cloud": 50,
           "observed": true
         },
-        "condition": "wet",
-        "conditionLabel": "Wet",
-        "rain14": 20.3,
-        "rainForecast7": 1.8,
-        "minForecast7": 13,
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
+        "rain14": 20.5,
+        "rainForecast7": 3.1,
+        "minForecast7": 12.7,
         "alerts": []
       },
       {
@@ -3531,19 +3537,19 @@
         "lat": 14.16,
         "lon": -88.02,
         "current": {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "tMax": 27.6,
-          "tMin": 13.6,
-          "rain": 0.8,
-          "code": 53,
-          "cloud": 48,
+          "tMin": 15,
+          "rain": 1.4,
+          "code": 51,
+          "cloud": 40,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 29.2,
-        "rainForecast7": 10.2,
-        "minForecast7": 13.8,
+        "rain14": 29.5,
+        "rainForecast7": 7.3,
+        "minForecast7": 13.9,
         "alerts": []
       },
       {
@@ -3554,24 +3560,24 @@
         "lat": -11.05,
         "lon": -75.33,
         "current": {
-          "date": "2026-12-06",
-          "tMax": 29.6,
-          "tMin": 19.9,
-          "rain": 1.7,
+          "date": "2026-12-07",
+          "tMax": 29.3,
+          "tMin": 21.5,
+          "rain": 6.6,
           "code": 80,
-          "cloud": 86,
+          "cloud": 93,
           "observed": true
         },
-        "condition": "very-wet",
-        "conditionLabel": "Very wet",
-        "rain14": 136.9,
-        "rainForecast7": 67.1,
-        "minForecast7": 20.6,
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 139.8,
+        "rainForecast7": 83,
+        "minForecast7": 20.1,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "67 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "83 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3586,24 +3592,24 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-07T18:06:00.119Z",
+      "fetchedAt": "2026-12-08T06:13:23.657Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Lula needs to do much more to save the Brazilian Amazon",
-          "summary": "He may have reversed some damage done by Bolsonaro but will need to act more aggressively to face down a hostile Congress",
-          "url": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607",
-          "publisher": "Financial Times",
+          "title": "Brazilian scientists discover world’s largest tropical marine forest",
+          "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
+          "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Brazil",
-          "published": "Mon, 07 Dec 2026 17:24:10 GMT"
+          "published": "Tue, 08 Dec 2026 04:00:16 +0000"
         },
         {
-          "title": "Vietnam's Party General Secretary and President To Lam to attend G20 Summit in US",
-          "summary": "Vietnam's Party General Secretary and President To Lam will attend the 2026 G20 Summit and hold bilateral meetings in the U.S. from Dec. 12 -15.",
-          "url": "https://e.vnexpress.net/news/news/politics/vietnam-s-party-general-secretary-and-president-to-lam-to-attend-g20-summit-in-us-5153438.html",
+          "title": "Dollar drops 0.11% against dong",
+          "summary": "The U.S. dollar fell 0.11% against the Vietnamese dong on Tuesday, its third session in decline.",
+          "url": "https://e.vnexpress.net/news/business/markets/dollar-drops-0-11-against-dong-5153595.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Mon, 07 Dec 2026 20:29:42 +0700"
+          "published": "Tue, 08 Dec 2026 11:59:58 +0700"
         },
         {
           "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
@@ -3622,20 +3628,20 @@
           "published": "Thu, 03 Dec 2026 10:06:02 GMT"
         },
         {
-          "title": "Mexico raises minimum wage by double digits for ninth time",
-          "summary": "Basic salary is almost four times 2018 levels at $17.55 per day, but some economists warn it could now hurt formal job creation",
-          "url": "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+          "summary": "Thousands took to the streets of Mexico City and other cities in a nationwide protest against electoral rules.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Mon, 07 Dec 2026 16:06:58 GMT"
+          "published": "Mon, 07 Dec 2026 21:54:10 +0000"
         },
         {
-          "title": "Nigeria declared free of Ebola after 42-day monitoring period",
-          "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
-          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+          "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought…",
+          "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+          "publisher": "The Guardian",
           "region": "East Africa",
-          "published": "Mon, 07 Dec 2026 11:52:50 GMT"
+          "published": "Tue, 08 Dec 2026 05:00:51 GMT"
         },
         {
           "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
@@ -3646,12 +3652,12 @@
           "published": "Mon, 07 Dec 2026 11:00:24 GMT"
         },
         {
-          "title": "Hanoi plans 86-story Trump Tower worth $919M",
-          "summary": "Hanoi has unveiled plans to build a 360-meter Trump Tower at an estimated cost of VND23.87 trillion (US$919 million), potentially making it one of the city's tallest buildings.",
-          "url": "https://e.vnexpress.net/news/business/property/hanoi-plans-86-story-trump-tower-worth-919m-5153375.html",
+          "title": "Vietnam shifts toward higher-value electronics manufacturing: DigiKey executive",
+          "summary": "Vietnam is moving beyond its role as a cost-competitive manufacturing hub as research, product development and higher-value production expand, according to Tony Ng, DigiKey's vice president of business development for Asia Pacific.",
+          "url": "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Mon, 07 Dec 2026 17:07:39 +0700"
+          "published": "Tue, 08 Dec 2026 11:00:00 +0700"
         },
         {
           "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
@@ -3670,20 +3676,20 @@
           "published": "Wed, 25 Nov 2026 20:20:23 GMT"
         },
         {
-          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-          "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South…",
-          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-          "publisher": "The Guardian",
+          "title": "Mayor of Mexico resort town among officials arrested in corruption probe",
+          "summary": "Four mayors as well as police chiefs and councillors have been arrested in Mexico state.",
+          "url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "South & Central America",
-          "published": "Fri, 04 Dec 2026 14:14:50 GMT"
+          "published": "Fri, 04 Dec 2026 12:18:09 GMT"
         },
         {
-          "title": "Nine members of popular Tanzania gospel band killed in deadly road crash",
-          "summary": "The gospel band is known for its energetic performances and a distinctive sound blending contemporary gospel with African musical styles.",
-          "url": "https://www.bbc.co.uk/news/articles/cme87jz06jyeo?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+          "summary": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Mon, 07 Dec 2026 06:43:49 GMT"
+          "published": "Tue, 08 Dec 2026 05:00:20 GMT"
         },
         {
           "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow",
@@ -3694,22 +3700,27 @@
           "published": "Sun, 06 Dec 2026 15:11:22 GMT"
         },
         {
-          "title": "Vietnamese UNESCO tourism hotspot lays groundwork for international airport",
-          "summary": "The Civil Aviation Authority of Vietnam has asked the Ministry of Construction to appraise and approve the outline for a detailed master plan of Ninh Binh International Airport near Hanoi, which is slated to handle 5 million passengers a year by 2050.",
-          "url": "https://e.vnexpress.net/news/news/traffic/vietnamese-unesco-tourism-hotspot-lays-groundwork-for-international-airport-5153310.html",
+          "title": "HCMC mulls over extending free public bus rides through 2027",
+          "summary": "Ho Chi Minh City authorities are considering covering 100% of bus fares for all passengers on intra-city routes throughout 2027, extending a fare-free program that has been in place since July this year.",
+          "url": "https://e.vnexpress.net/news/news/traffic/hcmc-mulls-over-extending-free-public-bus-rides-through-2027-5153613.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Mon, 07 Dec 2026 15:49:16 +0700"
+          "published": "Tue, 08 Dec 2026 10:42:00 +0700"
         }
       ],
-      "totalTagged": 91,
+      "totalTagged": 93,
       "feedsQueried": 14,
-      "errors": [],
+      "errors": [
+        {
+          "feed": "The Guardian / Americas",
+          "error": "HTTP 403 for https://www.theguardian.com/world/americas/rss"
+        }
+      ],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-07T18:05:58.876Z",
+      "fetchedAt": "2026-12-08T06:13:22.140Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3853,7 +3864,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-07T18:05:57.929Z",
+      "fetchedAt": "2026-12-08T06:13:20.997Z",
       "article": {
         "title": "Millions of Smallholders Lack Support as Historic El Niño Arrives",
         "summary": "Smallholder farmers produce significant percentages of the world’s food supply, including rice, cassava, cocoa, coffee and much more. This year’s historic El Niño is already adversely impacting smallholders in nations...",
@@ -4179,40 +4190,40 @@
   },
   "status": [
     {
+      "source": "weather",
+      "ok": true,
+      "ms": 186
+    },
+    {
       "source": "daily-read",
       "ok": true,
       "ms": 236
     },
     {
-      "source": "weather",
-      "ok": true,
-      "ms": 292
-    },
-    {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 431
-    },
-    {
-      "source": "weekly-recap",
-      "ok": true,
-      "ms": 1186
-    },
-    {
-      "source": "origin-wire",
-      "ok": true,
-      "ms": 2434
+      "ms": 571
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 2799,
+      "ms": 1336,
       "error": "Table 5 (certified stocks) not found"
+    },
+    {
+      "source": "weekly-recap",
+      "ok": true,
+      "ms": 1382
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 65092
+      "ms": 1588
+    },
+    {
+      "source": "origin-wire",
+      "ok": true,
+      "ms": 2903
     }
   ]
 }

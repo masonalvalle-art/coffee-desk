@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:13:23.659Z",
+  "generatedAt": "2026-12-08T17:30:59.896Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -41,60 +41,52 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 269.4,
-          "volume": 15052
+          "close": 270.6,
+          "volume": 10813
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 263.2,
-          "volume": 6400
+          "close": 264.1,
+          "volume": 5313
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 258.05,
-          "volume": 2198
+          "close": 259.4,
+          "volume": 2041
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 253.35,
-          "volume": 1092
+          "close": 254.4,
+          "volume": 530
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 248.25,
-          "volume": 343
+          "close": 249.7,
+          "volume": 117
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 244,
-          "volume": 113
+          "close": 245.1,
+          "volume": 37
         }
       ],
       "quote": {
-        "last": 267.8,
-        "open": 267.45001220703125,
-        "high": 270.29998779296875,
-        "low": 263.1499938964844,
-        "previousClose": 267.95001220703125,
-        "change": -0.15,
-        "changePct": -0.056,
-        "volume": 10839,
-        "asOf": "2026-12-07T18:29:59.000Z"
+        "last": 270.25,
+        "open": 267.79998779296875,
+        "high": 271.6000061035156,
+        "low": 264.1000061035156,
+        "previousClose": 269.3999938964844,
+        "change": 0.85,
+        "changePct": 0.316,
+        "volume": 10510,
+        "asOf": "2026-12-08T17:10:42.000Z"
       },
       "bars": [
-        {
-          "date": "2025-08-29",
-          "open": 311.8500061035156,
-          "high": 318.79998779296875,
-          "low": 311.3999938964844,
-          "close": 317.6499938964844,
-          "volume": 227
-        },
         {
           "date": "2025-09-02",
           "open": 306.8999938964844,
@@ -2646,13 +2638,21 @@
           "low": 263.1499938964844,
           "close": 269.3999938964844,
           "volume": 10839
+        },
+        {
+          "date": "2026-12-08",
+          "open": 267.79998779296875,
+          "high": 271.6000061035156,
+          "low": 264.1000061035156,
+          "close": 270.25,
+          "volume": 10510
         }
       ],
       "crossCheck": {
-        "tradingView": 269.4,
-        "yahoo": 267.8,
-        "diff": 1.6,
-        "diffPct": 0.597,
+        "tradingView": 270.6,
+        "yahoo": 270.25,
+        "diff": 0.35,
+        "diffPct": 0.13,
         "agree": true
       },
       "sources": [
@@ -2668,17 +2668,17 @@
         }
       ],
       "technicals": {
-        "observations": 502,
-        "sma20": 270.2699996948242,
-        "sma50": 278.6419995117187,
-        "sma200": 276.2567498779297,
-        "rsi14": 47.11223901417407,
+        "observations": 503,
+        "sma20": 270.41999969482424,
+        "sma50": 278.4289996337891,
+        "sma200": 276.2994998168945,
+        "rsi14": 47.92599667630108,
         "macd": {
-          "line": -2.757770093277543,
-          "signal": -3.098698976976306,
-          "histogram": 0.34092888369876295
+          "line": -2.500487528311112,
+          "signal": -2.9790566872432676,
+          "histogram": 0.4785691589321557
         },
-        "atr14": 8.682397108507333,
+        "atr14": 8.59794017218538,
         "donchian20": {
           "high": 283.3500061035156,
           "low": 258.6499938964844,
@@ -2687,16 +2687,16 @@
         "levels": {
           "support": [
             {
+              "price": 270,
+              "date": "2026-02-06"
+            },
+            {
               "price": 268.20001220703125,
               "date": "2025-04-07"
             },
             {
               "price": 262.6000061035156,
               "date": "2026-09-23"
-            },
-            {
-              "price": 262.1499938964844,
-              "date": "2026-11-11"
             }
           ],
           "resistance": [
@@ -2719,29 +2719,25 @@
           "low": 222.75
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
-        "basis": "502 daily bars for KCH27"
+        "basis": "503 daily bars for KCH27"
       },
       "barsPublished": 320,
-      "barsAnalysed": 502
+      "barsAnalysed": 503
     }
   },
   "fx": {
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-08",
     "pairs": {
       "GBPUSD": {
         "pair": "GBP/USD",
-        "rate": 1.2986,
-        "previous": 1.2949,
+        "rate": 1.2991,
+        "previous": 1.2986,
         "dp": 4,
         "note": "Sterling stronger means a dollar-priced contract costs a UK buyer less.",
-        "change": 0.0037,
-        "changePct": 0.286,
-        "change1m": -2.98,
+        "change": 0.0005,
+        "changePct": 0.039,
+        "change1m": -3.17,
         "history": [
-          {
-            "date": "2026-09-15",
-            "rate": 1.3483
-          },
           {
             "date": "2026-09-16",
             "rate": 1.3456
@@ -2977,23 +2973,23 @@
           {
             "date": "2026-12-07",
             "rate": 1.2986
+          },
+          {
+            "date": "2026-12-08",
+            "rate": 1.2991
           }
         ]
       },
       "USDBRL": {
         "pair": "USD/BRL",
-        "rate": 5.6878,
-        "previous": 5.7035,
+        "rate": 5.7637,
+        "previous": 5.6878,
         "dp": 4,
         "note": "A weaker real encourages Brazilian producer selling.",
-        "change": -0.0157,
-        "changePct": -0.275,
-        "change1m": 3.35,
+        "change": 0.0759,
+        "changePct": 1.334,
+        "change1m": 4.48,
         "history": [
-          {
-            "date": "2026-09-15",
-            "rate": 5.1512
-          },
           {
             "date": "2026-09-16",
             "rate": 5.1459
@@ -3229,14 +3225,18 @@
           {
             "date": "2026-12-07",
             "rate": 5.6878
+          },
+          {
+            "date": "2026-12-08",
+            "rate": 5.7637
           }
         ]
       }
     },
     "ptax": {
-      "buy": 5.67,
-      "sell": 5.6706,
-      "quotedAt": "2026-12-07 13:08:17.76025"
+      "buy": 5.772,
+      "sell": 5.7726,
+      "quotedAt": "2026-12-08 13:05:25.166955"
     },
     "sources": [
       {
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-08T06:13:20.939Z",
+    "fetchedAt": "2026-12-08T17:30:58.373Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3282,19 +3282,19 @@
           "tMin": 17.7,
           "rain": 20,
           "code": 95,
-          "cloud": 95,
+          "cloud": 97,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 142.5,
-        "rainForecast7": 70.5,
-        "minForecast7": 17.3,
+        "rainForecast7": 56.1,
+        "minForecast7": 17.1,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "71 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "56 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3308,24 +3308,18 @@
         "current": {
           "date": "2026-12-07",
           "tMax": 22.8,
-          "tMin": 18.9,
+          "tMin": 18,
           "rain": 12.3,
           "code": 95,
-          "cloud": 100,
+          "cloud": 99,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 135,
-        "rainForecast7": 55.2,
-        "minForecast7": 18.4,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "55 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "rainForecast7": 39.6,
+        "minForecast7": 16,
+        "alerts": []
       },
       {
         "key": "espirito-santo",
@@ -3340,14 +3334,14 @@
           "tMin": 22.9,
           "rain": 1.1,
           "code": 51,
-          "cloud": 75,
+          "cloud": 72,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 39.7,
-        "rainForecast7": 15.4,
-        "minForecast7": 23.3,
+        "rainForecast7": 6.2,
+        "minForecast7": 23.6,
         "alerts": []
       },
       {
@@ -3368,9 +3362,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 55.4,
-        "rainForecast7": 4.2,
-        "minForecast7": 22.7,
+        "rain14": 55.2,
+        "rainForecast7": 4,
+        "minForecast7": 21.9,
         "alerts": []
       },
       {
@@ -3391,9 +3385,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 40.7,
-        "rainForecast7": 20.3,
-        "minForecast7": 18.3,
+        "rain14": 40.1,
+        "rainForecast7": 25.3,
+        "minForecast7": 16.1,
         "alerts": []
       },
       {
@@ -3407,21 +3401,21 @@
           "date": "2026-12-07",
           "tMax": 24.7,
           "tMin": 17.5,
-          "rain": 10.4,
+          "rain": 8.1,
           "code": 81,
-          "cloud": 92,
+          "cloud": 91,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 79,
-        "rainForecast7": 63.8,
+        "rain14": 76.7,
+        "rainForecast7": 52.1,
         "minForecast7": 16.9,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "64 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "52 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3435,17 +3429,17 @@
         "current": {
           "date": "2026-12-07",
           "tMax": 25.9,
-          "tMin": 18,
+          "tMin": 18.3,
           "rain": 11.3,
           "code": 80,
-          "cloud": 85,
+          "cloud": 82,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 105.7,
-        "rainForecast7": 35.1,
-        "minForecast7": 16.8,
+        "rainForecast7": 34.6,
+        "minForecast7": 16.5,
         "alerts": []
       },
       {
@@ -3466,14 +3460,14 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 203.3,
-        "rainForecast7": 84.7,
-        "minForecast7": 16.7,
+        "rain14": 169.5,
+        "rainForecast7": 92.1,
+        "minForecast7": 16.9,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "85 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "92 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3495,14 +3489,14 @@
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 58.9,
-        "rainForecast7": 63.7,
-        "minForecast7": 24.6,
+        "rain14": 57.4,
+        "rainForecast7": 84.2,
+        "minForecast7": 24.7,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "64 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "84 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3525,8 +3519,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 20.5,
-        "rainForecast7": 3.1,
-        "minForecast7": 12.7,
+        "rainForecast7": 3.4,
+        "minForecast7": 13.1,
         "alerts": []
       },
       {
@@ -3540,16 +3534,16 @@
           "date": "2026-12-07",
           "tMax": 27.6,
           "tMin": 15,
-          "rain": 1.4,
+          "rain": 1.3,
           "code": 51,
-          "cloud": 40,
+          "cloud": 38,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 29.5,
-        "rainForecast7": 7.3,
-        "minForecast7": 13.9,
+        "rain14": 29.4,
+        "rainForecast7": 6.5,
+        "minForecast7": 14.4,
         "alerts": []
       },
       {
@@ -3562,22 +3556,22 @@
         "current": {
           "date": "2026-12-07",
           "tMax": 29.3,
-          "tMin": 21.5,
-          "rain": 6.6,
-          "code": 80,
+          "tMin": 21.8,
+          "rain": 3.7,
+          "code": 53,
           "cloud": 93,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 139.8,
-        "rainForecast7": 83,
+        "rain14": 136.9,
+        "rainForecast7": 75.7,
         "minForecast7": 20.1,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "83 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "76 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3592,32 +3586,32 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-08T06:13:23.657Z",
+      "fetchedAt": "2026-12-08T17:30:59.894Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Brazilian scientists discover world’s largest tropical marine forest",
-          "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
-          "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+          "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the…",
+          "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+          "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Tue, 08 Dec 2026 04:00:16 +0000"
+          "published": "Mon, 07 Dec 2026 11:00:24 GMT"
         },
         {
-          "title": "Dollar drops 0.11% against dong",
-          "summary": "The U.S. dollar fell 0.11% against the Vietnamese dong on Tuesday, its third session in decline.",
-          "url": "https://e.vnexpress.net/news/business/markets/dollar-drops-0-11-against-dong-5153595.html",
+          "title": "31 Chinese nationals go on trial in Vietnam for posing as women online to scam Japanese men seeking love",
+          "summary": "31 Chinese nationals went on trial in Ho Chi Minh City on Tuesday, accused of posing as women on dating apps to lure Japanese men into fake shopping and cryptocurrency schemes that took more than 87 million yen (US$542,000).",
+          "url": "https://e.vnexpress.net/news/news/crime/31-chinese-nationals-go-on-trial-in-vietnam-for-posing-as-women-online-to-scam-japanese-men-seeking-love-5153895.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 08 Dec 2026 11:59:58 +0700"
+          "published": "Tue, 08 Dec 2026 20:13:59 +0700"
         },
         {
-          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across…",
-          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-          "publisher": "The Guardian",
+          "title": "Indonesia’s military evacuates thousands from Papua after riots",
+          "summary": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Indonesia",
-          "published": "Fri, 04 Dec 2026 14:46:45 GMT"
+          "published": "Tue, 08 Dec 2026 15:04:42 +0000"
         },
         {
           "title": "British charity runner in critical condition after Colombia road incident",
@@ -3628,68 +3622,20 @@
           "published": "Thu, 03 Dec 2026 10:06:02 GMT"
         },
         {
-          "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-          "summary": "Thousands took to the streets of Mexico City and other cities in a nationwide protest against electoral rules.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "region": "South & Central America",
-          "published": "Mon, 07 Dec 2026 21:54:10 +0000"
-        },
-        {
-          "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-          "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought…",
-          "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
-          "publisher": "The Guardian",
-          "region": "East Africa",
-          "published": "Tue, 08 Dec 2026 05:00:51 GMT"
-        },
-        {
-          "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
-          "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the…",
-          "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
-          "publisher": "The Guardian",
-          "region": "Brazil",
-          "published": "Mon, 07 Dec 2026 11:00:24 GMT"
-        },
-        {
-          "title": "Vietnam shifts toward higher-value electronics manufacturing: DigiKey executive",
-          "summary": "Vietnam is moving beyond its role as a cost-competitive manufacturing hub as research, product development and higher-value production expand, according to Tony Ng, DigiKey's vice president of business development for Asia Pacific.",
-          "url": "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html",
-          "publisher": "VnExpress International",
-          "region": "Vietnam",
-          "published": "Tue, 08 Dec 2026 11:00:00 +0700"
-        },
-        {
-          "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-          "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence. Violence has swept across Indonesia’s Papua region, with angry mobs burning homes, shops and vehicles and killing at least 38 people amid heightened…",
-          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-          "publisher": "The Guardian",
-          "region": "Indonesia",
-          "published": "Thu, 03 Dec 2026 13:55:56 GMT"
-        },
-        {
-          "title": "All hostages rescued after Colombian security forces storm supermarket, police say",
-          "summary": "Unclear if ‘hostage-taker’ who was killed may have been a hostage as daylong siege in Cartagena shopping centre ends Colombian police have stormed a supermarket in one of the country’s most popular tourist cities, ending a daylong siege in which all the…",
-          "url": "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
-          "publisher": "The Guardian",
-          "region": "Colombia",
-          "published": "Wed, 25 Nov 2026 20:20:23 GMT"
-        },
-        {
-          "title": "Mayor of Mexico resort town among officials arrested in corruption probe",
-          "summary": "Four mayors as well as police chiefs and councillors have been arrested in Mexico state.",
-          "url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
-          "region": "South & Central America",
-          "published": "Fri, 04 Dec 2026 12:18:09 GMT"
-        },
-        {
-          "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-          "summary": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
           "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
+          "region": "South & Central America",
+          "published": "Tue, 08 Dec 2026 16:42:33 GMT"
+        },
+        {
+          "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+          "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a…",
+          "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+          "publisher": "The Guardian",
           "region": "East Africa",
-          "published": "Tue, 08 Dec 2026 05:00:20 GMT"
+          "published": "Tue, 08 Dec 2026 12:40:52 GMT"
         },
         {
           "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow",
@@ -3700,34 +3646,132 @@
           "published": "Sun, 06 Dec 2026 15:11:22 GMT"
         },
         {
-          "title": "HCMC mulls over extending free public bus rides through 2027",
-          "summary": "Ho Chi Minh City authorities are considering covering 100% of bus fares for all passengers on intra-city routes throughout 2027, extending a fare-free program that has been in place since July this year.",
-          "url": "https://e.vnexpress.net/news/news/traffic/hcmc-mulls-over-extending-free-public-bus-rides-through-2027-5153613.html",
+          "title": "Vietnamese physicist returns home from US under Hanoi talent program",
+          "summary": "After initially struggling to understand basic English during his first days studying abroad, Vietnamese physicist To Duy Quang went on to conduct research in France and the U.S. before returning home under a university talent recruitment program.",
+          "url": "https://e.vnexpress.net/news/news/education/vietnamese-physicist-returns-home-from-us-under-hanoi-talent-program-5153202.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 08 Dec 2026 10:42:00 +0700"
-        }
-      ],
-      "totalTagged": 93,
-      "feedsQueried": 14,
-      "errors": [
+          "published": "Tue, 08 Dec 2026 20:01:37 +0700"
+        },
         {
-          "feed": "The Guardian / Americas",
-          "error": "HTTP 403 for https://www.theguardian.com/world/americas/rss"
+          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across…",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "publisher": "The Guardian",
+          "region": "Indonesia",
+          "published": "Fri, 04 Dec 2026 14:46:45 GMT"
+        },
+        {
+          "title": "All hostages rescued after Colombian security forces storm supermarket, police say",
+          "summary": "Unclear if ‘hostage-taker’ who was killed may have been a hostage as daylong siege in Cartagena shopping centre ends Colombian police have stormed a supermarket in one of the country’s most popular tourist cities, ending a daylong siege in which all the…",
+          "url": "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
+          "publisher": "The Guardian",
+          "region": "Colombia",
+          "published": "Wed, 25 Nov 2026 20:20:23 GMT"
+        },
+        {
+          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+          "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South…",
+          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+          "publisher": "The Guardian",
+          "region": "South & Central America",
+          "published": "Fri, 04 Dec 2026 14:14:50 GMT"
+        },
+        {
+          "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+          "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
+          "region": "East Africa",
+          "published": "Tue, 08 Dec 2026 09:21:13 GMT"
+        },
+        {
+          "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
+          "summary": "Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime Drug factions are strengthening their stranglehold on the Brazilian Amazon and are now present in more than half of the rainforest region’s…",
+          "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+          "publisher": "The Guardian",
+          "region": "Brazil",
+          "published": "Thu, 03 Dec 2026 17:27:47 GMT"
+        },
+        {
+          "title": "Vietnamese folk hero rides iron horse at defense expo rehearsal",
+          "summary": "A figure of a legendary Vietnamese warrior riding an iron horse stole the spotlight at a rehearsal for the Vietnam International Defense Expo in Hanoi on Tuesday.",
+          "url": "https://e.vnexpress.net/photo/news/vietnamese-folk-hero-rides-iron-horse-at-defense-expo-rehearsal-5153826.html",
+          "publisher": "VnExpress International",
+          "region": "Vietnam",
+          "published": "Tue, 08 Dec 2026 16:23:11 +0700"
         }
       ],
+      "totalTagged": 94,
+      "feedsQueried": 14,
+      "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-08T06:13:22.140Z",
+      "fetchedAt": "2026-12-08T17:30:58.831Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
         "Fresh Cup",
+        "Specialty Coffee Association",
         "World Coffee Portal"
       ],
       "items": [
+        {
+          "headline": "Sustainability Is a Collective Effort: Advice from the 2026 Sustainability Award Winners",
+          "summary": "For the 2026 SCA Sustainability Award winners, Bean Voyage and Coffee Circle, mentorship and collaboration have played important roles in shaping their approaches to sustainability.",
+          "url": "https://sca.coffee/sca-news/2026-sustainability-advice-2",
+          "publisher": "Specialty Coffee Association",
+          "published": "Tue, 08 Dec 2026 16:55:29 +0000",
+          "date": "Tue, 8 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Experimental E-Nose in Indonesia Sniffs Out Arabica Quality Differences",
+          "summary": "Researchers in Indonesia have developed an artificial intelligence-powered electronic nose that distinguished between two quality groups of roasted arabica coffees with 95% accuracy in controlled testing. While not currently ready...",
+          "url": "https://dailycoffeenews.com/2026/12/08/experimental-e-nose-in-indonesia-sniffs-out-arabica-quality-differences/",
+          "publisher": "Daily Coffee News",
+          "published": "Tue, 08 Dec 2026 16:12:50 +0000",
+          "date": "Tue, 8 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "Design Details: Spatial Energy On Track at Café On-Site in Wenzhou, China",
+          "summary": "Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior design, packaging design or branding. If you are a...",
+          "url": "https://dailycoffeenews.com/2026/12/08/design-details-spatial-energy-on-track-at-cafe-on-site-in-wenzhou-china/",
+          "publisher": "Daily Coffee News",
+          "published": "Tue, 08 Dec 2026 16:11:04 +0000",
+          "date": "Tue, 8 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "SSP Group CEO Patrick Coveney to step down after delivering robust full-year earnings",
+          "summary": "Coveney inherited a business that was still reeling from the pandemic and returned it to growth. His successor will be tasked with navigating a difficult trading environment in the Middle East and improving cash flow",
+          "url": "https://www.worldcoffeeportal.com/news/ssp-group-ceo-patrick-coveney-to-step-down-after-delivering-robust-full-year-earnings/",
+          "publisher": "World Coffee Portal",
+          "published": "Tue, 08 Dec 2026 13:54:06 GMT",
+          "date": "Tue, 8 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Primavera Coffee Roasters Sprouts a Rhode Island Roastery Cafe",
+          "summary": "Though the leaves are gone and the mercury is falling, spring is forever in the air in Cranston, Rhode Island, where Primavera Coffee Roasters recently opened its doors. Vivid colors...",
+          "url": "https://dailycoffeenews.com/2026/12/08/primavera-coffee-roasters-sprouts-a-rhode-island-roastery-cafe/",
+          "publisher": "Daily Coffee News",
+          "published": "Tue, 08 Dec 2026 13:37:30 +0000",
+          "date": "Tue, 8 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "After Workers Walk Out Over ICE Allegations, Chicago’s Tasa Coffee Roasters Closes for Good.",
+          "summary": "A Reddit post alleged a co-founder works for ICE. Staff left the next day, and the owner announced the closure three days after the post. The post After Workers Walk Out Over ICE Allegations, Chicago’s Tasa Coffee Roasters Closes for Good. appeared first on…",
+          "url": "https://freshcup.com/after-workers-walk-out-over-ice-allegations-chicagos-tasa-coffee-roasters-closes-for-good/",
+          "publisher": "Fresh Cup",
+          "published": "Tue, 08 Dec 2026 12:56:00 +0000",
+          "date": "Tue, 8 Dec",
+          "section": "Roasting & retail"
+        },
         {
           "headline": "Ecuador Study Finds Genetic Discrepancies in Premium Seed Lots",
           "summary": "Researchers and coffee producers at a specialty coffee farm in Ecuador used genetic testing to investigate unexpected differences among plants grown from seeds sold as Sidra and Gesha, finding that...",
@@ -3735,7 +3779,7 @@
           "publisher": "Daily Coffee News",
           "published": "Mon, 07 Dec 2026 16:48:44 +0000",
           "date": "Mon, 7 Dec",
-          "section": "Trade & production"
+          "section": "Top stories of the week"
         },
         {
           "headline": "Denmark’s Ønsk forges new Horeca business with acquisition",
@@ -3747,15 +3791,6 @@
           "section": "Top stories of the week"
         },
         {
-          "headline": "With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York",
-          "summary": "A new specialty coffee company called Earnest Pursuit is proving its mettle with tin in New York City, selling freshly roasted coffees in fun, reusable containers. Each colorful, stackable tin holds...",
-          "url": "https://dailycoffeenews.com/2026/12/07/with-fun-coffee-tins-earnest-pursuit-is-giving-it-an-honest-go-in-new-york/",
-          "publisher": "Daily Coffee News",
-          "published": "Mon, 07 Dec 2026 13:33:50 +0000",
-          "date": "Mon, 7 Dec",
-          "section": "Roasting & retail"
-        },
-        {
           "headline": "Coffee News Club: December 7",
           "summary": "Are big chains going “coffee optional”? Plus, climate change may hurt coffee quality, and Nestlé raises Mexican farmers’ pay after protests and federal talks. The post Coffee News Club: December 7 appeared first on Fresh Cup .",
           "url": "https://freshcup.com/coffee-news-club-december-7/",
@@ -3763,42 +3798,6 @@
           "published": "Mon, 07 Dec 2026 12:55:00 +0000",
           "date": "Mon, 7 Dec",
           "section": "Trade & production"
-        },
-        {
-          "headline": "The Week in Coffee, 30 November-6 December 2026",
-          "summary": "Your weekly round-up of the five biggest stories from across the global coffee industry...",
-          "url": "https://www.worldcoffeeportal.com/news/the-week-in-coffee-30-november-6-december-2026/",
-          "publisher": "World Coffee Portal",
-          "published": "Mon, 07 Dec 2026 10:30:28 GMT",
-          "date": "Mon, 7 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "The Global Coffee Sustainability Summit heads to São Paulo in 2027",
-          "summary": "Following the inaugural summit in 2026, which welcomed more than 120 delegates from over 100 companies, the 2027 event moves to São Paulo, in the heart of the world’s largest coffee-producing country",
-          "url": "https://www.worldcoffeeportal.com/news/the-global-coffee-sustainability-summit-heads-to-sao-paulo-in-2027/",
-          "publisher": "World Coffee Portal",
-          "published": "Fri, 04 Dec 2026 16:11:23 GMT",
-          "date": "Fri, 4 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "Researchers Explore Coffee Cherry Yeasts for Probiotic Applications",
-          "summary": "Coffee cherries may hold untapped potential as a source of probiotic ingredients, according to a new study from Ecuador. In laboratory tests, naturally occurring yeasts from fermented coffee cherries survived...",
-          "url": "https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/",
-          "publisher": "Daily Coffee News",
-          "published": "Fri, 04 Dec 2026 14:42:33 +0000",
-          "date": "Fri, 4 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "Weekly Coffee News: New from Weber Workshops + Fairtrade’s Fairer Futures",
-          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Weber Workshops Launches Specialized Matcha Tool...",
-          "url": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/",
-          "publisher": "Daily Coffee News",
-          "published": "Fri, 04 Dec 2026 13:30:23 +0000",
-          "date": "Fri, 4 Dec",
-          "section": "Roasting & retail"
         },
         {
           "headline": "Australia’s $5 fix: Why are so many independents struggling Down Under?",
@@ -3816,7 +3815,7 @@
           "publisher": "Daily Coffee News",
           "published": "Thu, 03 Dec 2026 16:33:49 +0000",
           "date": "Thu, 3 Dec",
-          "section": "Trade & production"
+          "section": "Top stories of the week"
         },
         {
           "headline": "Millions of Smallholders Lack Support as Historic El Niño Arrives",
@@ -3825,33 +3824,6 @@
           "publisher": "Daily Coffee News",
           "published": "Wed, 02 Dec 2026 14:59:06 +0000",
           "date": "Wed, 2 Dec",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "At a glance – the Middle East Branded Coffee Shop Market",
-          "summary": "Project Café Middle East 2027 © World Coffee Portal Project Café Middle East 2027 © World Coffee Portal.pdf 166 KB .a{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5px;} download-circle",
-          "url": "https://www.worldcoffeeportal.com/infographic/at-a-glance-the-middle-east-branded-coffee-shop-market/",
-          "publisher": "World Coffee Portal",
-          "published": "Wed, 02 Dec 2026 13:11:28 GMT",
-          "date": "Wed, 2 Dec",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "Nestlé unveils $20m Nescafé production upgrade in Australia",
-          "summary": "The Swiss food and beverage giant is betting big on rising demand for affordable coffee at home with a multi-million-dollar sachet investment",
-          "url": "https://www.worldcoffeeportal.com/news/nestle-unveils-20m-nescafe-production-upgrade-in-australia/",
-          "publisher": "World Coffee Portal",
-          "published": "Wed, 02 Dec 2026 12:51:30 GMT",
-          "date": "Wed, 2 Dec",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "‘The Everyday Consumer Took the Brunt’: Blueprint Coffee Returns Tariff Refunds",
-          "summary": "Blueprint’s Nora Brady said the St. Louis roaster is passing importer refunds to customers, with bigger coupons for its top spenders. The post ‘The Everyday Consumer Took the Brunt’: Blueprint Coffee Returns Tariff Refunds appeared first on Fresh Cup .",
-          "url": "https://freshcup.com/the-everyday-consumer-took-the-brunt-blueprint-coffee-returns-tariff-refunds/",
-          "publisher": "Fresh Cup",
-          "published": "Tue, 01 Dec 2026 12:56:00 +0000",
-          "date": "Tue, 1 Dec",
           "section": "Top stories of the week"
         }
       ],
@@ -3864,7 +3836,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-08T06:13:20.997Z",
+      "fetchedAt": "2026-12-08T17:30:57.984Z",
       "article": {
         "title": "Millions of Smallholders Lack Support as Historic El Niño Arrives",
         "summary": "Smallholder farmers produce significant percentages of the world’s food supply, including rice, cassava, cocoa, coffee and much more. This year’s historic El Niño is already adversely impacting smallholders in nations...",
@@ -4190,40 +4162,40 @@
   },
   "status": [
     {
-      "source": "weather",
+      "source": "arabica-futures",
       "ok": true,
-      "ms": 186
+      "ms": 562
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 236
+      "ms": 543
     },
     {
-      "source": "arabica-futures",
+      "source": "weather",
       "ok": true,
-      "ms": 571
-    },
-    {
-      "source": "ico-report",
-      "ok": false,
-      "ms": 1336,
-      "error": "Table 5 (certified stocks) not found"
-    },
-    {
-      "source": "weekly-recap",
-      "ok": true,
-      "ms": 1382
+      "ms": 938
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 1588
+      "ms": 1189
+    },
+    {
+      "source": "weekly-recap",
+      "ok": true,
+      "ms": 1393
+    },
+    {
+      "source": "ico-report",
+      "ok": false,
+      "ms": 1977,
+      "error": "Table 5 (certified stocks) not found"
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2903
+      "ms": 2459
     }
   ]
 }

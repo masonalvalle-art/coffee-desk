@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:30:59.896Z",
+  "generatedAt": "2026-12-09T03:53:46.568Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCZ26",
         "label": "Dec 2026",
-        "close": 273.1,
-        "volume": 3
+        "close": 273.65,
+        "volume": 0
       },
       "rolled": true,
       "mostActive": "KCH27",
@@ -35,56 +35,56 @@
         {
           "code": "KCZ26",
           "label": "Dec 2026",
-          "close": 273.1,
-          "volume": 3
+          "close": 273.65,
+          "volume": 0
         },
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 270.6,
-          "volume": 10813
+          "close": 269.95,
+          "volume": 13183
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 264.1,
-          "volume": 5313
+          "close": 263.7,
+          "volume": 6758
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 259.4,
-          "volume": 2041
+          "close": 258.95,
+          "volume": 2864
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 254.4,
-          "volume": 530
+          "close": 254.3,
+          "volume": 832
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 249.7,
-          "volume": 117
+          "close": 249.05,
+          "volume": 171
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 245.1,
-          "volume": 37
+          "close": 244.6,
+          "volume": 52
         }
       ],
       "quote": {
-        "last": 270.25,
+        "last": 269.95,
         "open": 267.79998779296875,
         "high": 271.6000061035156,
         "low": 264.1000061035156,
         "previousClose": 269.3999938964844,
-        "change": 0.85,
-        "changePct": 0.316,
-        "volume": 10510,
-        "asOf": "2026-12-08T17:10:42.000Z"
+        "change": 0.55,
+        "changePct": 0.204,
+        "volume": 0,
+        "asOf": "2026-12-08T18:29:59.000Z"
       },
       "bars": [
         {
@@ -2637,22 +2637,22 @@
           "high": 270.29998779296875,
           "low": 263.1499938964844,
           "close": 269.3999938964844,
-          "volume": 10839
+          "volume": 15052
         },
         {
           "date": "2026-12-08",
           "open": 267.79998779296875,
           "high": 271.6000061035156,
           "low": 264.1000061035156,
-          "close": 270.25,
-          "volume": 10510
+          "close": 269.95001220703125,
+          "volume": 0
         }
       ],
       "crossCheck": {
-        "tradingView": 270.6,
-        "yahoo": 270.25,
-        "diff": 0.35,
-        "diffPct": 0.13,
+        "tradingView": 269.95,
+        "yahoo": 269.95,
+        "diff": 0,
+        "diffPct": 0,
         "agree": true
       },
       "sources": [
@@ -2669,14 +2669,14 @@
       ],
       "technicals": {
         "observations": 503,
-        "sma20": 270.41999969482424,
-        "sma50": 278.4289996337891,
-        "sma200": 276.2994998168945,
-        "rsi14": 47.92599667630108,
+        "sma20": 270.4050003051758,
+        "sma50": 278.42299987792967,
+        "sma200": 276.29799987792967,
+        "rsi14": 47.641676828890816,
         "macd": {
-          "line": -2.500487528311112,
-          "signal": -2.9790566872432676,
-          "histogram": 0.4785691589321557
+          "line": -2.524418178462497,
+          "signal": -2.9838428172735445,
+          "histogram": 0.45942463881104745
         },
         "atr14": 8.59794017218538,
         "donchian20": {
@@ -2687,16 +2687,16 @@
         "levels": {
           "support": [
             {
-              "price": 270,
-              "date": "2026-02-06"
-            },
-            {
               "price": 268.20001220703125,
               "date": "2025-04-07"
             },
             {
               "price": 262.6000061035156,
               "date": "2026-09-23"
+            },
+            {
+              "price": 262.1499938964844,
+              "date": "2026-11-11"
             }
           ],
           "resistance": [
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-08T17:30:58.373Z",
+    "fetchedAt": "2026-12-09T03:53:41.430Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3277,26 +3277,20 @@
         "lat": -21.55,
         "lon": -45.43,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 22.3,
-          "tMin": 17.7,
-          "rain": 20,
-          "code": 95,
-          "cloud": 97,
+          "date": "2026-12-08",
+          "tMax": 27.9,
+          "tMin": 17.1,
+          "rain": 0.8,
+          "code": 51,
+          "cloud": 52,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 142.5,
-        "rainForecast7": 56.1,
-        "minForecast7": 17.1,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "56 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "rain14": 136,
+        "rainForecast7": 41.3,
+        "minForecast7": 17.9,
+        "alerts": []
       },
       {
         "key": "cerrado",
@@ -3306,20 +3300,26 @@
         "lat": -18.94,
         "lon": -46.99,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 22.8,
-          "tMin": 18,
-          "rain": 12.3,
-          "code": 95,
-          "cloud": 99,
+          "date": "2026-12-08",
+          "tMax": 27.7,
+          "tMin": 16,
+          "rain": 1,
+          "code": 53,
+          "cloud": 47,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 135,
-        "rainForecast7": 39.6,
-        "minForecast7": 16,
-        "alerts": []
+        "rain14": 122.4,
+        "rainForecast7": 53.5,
+        "minForecast7": 19,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "54 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "espirito-santo",
@@ -3329,19 +3329,19 @@
         "lat": -19.39,
         "lon": -40.07,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 32.1,
-          "tMin": 22.9,
-          "rain": 1.1,
-          "code": 51,
-          "cloud": 72,
+          "date": "2026-12-08",
+          "tMax": 33,
+          "tMin": 23.7,
+          "rain": 3.2,
+          "code": 95,
+          "cloud": 76,
           "observed": true
         },
-        "condition": "cloudy",
-        "conditionLabel": "Cloudy",
-        "rain14": 39.7,
-        "rainForecast7": 6.2,
-        "minForecast7": 23.6,
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 42.4,
+        "rainForecast7": 9.2,
+        "minForecast7": 23.7,
         "alerts": []
       },
       {
@@ -3352,18 +3352,18 @@
         "lat": 12.68,
         "lon": 108.05,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 31,
-          "tMin": 22.7,
-          "rain": 0.8,
+          "date": "2026-12-08",
+          "tMax": 31.6,
+          "tMin": 23.4,
+          "rain": 0.1,
           "code": 51,
-          "cloud": 42,
+          "cloud": 39,
           "observed": true
         },
-        "condition": "cloudy",
-        "conditionLabel": "Cloudy",
-        "rain14": 55.2,
-        "rainForecast7": 4,
+        "condition": "dry",
+        "conditionLabel": "Clear / dry",
+        "rain14": 55.3,
+        "rainForecast7": 5.2,
         "minForecast7": 21.9,
         "alerts": []
       },
@@ -3375,19 +3375,19 @@
         "lat": 11.55,
         "lon": 107.81,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 28.8,
-          "tMin": 20.5,
-          "rain": 0.3,
-          "code": 51,
-          "cloud": 47,
+          "date": "2026-12-08",
+          "tMax": 29,
+          "tMin": 20.4,
+          "rain": 2,
+          "code": 53,
+          "cloud": 74,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 40.1,
-        "rainForecast7": 25.3,
-        "minForecast7": 16.1,
+        "rain14": 42.1,
+        "rainForecast7": 24.7,
+        "minForecast7": 16.7,
         "alerts": []
       },
       {
@@ -3398,26 +3398,20 @@
         "lat": 1.85,
         "lon": -76.05,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 24.7,
-          "tMin": 17.5,
-          "rain": 8.1,
+          "date": "2026-12-08",
+          "tMax": 27.2,
+          "tMin": 18.1,
+          "rain": 9.6,
           "code": 81,
-          "cloud": 91,
+          "cloud": 84,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 76.7,
-        "rainForecast7": 52.1,
+        "rain14": 86.3,
+        "rainForecast7": 27,
         "minForecast7": 16.9,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "52 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "alerts": []
       },
       {
         "key": "antioquia",
@@ -3427,19 +3421,19 @@
         "lat": 6.25,
         "lon": -75.56,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 25.9,
-          "tMin": 18.3,
-          "rain": 11.3,
-          "code": 80,
+          "date": "2026-12-08",
+          "tMax": 28.4,
+          "tMin": 17.1,
+          "rain": 4.8,
+          "code": 81,
           "cloud": 82,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 105.7,
-        "rainForecast7": 34.6,
-        "minForecast7": 16.5,
+        "rain14": 110.5,
+        "rainForecast7": 26.4,
+        "minForecast7": 16.4,
         "alerts": []
       },
       {
@@ -3450,26 +3444,20 @@
         "lat": 4.63,
         "lon": 96.85,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 25.4,
-          "tMin": 17.7,
-          "rain": 10.4,
-          "code": 81,
-          "cloud": 80,
+          "date": "2026-12-08",
+          "tMax": 24.9,
+          "tMin": 18.9,
+          "rain": 41.2,
+          "code": 82,
+          "cloud": 99,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 169.5,
-        "rainForecast7": 92.1,
-        "minForecast7": 16.9,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "92 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "rain14": 210.7,
+        "rainForecast7": 42.2,
+        "minForecast7": 16.5,
+        "alerts": []
       },
       {
         "key": "lampung",
@@ -3479,24 +3467,24 @@
         "lat": -5.45,
         "lon": 105.27,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 33.2,
-          "tMin": 26.7,
-          "rain": 9.8,
+          "date": "2026-12-08",
+          "tMax": 32.4,
+          "tMin": 26.3,
+          "rain": 9.6,
           "code": 81,
-          "cloud": 81,
+          "cloud": 97,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 57.4,
-        "rainForecast7": 84.2,
+        "rain14": 67,
+        "rainForecast7": 60.4,
         "minForecast7": 24.7,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "84 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "60 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3508,19 +3496,19 @@
         "lat": 7.67,
         "lon": 36.83,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 25.6,
-          "tMin": 13.3,
-          "rain": 0.3,
+          "date": "2026-12-08",
+          "tMax": 25.1,
+          "tMin": 15,
+          "rain": 0.6,
           "code": 51,
-          "cloud": 50,
+          "cloud": 60,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 20.5,
-        "rainForecast7": 3.4,
-        "minForecast7": 13.1,
+        "rain14": 21,
+        "rainForecast7": 1.1,
+        "minForecast7": 13,
         "alerts": []
       },
       {
@@ -3531,19 +3519,19 @@
         "lat": 14.16,
         "lon": -88.02,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 27.6,
-          "tMin": 15,
+          "date": "2026-12-08",
+          "tMax": 26.6,
+          "tMin": 16.6,
           "rain": 1.3,
           "code": 51,
-          "cloud": 38,
+          "cloud": 72,
           "observed": true
         },
-        "condition": "cloudy",
-        "conditionLabel": "Cloudy",
-        "rain14": 29.4,
-        "rainForecast7": 6.5,
-        "minForecast7": 14.4,
+        "condition": "dry",
+        "conditionLabel": "Clear / dry",
+        "rain14": 30.7,
+        "rainForecast7": 5.1,
+        "minForecast7": 14.2,
         "alerts": []
       },
       {
@@ -3554,24 +3542,24 @@
         "lat": -11.05,
         "lon": -75.33,
         "current": {
-          "date": "2026-12-07",
-          "tMax": 29.3,
-          "tMin": 21.8,
-          "rain": 3.7,
-          "code": 53,
-          "cloud": 93,
+          "date": "2026-12-08",
+          "tMax": 25.8,
+          "tMin": 21.6,
+          "rain": 17.9,
+          "code": 95,
+          "cloud": 97,
           "observed": true
         },
-        "condition": "wet",
-        "conditionLabel": "Wet",
-        "rain14": 136.9,
-        "rainForecast7": 75.7,
-        "minForecast7": 20.1,
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 154.8,
+        "rainForecast7": 59.1,
+        "minForecast7": 20.2,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "76 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "59 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3586,9 +3574,57 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-08T17:30:59.894Z",
+      "fetchedAt": "2026-12-09T03:53:45.086Z",
       "lookbackHours": 504,
       "headlines": [
+        {
+          "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
+          "summary": "Bolivia has expelled alleged Brazilian crime boss Engir Junior de Almeida Maia a day after a brazen hospital shootout.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "region": "Brazil",
+          "published": "Wed, 09 Dec 2026 01:55:43 +0000"
+        },
+        {
+          "title": "English chain AMES, serving 200,000 students, confirms closure of 15 centers across Vietnam",
+          "summary": "Fifteen AMES English language centers in Hanoi, Nghe An, and Da Nang have closed or are set to shut down due to rising operating costs and cash flow difficulties.",
+          "url": "https://e.vnexpress.net/news/news/education/english-chain-ames-serving-200-000-students-confirms-closure-of-15-centers-across-vietnam-5154049.html",
+          "publisher": "VnExpress International",
+          "region": "Vietnam",
+          "published": "Wed, 09 Dec 2026 10:23:15 +0700"
+        },
+        {
+          "title": "How fake news sparked Indonesian Papua's deadliest riots in more than a decade",
+          "summary": "At least 64 people have been killed and more than 11,000 displaced after an attack on students last week.",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
+          "region": "Indonesia",
+          "published": "Tue, 08 Dec 2026 23:14:35 GMT"
+        },
+        {
+          "title": "British charity runner in critical condition after Colombia road incident",
+          "summary": "Mike Humphreys was 150 miles from end of challenge to run length of South America when he was seriously injured A British endurance athlete who is running the length of South America for charity is in a critical condition in hospital after being involved in a…",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
+          "publisher": "The Guardian",
+          "region": "Colombia",
+          "published": "Thu, 03 Dec 2026 10:06:02 GMT"
+        },
+        {
+          "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+          "summary": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "region": "South & Central America",
+          "published": "Wed, 09 Dec 2026 01:23:42 +0000"
+        },
+        {
+          "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+          "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a…",
+          "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+          "publisher": "The Guardian",
+          "region": "East Africa",
+          "published": "Tue, 08 Dec 2026 12:40:52 GMT"
+        },
         {
           "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
           "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the…",
@@ -3604,54 +3640,6 @@
           "publisher": "VnExpress International",
           "region": "Vietnam",
           "published": "Tue, 08 Dec 2026 20:13:59 +0700"
-        },
-        {
-          "title": "Indonesia’s military evacuates thousands from Papua after riots",
-          "summary": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "region": "Indonesia",
-          "published": "Tue, 08 Dec 2026 15:04:42 +0000"
-        },
-        {
-          "title": "British charity runner in critical condition after Colombia road incident",
-          "summary": "Mike Humphreys was 150 miles from end of challenge to run length of South America when he was seriously injured A British endurance athlete who is running the length of South America for charity is in a critical condition in hospital after being involved in a…",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
-          "publisher": "The Guardian",
-          "region": "Colombia",
-          "published": "Thu, 03 Dec 2026 10:06:02 GMT"
-        },
-        {
-          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
-          "region": "South & Central America",
-          "published": "Tue, 08 Dec 2026 16:42:33 GMT"
-        },
-        {
-          "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-          "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a…",
-          "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-          "publisher": "The Guardian",
-          "region": "East Africa",
-          "published": "Tue, 08 Dec 2026 12:40:52 GMT"
-        },
-        {
-          "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow",
-          "summary": "After the rightwing’s seemingly inexorable surge across the continent, many of its leaders are starting to falter Just a few weeks ago, the rightwing tsunami sweeping Latin America seemed unstoppable, with its biggest democracy, Brazil, poised to become the…",
-          "url": "https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism",
-          "publisher": "The Guardian",
-          "region": "Brazil",
-          "published": "Sun, 06 Dec 2026 15:11:22 GMT"
-        },
-        {
-          "title": "Vietnamese physicist returns home from US under Hanoi talent program",
-          "summary": "After initially struggling to understand basic English during his first days studying abroad, Vietnamese physicist To Duy Quang went on to conduct research in France and the U.S. before returning home under a university talent recruitment program.",
-          "url": "https://e.vnexpress.net/news/news/education/vietnamese-physicist-returns-home-from-us-under-hanoi-talent-program-5153202.html",
-          "publisher": "VnExpress International",
-          "region": "Vietnam",
-          "published": "Tue, 08 Dec 2026 20:01:37 +0700"
         },
         {
           "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
@@ -3670,12 +3658,12 @@
           "published": "Wed, 25 Nov 2026 20:20:23 GMT"
         },
         {
-          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-          "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South…",
-          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-          "publisher": "The Guardian",
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "South & Central America",
-          "published": "Fri, 04 Dec 2026 14:14:50 GMT"
+          "published": "Tue, 08 Dec 2026 16:42:33 GMT"
         },
         {
           "title": "Kenya court declares $2.5bn US health deal unconstitutional",
@@ -3686,30 +3674,30 @@
           "published": "Tue, 08 Dec 2026 09:21:13 GMT"
         },
         {
-          "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
-          "summary": "Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime Drug factions are strengthening their stranglehold on the Brazilian Amazon and are now present in more than half of the rainforest region’s…",
-          "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+          "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow",
+          "summary": "After the rightwing’s seemingly inexorable surge across the continent, many of its leaders are starting to falter Just a few weeks ago, the rightwing tsunami sweeping Latin America seemed unstoppable, with its biggest democracy, Brazil, poised to become the…",
+          "url": "https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism",
           "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Thu, 03 Dec 2026 17:27:47 GMT"
+          "published": "Sun, 06 Dec 2026 15:11:22 GMT"
         },
         {
-          "title": "Vietnamese folk hero rides iron horse at defense expo rehearsal",
-          "summary": "A figure of a legendary Vietnamese warrior riding an iron horse stole the spotlight at a rehearsal for the Vietnam International Defense Expo in Hanoi on Tuesday.",
-          "url": "https://e.vnexpress.net/photo/news/vietnamese-folk-hero-rides-iron-horse-at-defense-expo-rehearsal-5153826.html",
+          "title": "Vietnamese physicist returns home from US under Hanoi talent program",
+          "summary": "After initially struggling to understand basic English during his first days studying abroad, Vietnamese physicist To Duy Quang went on to conduct research in France and the U.S. before returning home under a university talent recruitment program.",
+          "url": "https://e.vnexpress.net/news/news/education/vietnamese-physicist-returns-home-from-us-under-hanoi-talent-program-5153202.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 08 Dec 2026 16:23:11 +0700"
+          "published": "Tue, 08 Dec 2026 20:01:37 +0700"
         }
       ],
-      "totalTagged": 94,
+      "totalTagged": 89,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-08T17:30:58.831Z",
+      "fetchedAt": "2026-12-09T03:53:46.566Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3836,7 +3824,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-08T17:30:57.984Z",
+      "fetchedAt": "2026-12-09T03:53:41.826Z",
       "article": {
         "title": "Millions of Smallholders Lack Support as Historic El Niño Arrives",
         "summary": "Smallholder farmers produce significant percentages of the world’s food supply, including rice, cassava, cocoa, coffee and much more. This year’s historic El Niño is already adversely impacting smallholders in nations...",
@@ -4162,40 +4150,40 @@
   },
   "status": [
     {
-      "source": "arabica-futures",
+      "source": "weather",
       "ok": true,
-      "ms": 562
+      "ms": 257
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 543
+      "ms": 645
     },
     {
-      "source": "weather",
+      "source": "arabica-futures",
       "ok": true,
-      "ms": 938
-    },
-    {
-      "source": "fx",
-      "ok": true,
-      "ms": 1189
-    },
-    {
-      "source": "weekly-recap",
-      "ok": true,
-      "ms": 1393
-    },
-    {
-      "source": "ico-report",
-      "ok": false,
-      "ms": 1977,
-      "error": "Table 5 (certified stocks) not found"
+      "ms": 1268
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2459
+      "ms": 3912
+    },
+    {
+      "source": "fx",
+      "ok": true,
+      "ms": 4004
+    },
+    {
+      "source": "ico-report",
+      "ok": false,
+      "ms": 4692,
+      "error": "Table 5 (certified stocks) not found"
+    },
+    {
+      "source": "weekly-recap",
+      "ok": true,
+      "ms": 5388
     }
   ]
 }

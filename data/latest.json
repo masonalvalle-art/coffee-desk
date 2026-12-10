@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:48:55.351Z",
+  "generatedAt": "2026-12-10T07:50:37.047Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,7 +26,7 @@
       "frontMonth": {
         "code": "KCZ26",
         "label": "Dec 2026",
-        "close": 279.2,
+        "close": 278.75,
         "volume": 3
       },
       "rolled": true,
@@ -35,55 +35,55 @@
         {
           "code": "KCZ26",
           "label": "Dec 2026",
-          "close": 279.2,
+          "close": 278.75,
           "volume": 3
         },
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 275.95,
+          "close": 275,
           "volume": 13491
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 269.15,
+          "close": 268.7,
           "volume": 5903
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 264,
+          "close": 263.8,
           "volume": 2138
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 259.2,
+          "close": 258.95,
           "volume": 947
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 253.05,
+          "close": 253.6,
           "volume": 207
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 249.05,
+          "close": 249.1,
           "volume": 153
         }
       ],
       "quote": {
         "last": 275.95,
         "open": 270,
-        "high": 276.95001220703125,
+        "high": 277,
         "low": 269.3500061035156,
         "previousClose": 269.95001220703125,
         "change": 6,
         "changePct": 2.223,
-        "volume": 13490,
+        "volume": 13183,
         "asOf": "2026-12-09T18:29:57.000Z"
       },
       "bars": [
@@ -2637,22 +2637,22 @@
           "high": 271.6000061035156,
           "low": 264.1000061035156,
           "close": 269.95001220703125,
-          "volume": 15052
+          "volume": 13183
         },
         {
           "date": "2026-12-09",
           "open": 270,
-          "high": 276.95001220703125,
+          "high": 277,
           "low": 269.3500061035156,
-          "close": 275.95001220703125,
-          "volume": 13490
+          "close": 275,
+          "volume": 13183
         }
       ],
       "crossCheck": {
-        "tradingView": 275.95,
+        "tradingView": 275,
         "yahoo": 275.95,
-        "diff": 0,
-        "diffPct": 0,
+        "diff": -0.95,
+        "diffPct": -0.344,
         "agree": true
       },
       "sources": [
@@ -2668,17 +2668,17 @@
         }
       ],
       "technicals": {
-        "observations": 504,
-        "sma20": 270.9075012207031,
-        "sma50": 278.3120001220703,
-        "sma200": 276.33924987792966,
-        "rsi14": 53.15123427067189,
+        "observations": 503,
+        "sma20": 270.86000061035156,
+        "sma50": 278.2929998779297,
+        "sma200": 276.33449981689455,
+        "rsi14": 52.357447340417515,
         "macd": {
-          "line": -1.8341918272146813,
-          "signal": -2.753912619261772,
-          "histogram": 0.9197207920470909
+          "line": -1.909976276778366,
+          "signal": -2.7690695091745092,
+          "histogram": 0.8590932323961433
         },
-        "atr14": 8.526659167280398,
+        "atr14": 8.530229723921023,
         "donchian20": {
           "high": 283.3500061035156,
           "low": 258.6499938964844,
@@ -2701,16 +2701,16 @@
           ],
           "resistance": [
             {
+              "price": 275.04998779296875,
+              "date": "2026-05-05"
+            },
+            {
               "price": 280.8500061035156,
               "date": "2026-03-26"
             },
             {
               "price": 281.6000061035156,
               "date": "2026-03-09"
-            },
-            {
-              "price": 282.04998779296875,
-              "date": "2026-04-24"
             }
           ]
         },
@@ -2719,10 +2719,10 @@
           "low": 222.75
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
-        "basis": "504 daily bars for KCH27"
+        "basis": "503 daily bars for KCH27"
       },
       "barsPublished": 320,
-      "barsAnalysed": 504
+      "barsAnalysed": 503
     }
   },
   "fx": {
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-09T19:48:52.666Z",
+    "fetchedAt": "2026-12-10T07:50:33.823Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3277,24 +3277,24 @@
         "lat": -21.55,
         "lon": -45.43,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 27.9,
-          "tMin": 17.1,
-          "rain": 0.9,
-          "code": 51,
-          "cloud": 56,
+          "date": "2026-12-09",
+          "tMax": 29.1,
+          "tMin": 18.4,
+          "rain": 5.9,
+          "code": 80,
+          "cloud": 84,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 136.1,
-        "rainForecast7": 51.6,
-        "minForecast7": 18.4,
+        "rain14": 127.6,
+        "rainForecast7": 62.6,
+        "minForecast7": 19,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "52 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "63 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3306,20 +3306,26 @@
         "lat": -18.94,
         "lon": -46.99,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 27.7,
-          "tMin": 16,
-          "rain": 1,
-          "code": 53,
-          "cloud": 52,
+          "date": "2026-12-09",
+          "tMax": 28.1,
+          "tMin": 18.8,
+          "rain": 11.3,
+          "code": 95,
+          "cloud": 84,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 122.4,
-        "rainForecast7": 39.9,
+        "rain14": 123.8,
+        "rainForecast7": 51.5,
         "minForecast7": 18.8,
-        "alerts": []
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "52 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "espirito-santo",
@@ -3329,19 +3335,19 @@
         "lat": -19.39,
         "lon": -40.07,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 33,
-          "tMin": 23.1,
-          "rain": 5.6,
+          "date": "2026-12-09",
+          "tMax": 30.3,
+          "tMin": 22.7,
+          "rain": 24.1,
           "code": 95,
-          "cloud": 81,
+          "cloud": 87,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 44.8,
-        "rainForecast7": 26.9,
-        "minForecast7": 22.7,
+        "rain14": 68.8,
+        "rainForecast7": 5.4,
+        "minForecast7": 23.5,
         "alerts": []
       },
       {
@@ -3352,19 +3358,19 @@
         "lat": 12.68,
         "lon": 108.05,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 31.6,
-          "tMin": 23.4,
+          "date": "2026-12-09",
+          "tMax": 31.1,
+          "tMin": 23,
           "rain": 0.1,
           "code": 51,
-          "cloud": 39,
+          "cloud": 85,
           "observed": true
         },
         "condition": "dry",
         "conditionLabel": "Clear / dry",
-        "rain14": 55.3,
-        "rainForecast7": 3,
-        "minForecast7": 21.6,
+        "rain14": 55.4,
+        "rainForecast7": 5.5,
+        "minForecast7": 21.9,
         "alerts": []
       },
       {
@@ -3375,19 +3381,19 @@
         "lat": 11.55,
         "lon": 107.81,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 29,
-          "tMin": 20.4,
-          "rain": 2,
-          "code": 53,
-          "cloud": 74,
+          "date": "2026-12-09",
+          "tMax": 29.4,
+          "tMin": 19.5,
+          "rain": 6.1,
+          "code": 80,
+          "cloud": 67,
           "observed": true
         },
-        "condition": "cloudy",
-        "conditionLabel": "Cloudy",
-        "rain14": 40.2,
-        "rainForecast7": 19.3,
-        "minForecast7": 14.8,
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 46.3,
+        "rainForecast7": 18.8,
+        "minForecast7": 15.6,
         "alerts": []
       },
       {
@@ -3398,18 +3404,18 @@
         "lat": 1.85,
         "lon": -76.05,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 27.2,
-          "tMin": 18.1,
-          "rain": 9.4,
-          "code": 81,
-          "cloud": 85,
+          "date": "2026-12-09",
+          "tMax": 28.6,
+          "tMin": 17.1,
+          "rain": 2.8,
+          "code": 53,
+          "cloud": 67,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 84.1,
-        "rainForecast7": 27.8,
+        "rain14": 82.2,
+        "rainForecast7": 31,
         "minForecast7": 16.8,
         "alerts": []
       },
@@ -3421,19 +3427,19 @@
         "lat": 6.25,
         "lon": -75.56,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 28.4,
-          "tMin": 17.1,
-          "rain": 4.8,
-          "code": 81,
-          "cloud": 81,
+          "date": "2026-12-09",
+          "tMax": 28.1,
+          "tMin": 18.3,
+          "rain": 5.5,
+          "code": 95,
+          "cloud": 99,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 102.8,
-        "rainForecast7": 26.5,
-        "minForecast7": 17.8,
+        "rain14": 106.2,
+        "rainForecast7": 25.4,
+        "minForecast7": 17.5,
         "alerts": []
       },
       {
@@ -3444,26 +3450,20 @@
         "lat": 4.63,
         "lon": 96.85,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 24.9,
-          "tMin": 18.9,
-          "rain": 41.2,
+          "date": "2026-12-09",
+          "tMax": 24.8,
+          "tMin": 17.6,
+          "rain": 31.1,
           "code": 82,
-          "cloud": 99,
+          "cloud": 97,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 196.9,
-        "rainForecast7": 69.7,
-        "minForecast7": 16.9,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "70 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "rain14": 228,
+        "rainForecast7": 32,
+        "minForecast7": 16.5,
+        "alerts": []
       },
       {
         "key": "lampung",
@@ -3473,24 +3473,24 @@
         "lat": -5.45,
         "lon": 105.27,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 32.4,
-          "tMin": 26.3,
-          "rain": 9.6,
-          "code": 81,
-          "cloud": 97,
+          "date": "2026-12-09",
+          "tMax": 31.4,
+          "tMin": 26.8,
+          "rain": 9.2,
+          "code": 95,
+          "cloud": 93,
           "observed": true
         },
-        "condition": "wet",
-        "conditionLabel": "Wet",
-        "rain14": 66.1,
-        "rainForecast7": 88.2,
-        "minForecast7": 24.4,
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 75.3,
+        "rainForecast7": 62.9,
+        "minForecast7": 24.9,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "88 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "63 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3502,18 +3502,18 @@
         "lat": 7.67,
         "lon": 36.83,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 25.1,
-          "tMin": 15,
-          "rain": 0.6,
+          "date": "2026-12-09",
+          "tMax": 25.2,
+          "tMin": 14,
+          "rain": 0.1,
           "code": 51,
-          "cloud": 60,
+          "cloud": 80,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 21,
-        "rainForecast7": 1,
+        "rain14": 20,
+        "rainForecast7": 1.9,
         "minForecast7": 13.1,
         "alerts": []
       },
@@ -3525,18 +3525,18 @@
         "lat": 14.16,
         "lon": -88.02,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 26.6,
-          "tMin": 16.6,
-          "rain": 1.4,
+          "date": "2026-12-09",
+          "tMax": 26.8,
+          "tMin": 16.1,
+          "rain": 0.6,
           "code": 51,
-          "cloud": 73,
+          "cloud": 37,
           "observed": true
         },
         "condition": "dry",
         "conditionLabel": "Clear / dry",
-        "rain14": 29.3,
-        "rainForecast7": 7.9,
+        "rain14": 27.7,
+        "rainForecast7": 21.8,
         "minForecast7": 14.3,
         "alerts": []
       },
@@ -3548,24 +3548,24 @@
         "lat": -11.05,
         "lon": -75.33,
         "current": {
-          "date": "2026-12-08",
-          "tMax": 25.8,
-          "tMin": 21.6,
-          "rain": 17.1,
-          "code": 95,
-          "cloud": 98,
+          "date": "2026-12-09",
+          "tMax": 31.4,
+          "tMin": 21,
+          "rain": 2.4,
+          "code": 53,
+          "cloud": 65,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 149.2,
-        "rainForecast7": 77.5,
-        "minForecast7": 20.4,
+        "rain14": 144.4,
+        "rainForecast7": 67.3,
+        "minForecast7": 20.2,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "78 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "67 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3580,7 +3580,7 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-09T19:48:55.350Z",
+      "fetchedAt": "2026-12-10T07:50:36.324Z",
       "lookbackHours": 504,
       "headlines": [
         {
@@ -3592,60 +3592,12 @@
           "published": "Wed, 09 Dec 2026 18:56:35 GMT"
         },
         {
-          "title": "World Bank, ADB lift Vietnam's 2026 GDP growth forecasts to 9% or higher",
-          "summary": "The World Bank and Asian Development Bank (ADB) on Wednesday raised their forecasts for Vietnam's economic growth in 2026 to 9.2% and 9%, respectively.",
-          "url": "https://e.vnexpress.net/news/business/economy/world-bank-adb-lift-vietnam-s-2026-gdp-growth-forecasts-to-9-or-higher-5154295.html",
+          "title": "French scientist named rector as Hanoi university targets Asia's top 200",
+          "summary": "Professor Thierry Verdel, a French scientist and veteran academic administrator, has been appointed principal rector of the University of Science and Technology of Hanoi (USTH).",
+          "url": "https://e.vnexpress.net/news/news/education/french-scientist-named-rector-as-hanoi-university-targets-asia-s-top-200-5154549.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 09 Dec 2026 16:58:05 +0700"
-        },
-        {
-          "title": "Massive fire torches 21 warehouses in Indonesia",
-          "summary": "Indonesian firefighters deployed a robot to battle a massive blaze as warehouse walls threatened to collapse.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/massive-fire-torches-21-warehouses-in-indonesia?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "region": "Indonesia",
-          "published": "Wed, 09 Dec 2026 15:05:15 +0000"
-        },
-        {
-          "title": "British charity runner in critical condition after Colombia road incident",
-          "summary": "Mike Humphreys was 150 miles from end of challenge to run length of South America when he was seriously injured A British endurance athlete who is running the length of South America for charity is in a critical condition in hospital after being involved in a…",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
-          "publisher": "The Guardian",
-          "region": "Colombia",
-          "published": "Thu, 03 Dec 2026 10:06:02 GMT"
-        },
-        {
-          "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
-          "summary": "President Pedro Alliana declared a 30-day emergency in the nation's capital and surrounding area.",
-          "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "region": "South & Central America",
-          "published": "Wed, 09 Dec 2026 17:57:24 +0000"
-        },
-        {
-          "title": "From two players and a custom ball, South Sudan's blind footballers target LA 2028",
-          "summary": "South Sudan's blind football team are targeting a place at the 2028 Paralympic Games, six years on from starting with just two players and a modified ball.",
-          "url": "https://www.bbc.co.uk/sport/articles/c8lyd3r063d0o?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
-          "region": "East Africa",
-          "published": "Wed, 09 Dec 2026 16:55:02 GMT"
-        },
-        {
-          "title": "Dani Alves’s rape conviction reversal confirmed by Spanish Supreme Court",
-          "summary": "Spain's top court reversed the decision on the basis of 'sufficient evidence to convict' the Brazilian footballer.",
-          "url": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "region": "Brazil",
-          "published": "Wed, 09 Dec 2026 15:08:01 +0000"
-        },
-        {
-          "title": "Woman faces charges for hiding 7 Bangladeshi visa overstayers on Vietnam's Phu Quoc island",
-          "summary": "A woman on Phu Quoc kept seven Bangladeshi workers on her payroll after their visas expired, housed them and helped them hide when police came to check, investigators say.",
-          "url": "https://e.vnexpress.net/news/news/crime/woman-faces-charges-for-hiding-7-bangladeshi-visa-overstayers-on-vietnam-s-phu-quoc-island-5154195.html",
-          "publisher": "VnExpress International",
-          "region": "Vietnam",
-          "published": "Wed, 09 Dec 2026 16:57:36 +0700"
+          "published": "Thu, 10 Dec 2026 14:23:36 +0700"
         },
         {
           "title": "What led to Indonesian Papua's deadliest riots in more than a decade?",
@@ -3656,28 +3608,28 @@
           "published": "Wed, 09 Dec 2026 07:50:31 GMT"
         },
         {
-          "title": "All hostages rescued after Colombian security forces storm supermarket, police say",
-          "summary": "Unclear if ‘hostage-taker’ who was killed may have been a hostage as daylong siege in Cartagena shopping centre ends Colombian police have stormed a supermarket in one of the country’s most popular tourist cities, ending a daylong siege in which all the…",
-          "url": "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
-          "publisher": "The Guardian",
+          "title": "Colombia’s president says drone missed him but killed a woman",
+          "summary": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Colombia",
-          "published": "Wed, 25 Nov 2026 20:20:23 GMT"
+          "published": "Thu, 10 Dec 2026 04:08:43 +0000"
         },
         {
-          "title": "‘They want to destroy the forest’: the Nicaraguans exiled by a dictator’s violent gold rush",
-          "summary": "Armed settlers, encouraged by Daniel Ortega’s deregulation, are violently driving Indigenous people away to exploit protected lands Rumsik* is huddled in the corner of a cafe in San José, Costa Rica, traffic noise rushing in through an open door. Overhead, a…",
-          "url": "https://www.theguardian.com/global-development/2026/dec/09/nicaragua-indigenous-people-flee-violence-mining-logging-daniel-ortega",
-          "publisher": "The Guardian",
+          "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
+          "summary": "At least 12 people were killed after violent storms tore through Asuncion, Paraguay leaving most without power.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Wed, 09 Dec 2026 13:00:39 GMT"
+          "published": "Thu, 10 Dec 2026 07:06:52 +0000"
         },
         {
-          "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-          "summary": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case…",
-          "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-          "publisher": "The Guardian",
+          "title": "From two players and a custom ball, South Sudan's blind footballers target LA 2028",
+          "summary": "South Sudan's blind football team are targeting a place at the 2028 Paralympic Games, six years on from starting with just two players and a modified ball.",
+          "url": "https://www.bbc.co.uk/sport/articles/c8lyd3r063d0o?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Wed, 09 Dec 2026 16:00:02 GMT"
+          "published": "Wed, 09 Dec 2026 16:55:02 GMT"
         },
         {
           "title": "‘They don’t embody the thick ideal’: why are so many Black women getting BBLs and lip filler?",
@@ -3688,22 +3640,70 @@
           "published": "Wed, 09 Dec 2026 14:31:34 GMT"
         },
         {
-          "title": "These 10 Vietnamese universities attract the most foreign lecturers",
-          "summary": "More than 4,200 foreign lecturers came to Vietnam for academic exchanges, work, and research over a five-year period, with Vietnam National University-Ho Chi Minh City attracting the largest share.",
-          "url": "https://e.vnexpress.net/news/news/education/these-10-vietnamese-universities-attract-the-most-foreign-lecturers-5154298.html",
+          "title": "Vietnamese woman gets 12 years in Malaysia for drunk crash that killed teen",
+          "summary": "A court in Malaysia's Penang state on Wednesday sentenced a 41-year-old Vietnamese woman to 12 years in prison and fined her RM80,000 (US$19,370) for a drunk-driving crash that killed an 18-year-old and injured his friend.",
+          "url": "https://e.vnexpress.net/news/news/crime/vietnamese-woman-gets-12-years-in-malaysia-for-drunk-crash-that-killed-teen-5154614.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 09 Dec 2026 16:51:20 +0700"
+          "published": "Thu, 10 Dec 2026 14:23:21 +0700"
+        },
+        {
+          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across…",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "publisher": "The Guardian",
+          "region": "Indonesia",
+          "published": "Fri, 04 Dec 2026 14:46:45 GMT"
+        },
+        {
+          "title": "Colombia president says his helicopter targeted in drone attack",
+          "summary": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person…",
+          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+          "publisher": "The Guardian",
+          "region": "Colombia",
+          "published": "Wed, 09 Dec 2026 23:29:12 GMT"
+        },
+        {
+          "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
+          "summary": "Pan American Health Organization says dengue cases are down across the region but up in countries like Peru and Ecuador.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "region": "South & Central America",
+          "published": "Thu, 10 Dec 2026 01:15:44 +0000"
+        },
+        {
+          "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
+          "summary": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case…",
+          "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
+          "publisher": "The Guardian",
+          "region": "East Africa",
+          "published": "Wed, 09 Dec 2026 16:00:02 GMT"
+        },
+        {
+          "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+          "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the…",
+          "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+          "publisher": "The Guardian",
+          "region": "Brazil",
+          "published": "Mon, 07 Dec 2026 11:00:24 GMT"
+        },
+        {
+          "title": "Thai police raid luxury Bangkok villa, arrest 16 Vietnamese suspected of arranging drug parties on Telegram",
+          "summary": "Thai immigration police arrested 16 Vietnamese nationals at a rented luxury pool villa in Bangkok on Tuesday, seizing ketamine, ecstasy and a drug cocktail known as \"happy water.\"",
+          "url": "https://e.vnexpress.net/news/news/crime/thai-police-raid-luxury-bangkok-villa-arrest-16-vietnamese-suspected-of-arranging-drug-parties-on-telegram-5154615.html",
+          "publisher": "VnExpress International",
+          "region": "Vietnam",
+          "published": "Thu, 10 Dec 2026 14:22:47 +0700"
         }
       ],
-      "totalTagged": 98,
+      "totalTagged": 105,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-09T19:48:53.783Z",
+      "fetchedAt": "2026-12-10T07:50:34.755Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3821,7 +3821,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-09T19:48:52.551Z",
+      "fetchedAt": "2026-12-10T07:50:33.873Z",
       "article": {
         "title": "The Hidden Costs of Experimental Processing: Who Pays When Innovation Fails?",
         "summary": "The specialty coffee industry has developed quite a taste for experimentation. Anaerobic fermentation, extended ferments and carbonic maceration are part of the industry’s search for new flavors. The market loves...",
@@ -4147,40 +4147,40 @@
   },
   "status": [
     {
-      "source": "daily-read",
-      "ok": true,
-      "ms": 335
-    },
-    {
       "source": "weather",
       "ok": true,
-      "ms": 456
+      "ms": 111
+    },
+    {
+      "source": "daily-read",
+      "ok": true,
+      "ms": 155
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 779
+      "ms": 320
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1569
+      "ms": 1040
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 1713
-    },
-    {
-      "source": "ico-report",
-      "ok": false,
-      "ms": 2247,
-      "error": "Table 5 (certified stocks) not found"
+      "ms": 2218
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 3139
+      "ms": 2612
+    },
+    {
+      "source": "ico-report",
+      "ok": false,
+      "ms": 3321,
+      "error": "Table 5 (certified stocks) not found"
     }
   ]
 }

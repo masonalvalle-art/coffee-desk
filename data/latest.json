@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:46:08.223Z",
+  "generatedAt": "2026-12-11T09:23:04.037Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -41,37 +41,37 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 275.1,
+          "close": 275.55,
           "volume": 15267
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 266.6,
+          "close": 267.3,
           "volume": 7378
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 260.65,
+          "close": 261.5,
           "volume": 2437
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 255.75,
+          "close": 256.5,
           "volume": 1231
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 250,
+          "close": 251.25,
           "volume": 408
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 245.75,
+          "close": 247.25,
           "volume": 264
         }
       ],
@@ -83,7 +83,7 @@
         "previousClose": 275,
         "change": 0.1,
         "changePct": 0.036,
-        "volume": 15267,
+        "volume": 13491,
         "asOf": "2026-12-10T18:29:58.000Z"
       },
       "bars": [
@@ -2637,22 +2637,22 @@
           "high": 277,
           "low": 269.3500061035156,
           "close": 275,
-          "volume": 13183
+          "volume": 13491
         },
         {
           "date": "2026-12-10",
           "open": 273.75,
           "high": 278.3999938964844,
           "low": 272.1499938964844,
-          "close": 275.1000061035156,
-          "volume": 15267
+          "close": 275.54998779296875,
+          "volume": 13491
         }
       ],
       "crossCheck": {
-        "tradingView": 275.1,
+        "tradingView": 275.55,
         "yahoo": 275.1,
-        "diff": 0,
-        "diffPct": 0,
+        "diff": 0.45,
+        "diffPct": 0.164,
         "agree": true
       },
       "sources": [
@@ -2668,15 +2668,15 @@
         }
       ],
       "technicals": {
-        "observations": 504,
-        "sma20": 271.38250122070315,
-        "sma50": 278.1420001220703,
-        "sma200": 276.3724998474121,
-        "rsi14": 52.44878490209995,
+        "observations": 503,
+        "sma20": 271.4050003051758,
+        "sma50": 278.1509997558594,
+        "sma200": 276.3747497558594,
+        "rsi14": 52.85546608026401,
         "macd": {
-          "line": -1.3988321201724148,
-          "signal": -2.4950220313740905,
-          "histogram": 1.0961899112016757
+          "line": -1.3629361449454223,
+          "signal": -2.4878428363286917,
+          "histogram": 1.1249066913832695
         },
         "atr14": 8.367356172212379,
         "donchian20": {
@@ -2719,10 +2719,10 @@
           "low": 222.75
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
-        "basis": "504 daily bars for KCH27"
+        "basis": "503 daily bars for KCH27"
       },
       "barsPublished": 320,
-      "barsAnalysed": 504
+      "barsAnalysed": 503
     }
   },
   "fx": {
@@ -3251,43 +3251,369 @@
       }
     ]
   },
-  "weather": null,
+  "weather": {
+    "fetchedAt": "2026-12-11T09:23:02.024Z",
+    "thresholds": {
+      "frostC": 4,
+      "heavyRainMm": 50,
+      "dryMm": 5
+    },
+    "countryOrder": [
+      "Brazil",
+      "Vietnam",
+      "Colombia",
+      "Indonesia",
+      "Ethiopia",
+      "Honduras",
+      "Peru"
+    ],
+    "conditionMethod": "The condition icon reads the last three observed days: 30 mm of rain in total, 20 mm in any one day, or a heavy-rain code is very wet; 5 mm is wet; 60% mean cloud cover is cloudy; anything else is clear.",
+    "regions": [
+      {
+        "key": "sul-de-minas",
+        "name": "Sul de Minas",
+        "country": "Brazil",
+        "species": "Arabica",
+        "lat": -21.55,
+        "lon": -45.43,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 27.4,
+          "tMin": 18.8,
+          "rain": 5.9,
+          "code": 95,
+          "cloud": 94,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 129.8,
+        "rainForecast7": 75.9,
+        "minForecast7": 18.6,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "76 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
+      },
+      {
+        "key": "cerrado",
+        "name": "Cerrado Mineiro",
+        "country": "Brazil",
+        "species": "Arabica",
+        "lat": -18.94,
+        "lon": -46.99,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 27.4,
+          "tMin": 18.9,
+          "rain": 15.4,
+          "code": 95,
+          "cloud": 91,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 126.5,
+        "rainForecast7": 60,
+        "minForecast7": 19.5,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "60 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
+      },
+      {
+        "key": "espirito-santo",
+        "name": "Espírito Santo",
+        "country": "Brazil",
+        "species": "Robusta",
+        "lat": -19.39,
+        "lon": -40.07,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 31.6,
+          "tMin": 23.8,
+          "rain": 1.4,
+          "code": 51,
+          "cloud": 78,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 69.8,
+        "rainForecast7": 11,
+        "minForecast7": 23.4,
+        "alerts": []
+      },
+      {
+        "key": "dak-lak",
+        "name": "Dak Lak",
+        "country": "Vietnam",
+        "species": "Robusta",
+        "lat": 12.68,
+        "lon": 108.05,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 30.9,
+          "tMin": 22.8,
+          "rain": 0,
+          "code": 3,
+          "cloud": 47,
+          "observed": true
+        },
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
+        "rain14": 54.9,
+        "rainForecast7": 3.9,
+        "minForecast7": 21.5,
+        "alerts": []
+      },
+      {
+        "key": "lam-dong",
+        "name": "Lam Dong",
+        "country": "Vietnam",
+        "species": "Robusta",
+        "lat": 11.55,
+        "lon": 107.81,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 29.1,
+          "tMin": 18.3,
+          "rain": 0.4,
+          "code": 51,
+          "cloud": 54,
+          "observed": true
+        },
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 45.2,
+        "rainForecast7": 15.6,
+        "minForecast7": 13.3,
+        "alerts": []
+      },
+      {
+        "key": "huila",
+        "name": "Huila",
+        "country": "Colombia",
+        "species": "Arabica",
+        "lat": 1.85,
+        "lon": -76.05,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 27.9,
+          "tMin": 18,
+          "rain": 7.4,
+          "code": 81,
+          "cloud": 78,
+          "observed": true
+        },
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 78.2,
+        "rainForecast7": 24.9,
+        "minForecast7": 16.8,
+        "alerts": []
+      },
+      {
+        "key": "antioquia",
+        "name": "Antioquia",
+        "country": "Colombia",
+        "species": "Arabica",
+        "lat": 6.25,
+        "lon": -75.56,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 27.5,
+          "tMin": 18,
+          "rain": 1.9,
+          "code": 53,
+          "cloud": 98,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 108.1,
+        "rainForecast7": 23,
+        "minForecast7": 17.3,
+        "alerts": []
+      },
+      {
+        "key": "gayo",
+        "name": "Gayo Highlands",
+        "country": "Indonesia",
+        "species": "Arabica",
+        "lat": 4.63,
+        "lon": 96.85,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 26.6,
+          "tMin": 17.2,
+          "rain": 5.8,
+          "code": 80,
+          "cloud": 93,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 220.7,
+        "rainForecast7": 40.5,
+        "minForecast7": 16.9,
+        "alerts": []
+      },
+      {
+        "key": "lampung",
+        "name": "Lampung",
+        "country": "Indonesia",
+        "species": "Robusta",
+        "lat": -5.45,
+        "lon": 105.27,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 34.2,
+          "tMin": 26.6,
+          "rain": 5.2,
+          "code": 80,
+          "cloud": 91,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 74.1,
+        "rainForecast7": 119.4,
+        "minForecast7": 24.4,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "119 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
+      },
+      {
+        "key": "jimma",
+        "name": "Jimma",
+        "country": "Ethiopia",
+        "species": "Arabica",
+        "lat": 7.67,
+        "lon": 36.83,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 25.9,
+          "tMin": 14.4,
+          "rain": 0,
+          "code": 3,
+          "cloud": 89,
+          "observed": true
+        },
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
+        "rain14": 19.9,
+        "rainForecast7": 0.5,
+        "minForecast7": 12.8,
+        "alerts": []
+      },
+      {
+        "key": "marcala",
+        "name": "Marcala",
+        "country": "Honduras",
+        "species": "Arabica",
+        "lat": 14.16,
+        "lon": -88.02,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 25.8,
+          "tMin": 15.4,
+          "rain": 1,
+          "code": 51,
+          "cloud": 61,
+          "observed": true
+        },
+        "condition": "dry",
+        "conditionLabel": "Clear / dry",
+        "rain14": 21.3,
+        "rainForecast7": 22.4,
+        "minForecast7": 15.1,
+        "alerts": []
+      },
+      {
+        "key": "chanchamayo",
+        "name": "Chanchamayo",
+        "country": "Peru",
+        "species": "Arabica",
+        "lat": -11.05,
+        "lon": -75.33,
+        "current": {
+          "date": "2026-12-10",
+          "tMax": 28.9,
+          "tMin": 20.9,
+          "rain": 3.8,
+          "code": 53,
+          "cloud": 68,
+          "observed": true
+        },
+        "condition": "very-wet",
+        "conditionLabel": "Very wet",
+        "rain14": 140.2,
+        "rainForecast7": 71,
+        "minForecast7": 20.4,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "71 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Open-Meteo forecast API",
+        "url": "https://open-meteo.com/",
+        "role": "observed + forecast temperature, precipitation and weather code"
+      }
+    ]
+  },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-10T21:46:08.010Z",
+      "fetchedAt": "2026-12-11T09:23:04.035Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Six sides discover Women's World Cup play-off fate",
-          "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil.",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Octopus species now living in plastic bottles in Brazil ocean pollution ‘warning’",
+          "summary": "The Atlantic pygmy octopus, found only in Brazil, has adapted to marine pollution by living and reproducing in sunken rubbish A pygmy octopus uses its tiny arms to wriggle into the plastic bottle it calls home in Rio de Janeiro’s Guanabara Bay. This tiny…",
+          "url": "https://www.theguardian.com/world/2026/dec/11/brazil-octopus-living-breeding-in-plastic-bottles-ocean-pollution",
+          "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Thu, 10 Dec 2026 15:43:52 GMT"
+          "published": "Fri, 11 Dec 2026 01:48:17 GMT"
         },
         {
-          "title": "Vietnam to resolve tax problems for overseas Vietnamese returning for Lunar New Year",
-          "summary": "Vietnamese authorities will help overseas Vietnamese resolve tax problems to make it easier for them to return home for the Lunar New Year (Tet), the Foreign Ministry said.",
-          "url": "https://e.vnexpress.net/news/news/vietnam-to-resolve-tax-problems-for-overseas-vietnamese-returning-for-lunar-new-year-5154806.html",
+          "title": "52 Singaporeans barred from leaving Vietnam over tax obligations",
+          "summary": "Vietnam has placed 52 Singaporean citizens under temporary exit bans over tax obligations, most of them linked to businesses that no longer operate at their registered addresses or owe tax debts.",
+          "url": "https://e.vnexpress.net/news/news/52-singaporeans-barred-from-leaving-vietnam-over-tax-obligations-5155078.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 10 Dec 2026 21:10:17 +0700"
+          "published": "Fri, 11 Dec 2026 15:42:31 +0700"
         },
         {
-          "title": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
-          "summary": "Students and activists call for new referendum to determine Papua's future amid escalating tensions.",
-          "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Singapore-born billionaire Low Tuck Kwong becomes Indonesia's third-richest despite 62% wealth drop",
+          "summary": "Singapore-born coal billionaire Low Tuck Kwong ranks third on Forbes' 2026 list of Indonesia's 50 richest people, even as his net worth has fallen by 62% year-on-year to US$9.4 billion.",
+          "url": "https://e.vnexpress.net/news/business/billionaires/singapore-born-billionaire-low-tuck-kwong-becomes-indonesia-s-third-richest-despite-62-wealth-drop-5154768.html",
+          "publisher": "VnExpress International",
           "region": "Indonesia",
-          "published": "Thu, 10 Dec 2026 18:48:30 +0000"
+          "published": "Fri, 11 Dec 2026 05:58:19 +0700"
         },
         {
-          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-          "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+          "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with…",
+          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+          "publisher": "The Guardian",
           "region": "Colombia",
-          "published": "Thu, 10 Dec 2026 06:07:39 GMT"
+          "published": "Fri, 11 Dec 2026 06:23:16 GMT"
         },
         {
           "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
@@ -3298,28 +3624,28 @@
           "published": "Thu, 10 Dec 2026 20:13:00 GMT"
         },
         {
-          "title": "What’s the impact of renewed violence in Somalia?",
-          "summary": "Fighting is centred around Baidoa, where many displaced people have fled.",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Thu, 10 Dec 2026 19:03:48 +0000"
+          "published": "Fri, 11 Dec 2026 08:02:42 GMT"
         },
         {
-          "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles – video",
-          "summary": "In polluted waters off Brazil's coast, a tiny species of octopus has been found making its home in discarded bottles and cans, alarming scientists and highlighting the threats facing the rare aquatic creatures. The species, with the scientific name Paroctopus…",
-          "url": "https://www.theguardian.com/environment/video/2026/dec/09/apocalypse-creature-brazilian-octopuses-found-living-in-plastic-bottles-video",
-          "publisher": "The Guardian",
+          "title": "Six sides discover Women's World Cup play-off fate",
+          "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "Brazil",
-          "published": "Wed, 09 Dec 2026 18:56:35 GMT"
+          "published": "Thu, 10 Dec 2026 15:43:52 GMT"
         },
         {
-          "title": "Phariton marks 24 years with Asia brand recognition",
-          "summary": "Vietnamese health supplement brand Phariton has received recognition at the CXP Most Trusted Brand Awards 2026, marking a milestone in its 24-year development.",
-          "url": "https://e.vnexpress.net/news/business/phariton-marks-24-years-with-asia-brand-recognition-5154571.html",
+          "title": "Vietnam tightens fruit import checks as mandarins, strawberries breach pesticide safety limits",
+          "summary": "Vietnam has ordered stricter food safety checks on imported fresh produce after pesticide residues in some shipments of mandarins and strawberries were found at up to nearly six times the permitted levels.",
+          "url": "https://e.vnexpress.net/news/business/economy/vietnam-tightens-fruit-import-checks-as-mandarins-strawberries-breach-pesticide-safety-limits-5155072.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 10 Dec 2026 18:00:00 +0700"
+          "published": "Fri, 11 Dec 2026 14:56:01 +0700"
         },
         {
           "title": "What led to Indonesian Papua's deadliest riots in more than a decade?",
@@ -3330,12 +3656,12 @@
           "published": "Wed, 09 Dec 2026 07:50:31 GMT"
         },
         {
-          "title": "Colombia president says his helicopter targeted in drone attack",
-          "summary": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person…",
-          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-          "publisher": "The Guardian",
+          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+          "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "Colombia",
-          "published": "Wed, 09 Dec 2026 23:29:12 GMT"
+          "published": "Thu, 10 Dec 2026 06:07:39 GMT"
         },
         {
           "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
@@ -3346,28 +3672,28 @@
           "published": "Thu, 10 Dec 2026 13:00:27 GMT"
         },
         {
-          "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
-          "summary": "It marks the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government's refusal to \"take back criminals and failed asylum seekers\".",
-          "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&amp;at_campaign=rss",
+          "title": "South African teen bypasses airport travel checks to board flight to Hong Kong",
+          "summary": "In 2025, a passenger was found with two hand grenades in Ethiopia having boarded a flight from OR Tambo airport.",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2jrp3383ko?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Thu, 10 Dec 2026 17:51:01 GMT"
+          "published": "Fri, 11 Dec 2026 05:17:04 GMT"
         },
         {
-          "title": "‘They don’t embody the thick ideal’: why are so many Black women getting BBLs and lip filler?",
-          "summary": "After a lifetime of insecurity about our curves and big lips, increasingly, Black women worry that their features aren’t voluptuous enough • Don’t get The Long Wave delivered to your inbox? Sign up here It feels like it has crept up on us. Brazilian butt…",
-          "url": "https://www.theguardian.com/news/2026/dec/09/why-black-women-bbls-lip-filler-cosmetic-surgery-treatments",
+          "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles – video",
+          "summary": "In polluted waters off Brazil's coast, a tiny species of octopus has been found making its home in discarded bottles and cans, alarming scientists and highlighting the threats facing the rare aquatic creatures. The species, with the scientific name Paroctopus…",
+          "url": "https://www.theguardian.com/environment/video/2026/dec/09/apocalypse-creature-brazilian-octopuses-found-living-in-plastic-bottles-video",
           "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Wed, 09 Dec 2026 14:31:34 GMT"
+          "published": "Wed, 09 Dec 2026 18:56:35 GMT"
         },
         {
-          "title": "Tax-related exit bans worry overseas Vietnamese planning Tet trips home",
-          "summary": "Many overseas Vietnamese considering returning to Vietnam for Tet (Lunar New Year) fear that they might discover outstanding tax debts and get temporarily barred from leaving the country.",
-          "url": "https://e.vnexpress.net/news/business/economy/tax-related-exit-bans-worry-overseas-vietnamese-planning-tet-trips-home-5154696.html",
+          "title": "Chinese man jailed for stealing credit card on HCMC flight to Singapore",
+          "summary": "A Chinese man who stole a passenger's credit card aboard a Vietjet flight from Ho Chi Minh City to Singapore has been sentenced to two months in jail.",
+          "url": "https://e.vnexpress.net/news/news/crime/chinese-man-jailed-for-stealing-credit-card-on-hcmc-flight-to-singapore-5155050.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 10 Dec 2026 16:21:28 +0700"
+          "published": "Fri, 11 Dec 2026 13:43:49 +0700"
         }
       ],
       "totalTagged": 112,
@@ -3377,7 +3703,7 @@
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-10T21:46:07.132Z",
+      "fetchedAt": "2026-12-11T09:23:03.123Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3495,7 +3821,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-10T21:46:06.481Z",
+      "fetchedAt": "2026-12-11T09:23:02.121Z",
       "article": {
         "title": "The Hidden Costs of Experimental Processing: Who Pays When Innovation Fails?",
         "summary": "The specialty coffee industry has developed quite a taste for experimentation. Anaerobic fermentation, extended ferments and carbonic maceration are part of the industry’s search for new flavors. The market loves...",
@@ -3821,41 +4147,40 @@
   },
   "status": [
     {
+      "source": "weather",
+      "ok": true,
+      "ms": 235
+    },
+    {
       "source": "daily-read",
       "ok": true,
-      "ms": 176
+      "ms": 324
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 268
+      "ms": 659
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 830
+      "ms": 1329
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 878
+      "ms": 1592
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 1168,
+      "ms": 2068,
       "error": "Table 5 (certified stocks) not found"
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 1711
-    },
-    {
-      "source": "weather",
-      "ok": false,
-      "ms": 1923,
-      "error": "HTTP 429 for https://api.open-meteo.com/v1/forecast?latitude=-21.55,-18.94,-19.39,12.68,11.55,1.85,6.25,4.63,-5.45,7.67,14.16,-11.05&longitude=-45.43,-46.99,-40.07,108.05,107.81,-76.05,-75.56,96.85,105.27,36.83,-88.02,-75.33&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,weather_code,cloud_cover_mean&timezone=auto&past_days=14&forecast_days=7"
+      "ms": 2245
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:23:04.037Z",
+  "generatedAt": "2026-12-11T22:44:14.594Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -41,60 +41,52 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 275.55,
-          "volume": 15267
+          "close": 269.5,
+          "volume": 20743
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 267.3,
-          "volume": 7378
+          "close": 261.3,
+          "volume": 8918
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 261.5,
-          "volume": 2437
+          "close": 255.4,
+          "volume": 2470
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 256.5,
-          "volume": 1231
+          "close": 249.9,
+          "volume": 1081
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 251.25,
-          "volume": 408
+          "close": 245.3,
+          "volume": 381
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 247.25,
-          "volume": 264
+          "close": 241.4,
+          "volume": 210
         }
       ],
       "quote": {
-        "last": 275.1,
-        "open": 273.75,
-        "high": 278.3999938964844,
-        "low": 272.1499938964844,
-        "previousClose": 275,
-        "change": 0.1,
-        "changePct": 0.036,
-        "volume": 13491,
-        "asOf": "2026-12-10T18:29:58.000Z"
+        "last": 269.5,
+        "open": 274,
+        "high": 280.20001220703125,
+        "low": 268.25,
+        "previousClose": 275.54998779296875,
+        "change": -6.05,
+        "changePct": -2.196,
+        "volume": 20743,
+        "asOf": "2026-12-11T18:29:59.000Z"
       },
       "bars": [
-        {
-          "date": "2025-09-04",
-          "open": 300.8500061035156,
-          "high": 308.1000061035156,
-          "low": 300.8500061035156,
-          "close": 305.45001220703125,
-          "volume": 412
-        },
         {
           "date": "2025-09-05",
           "open": 304.8500061035156,
@@ -2646,13 +2638,21 @@
           "low": 272.1499938964844,
           "close": 275.54998779296875,
           "volume": 13491
+        },
+        {
+          "date": "2026-12-11",
+          "open": 274,
+          "high": 280.20001220703125,
+          "low": 268.25,
+          "close": 269.5,
+          "volume": 20743
         }
       ],
       "crossCheck": {
-        "tradingView": 275.55,
-        "yahoo": 275.1,
-        "diff": 0.45,
-        "diffPct": 0.164,
+        "tradingView": 269.5,
+        "yahoo": 269.5,
+        "diff": 0,
+        "diffPct": 0,
         "agree": true
       },
       "sources": [
@@ -2668,17 +2668,17 @@
         }
       ],
       "technicals": {
-        "observations": 503,
-        "sma20": 271.4050003051758,
-        "sma50": 278.1509997558594,
-        "sma200": 276.3747497558594,
-        "rsi14": 52.85546608026401,
+        "observations": 504,
+        "sma20": 271.15250091552736,
+        "sma50": 277.9489996337891,
+        "sma200": 276.3954997253418,
+        "rsi14": 47.03141901366455,
         "macd": {
-          "line": -1.3629361449454223,
-          "signal": -2.4878428363286917,
-          "histogram": 1.1249066913832695
+          "line": -1.4014315220658773,
+          "signal": -2.270560573476129,
+          "histogram": 0.8691290514102517
         },
-        "atr14": 8.367356172212379,
+        "atr14": 8.62326017469944,
         "donchian20": {
           "high": 283.3500061035156,
           "low": 258.6499938964844,
@@ -2687,30 +2687,30 @@
         "levels": {
           "support": [
             {
-              "price": 270,
-              "date": "2026-02-06"
-            },
-            {
               "price": 268.20001220703125,
               "date": "2025-04-07"
             },
             {
               "price": 262.6000061035156,
               "date": "2026-09-23"
+            },
+            {
+              "price": 262.1499938964844,
+              "date": "2026-11-11"
             }
           ],
           "resistance": [
             {
+              "price": 272.6499938964844,
+              "date": "2026-04-15"
+            },
+            {
+              "price": 275.04998779296875,
+              "date": "2026-05-05"
+            },
+            {
               "price": 280.8500061035156,
               "date": "2026-03-26"
-            },
-            {
-              "price": 281.6000061035156,
-              "date": "2026-03-09"
-            },
-            {
-              "price": 282.04998779296875,
-              "date": "2026-04-24"
             }
           ]
         },
@@ -2719,29 +2719,25 @@
           "low": 222.75
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
-        "basis": "503 daily bars for KCH27"
+        "basis": "504 daily bars for KCH27"
       },
       "barsPublished": 320,
-      "barsAnalysed": 503
+      "barsAnalysed": 504
     }
   },
   "fx": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-11",
     "pairs": {
       "GBPUSD": {
         "pair": "GBP/USD",
-        "rate": 1.3013,
-        "previous": 1.3047,
+        "rate": 1.2957,
+        "previous": 1.3013,
         "dp": 4,
         "note": "Sterling stronger means a dollar-priced contract costs a UK buyer less.",
-        "change": -0.0034,
-        "changePct": -0.261,
-        "change1m": -2.21,
+        "change": -0.0056,
+        "changePct": -0.43,
+        "change1m": -2.26,
         "history": [
-          {
-            "date": "2026-09-18",
-            "rate": 1.3344
-          },
           {
             "date": "2026-09-21",
             "rate": 1.3395
@@ -2977,23 +2973,23 @@
           {
             "date": "2026-12-10",
             "rate": 1.3013
+          },
+          {
+            "date": "2026-12-11",
+            "rate": 1.2957
           }
         ]
       },
       "USDBRL": {
         "pair": "USD/BRL",
-        "rate": 5.7119,
-        "previous": 5.6887,
+        "rate": 5.7373,
+        "previous": 5.7119,
         "dp": 4,
         "note": "A weaker real encourages Brazilian producer selling.",
-        "change": 0.0232,
-        "changePct": 0.408,
-        "change1m": 2.8,
+        "change": 0.0254,
+        "changePct": 0.445,
+        "change1m": 2.14,
         "history": [
-          {
-            "date": "2026-09-18",
-            "rate": 5.1359
-          },
           {
             "date": "2026-09-21",
             "rate": 5.1279
@@ -3229,14 +3225,18 @@
           {
             "date": "2026-12-10",
             "rate": 5.7119
+          },
+          {
+            "date": "2026-12-11",
+            "rate": 5.7373
           }
         ]
       }
     },
     "ptax": {
-      "buy": 5.7338,
-      "sell": 5.7344,
-      "quotedAt": "2026-12-10 13:06:31.34112"
+      "buy": 5.7401,
+      "sell": 5.7407,
+      "quotedAt": "2026-12-11 13:09:20.232493"
     },
     "sources": [
       {
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-11T09:23:02.024Z",
+    "fetchedAt": "2026-12-11T22:44:12.371Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3288,15 +3288,9 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 129.8,
-        "rainForecast7": 75.9,
-        "minForecast7": 18.6,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "76 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "rainForecast7": 46.4,
+        "minForecast7": 17.7,
+        "alerts": []
       },
       {
         "key": "cerrado",
@@ -3317,15 +3311,9 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 126.5,
-        "rainForecast7": 60,
-        "minForecast7": 19.5,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "60 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "rainForecast7": 49.8,
+        "minForecast7": 18.7,
+        "alerts": []
       },
       {
         "key": "espirito-santo",
@@ -3346,8 +3334,8 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 69.8,
-        "rainForecast7": 11,
-        "minForecast7": 23.4,
+        "rainForecast7": 22.5,
+        "minForecast7": 23.5,
         "alerts": []
       },
       {
@@ -3368,9 +3356,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 54.9,
-        "rainForecast7": 3.9,
-        "minForecast7": 21.5,
+        "rain14": 52.3,
+        "rainForecast7": 4.1,
+        "minForecast7": 21.8,
         "alerts": []
       },
       {
@@ -3391,9 +3379,9 @@
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 45.2,
-        "rainForecast7": 15.6,
-        "minForecast7": 13.3,
+        "rain14": 42.6,
+        "rainForecast7": 15.7,
+        "minForecast7": 14.1,
         "alerts": []
       },
       {
@@ -3415,7 +3403,7 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 78.2,
-        "rainForecast7": 24.9,
+        "rainForecast7": 23.7,
         "minForecast7": 16.8,
         "alerts": []
       },
@@ -3438,8 +3426,8 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 108.1,
-        "rainForecast7": 23,
-        "minForecast7": 17.3,
+        "rainForecast7": 16.5,
+        "minForecast7": 17.4,
         "alerts": []
       },
       {
@@ -3460,9 +3448,9 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 220.7,
-        "rainForecast7": 40.5,
-        "minForecast7": 16.9,
+        "rain14": 196,
+        "rainForecast7": 32,
+        "minForecast7": 16.8,
         "alerts": []
       },
       {
@@ -3483,14 +3471,14 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 74.1,
-        "rainForecast7": 119.4,
-        "minForecast7": 24.4,
+        "rain14": 72.8,
+        "rainForecast7": 125.3,
+        "minForecast7": 24.8,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "119 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "125 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3513,7 +3501,7 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 19.9,
-        "rainForecast7": 0.5,
+        "rainForecast7": 0.2,
         "minForecast7": 12.8,
         "alerts": []
       },
@@ -3536,8 +3524,8 @@
         "condition": "dry",
         "conditionLabel": "Clear / dry",
         "rain14": 21.3,
-        "rainForecast7": 22.4,
-        "minForecast7": 15.1,
+        "rainForecast7": 20.9,
+        "minForecast7": 15.3,
         "alerts": []
       },
       {
@@ -3559,13 +3547,13 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 140.2,
-        "rainForecast7": 71,
-        "minForecast7": 20.4,
+        "rainForecast7": 67.3,
+        "minForecast7": 20.5,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "71 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "67 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3580,24 +3568,24 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-11T09:23:04.035Z",
+      "fetchedAt": "2026-12-11T22:44:14.593Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Octopus species now living in plastic bottles in Brazil ocean pollution ‘warning’",
-          "summary": "The Atlantic pygmy octopus, found only in Brazil, has adapted to marine pollution by living and reproducing in sunken rubbish A pygmy octopus uses its tiny arms to wriggle into the plastic bottle it calls home in Rio de Janeiro’s Guanabara Bay. This tiny…",
-          "url": "https://www.theguardian.com/world/2026/dec/11/brazil-octopus-living-breeding-in-plastic-bottles-ocean-pollution",
-          "publisher": "The Guardian",
+          "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
+          "summary": "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Brazil",
-          "published": "Fri, 11 Dec 2026 01:48:17 GMT"
+          "published": "Fri, 11 Dec 2026 19:34:57 +0000"
         },
         {
-          "title": "52 Singaporeans barred from leaving Vietnam over tax obligations",
-          "summary": "Vietnam has placed 52 Singaporean citizens under temporary exit bans over tax obligations, most of them linked to businesses that no longer operate at their registered addresses or owe tax debts.",
-          "url": "https://e.vnexpress.net/news/news/52-singaporeans-barred-from-leaving-vietnam-over-tax-obligations-5155078.html",
+          "title": "BUV honors nearly 600 graduates, setting benchmark for digital-age skills",
+          "summary": "British University Vietnam celebrated nearly 600 graduates across 14 degree programs at its 2026 graduation ceremony, highlighting academic excellence, practical experience, and career readiness in the digital age.",
+          "url": "https://e.vnexpress.net/news/news/education/buv-honors-nearly-600-graduates-setting-benchmark-for-digital-age-skills-5154287.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Fri, 11 Dec 2026 15:42:31 +0700"
+          "published": "Fri, 11 Dec 2026 16:30:00 +0700"
         },
         {
           "title": "Singapore-born billionaire Low Tuck Kwong becomes Indonesia's third-richest despite 62% wealth drop",
@@ -3616,36 +3604,36 @@
           "published": "Fri, 11 Dec 2026 06:23:16 GMT"
         },
         {
-          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-          "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile…",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
           "publisher": "The Guardian",
           "region": "South & Central America",
-          "published": "Thu, 10 Dec 2026 20:13:00 GMT"
+          "published": "Fri, 11 Dec 2026 12:00:06 GMT"
         },
         {
-          "title": "Eritreans flee to the mountains as military call-up intensifies",
-          "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+          "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Fri, 11 Dec 2026 08:02:42 GMT"
+          "published": "Fri, 11 Dec 2026 19:32:10 GMT"
         },
         {
-          "title": "Six sides discover Women's World Cup play-off fate",
-          "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil.",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "USA draw rivals Sweden at FIFA Women’s World Cup 2027",
+          "summary": "USA and Sweden headline the group-stage games, while hosts Brazil open FIFA Women's World Cup 2027 against New Zealand.",
+          "url": "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Brazil",
-          "published": "Thu, 10 Dec 2026 15:43:52 GMT"
+          "published": "Fri, 11 Dec 2026 19:15:51 +0000"
         },
         {
-          "title": "Vietnam tightens fruit import checks as mandarins, strawberries breach pesticide safety limits",
-          "summary": "Vietnam has ordered stricter food safety checks on imported fresh produce after pesticide residues in some shipments of mandarins and strawberries were found at up to nearly six times the permitted levels.",
-          "url": "https://e.vnexpress.net/news/business/economy/vietnam-tightens-fruit-import-checks-as-mandarins-strawberries-breach-pesticide-safety-limits-5155072.html",
+          "title": "52 Singaporeans barred from leaving Vietnam over tax obligations",
+          "summary": "Vietnam has placed 52 Singaporean citizens under temporary exit bans over tax obligations, most of them linked to businesses that no longer operate at their registered addresses or owe tax debts.",
+          "url": "https://e.vnexpress.net/news/news/52-singaporeans-barred-from-leaving-vietnam-over-tax-obligations-5155078.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Fri, 11 Dec 2026 14:56:01 +0700"
+          "published": "Fri, 11 Dec 2026 15:42:31 +0700"
         },
         {
           "title": "What led to Indonesian Papua's deadliest riots in more than a decade?",
@@ -3664,54 +3652,98 @@
           "published": "Thu, 10 Dec 2026 06:07:39 GMT"
         },
         {
-          "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
-          "summary": "As the government embraces foreign-owned open-pit mines, Indigenous communities say SilverCorp is polluting the water – and trampling on their cultural identity In Ecuador ’s Bolívar province, between the highlands and the coast, an ancestral Indigenous…",
-          "url": "https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands",
+          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+          "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile…",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
           "publisher": "The Guardian",
           "region": "South & Central America",
-          "published": "Thu, 10 Dec 2026 13:00:27 GMT"
+          "published": "Thu, 10 Dec 2026 20:13:00 GMT"
         },
         {
-          "title": "South African teen bypasses airport travel checks to board flight to Hong Kong",
-          "summary": "In 2025, a passenger was found with two hand grenades in Ethiopia having boarded a flight from OR Tambo airport.",
-          "url": "https://www.bbc.co.uk/news/articles/cwm2jrp3383ko?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Fri, 11 Dec 2026 05:17:04 GMT"
+          "published": "Fri, 11 Dec 2026 18:56:18 GMT"
         },
         {
-          "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles – video",
-          "summary": "In polluted waters off Brazil's coast, a tiny species of octopus has been found making its home in discarded bottles and cans, alarming scientists and highlighting the threats facing the rare aquatic creatures. The species, with the scientific name Paroctopus…",
-          "url": "https://www.theguardian.com/environment/video/2026/dec/09/apocalypse-creature-brazilian-octopuses-found-living-in-plastic-bottles-video",
-          "publisher": "The Guardian",
+          "title": "Brazil backs ‘big tech tax’, inflaming US tensions",
+          "summary": "More than a dozen tech titans including Meta and Google are likely to be hit with the levy",
+          "url": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "Brazil",
-          "published": "Wed, 09 Dec 2026 18:56:35 GMT"
+          "published": "Fri, 11 Dec 2026 15:15:22 GMT"
         },
         {
-          "title": "Chinese man jailed for stealing credit card on HCMC flight to Singapore",
-          "summary": "A Chinese man who stole a passenger's credit card aboard a Vietjet flight from Ho Chi Minh City to Singapore has been sentenced to two months in jail.",
-          "url": "https://e.vnexpress.net/news/news/crime/chinese-man-jailed-for-stealing-credit-card-on-hcmc-flight-to-singapore-5155050.html",
+          "title": "Vietnam tightens fruit import checks as mandarins, strawberries breach pesticide safety limits",
+          "summary": "Vietnam has ordered stricter food safety checks on imported fresh produce after pesticide residues in some shipments of mandarins and strawberries were found at up to nearly six times the permitted levels.",
+          "url": "https://e.vnexpress.net/news/business/economy/vietnam-tightens-fruit-import-checks-as-mandarins-strawberries-breach-pesticide-safety-limits-5155072.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Fri, 11 Dec 2026 13:43:49 +0700"
+          "published": "Fri, 11 Dec 2026 14:56:01 +0700"
         }
       ],
-      "totalTagged": 112,
+      "totalTagged": 117,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-11T09:23:03.123Z",
+      "fetchedAt": "2026-12-11T22:44:13.548Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
         "Fresh Cup",
-        "Specialty Coffee Association",
         "World Coffee Portal"
       ],
       "items": [
+        {
+          "headline": "Qima Coffee owner unveils latest London venture",
+          "summary": "Affordability and speed of service are the focus in a new concept that aims to ‘democratise specialty coffee’",
+          "url": "https://www.worldcoffeeportal.com/news/qima-coffee-owner-unveils-latest-london-venture/",
+          "publisher": "World Coffee Portal",
+          "published": "Fri, 11 Dec 2026 16:35:30 GMT",
+          "date": "Fri, 11 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "Weekly Coffee News: Indies Fueling San Francisco Boom + A Coffee Festival Expands",
+          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Indie Shops Fuel New San Francisco...",
+          "url": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/",
+          "publisher": "Daily Coffee News",
+          "published": "Fri, 11 Dec 2026 13:52:57 +0000",
+          "date": "Fri, 11 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Canada’s Rosso Coffee Roasters splashes down into Houston’s specialty coffee scene",
+          "summary": "The award-winning roaster and café group has made its international debut in one of the most vibrant specialty coffee hubs in the US South",
+          "url": "https://www.worldcoffeeportal.com/news/canadas-rosso-coffee-roasters-splashes-down-in-houstons-specialty-coffee-scene/",
+          "publisher": "World Coffee Portal",
+          "published": "Fri, 11 Dec 2026 12:43:53 GMT",
+          "date": "Fri, 11 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "“We earn the next visit by getting the small details right” – Bob & Berts Founder, Colin McClean",
+          "summary": "Fresh from onboarding a major new investment to more than double its store count, Bob & Berts founder Colin McLean discusses the importance of the high street café, the art of customer retention, and why the UK government needs to rethink VAT for hospitality…",
+          "url": "https://www.worldcoffeeportal.com/interview/we-earn-the-next-visit-by-getting-the-small-details-right-bob-berts-founder-colin-mcclean/",
+          "publisher": "World Coffee Portal",
+          "published": "Fri, 11 Dec 2026 11:11:55 GMT",
+          "date": "Fri, 11 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Couche-Tard completes $8.7bn Żabka Group takeover",
+          "summary": "The Canadian petrol station and convenience store giant has more than tripled its European network – and is thought to be preparing for another major acquisition in the US",
+          "url": "https://www.worldcoffeeportal.com/news/couche-tard-completes-8-7bn-zabka-group-takeover/",
+          "publisher": "World Coffee Portal",
+          "published": "Fri, 11 Dec 2026 10:32:24 GMT",
+          "date": "Fri, 11 Dec",
+          "section": "Roasting & retail"
+        },
         {
           "headline": "Fair Mountain Coffee Roasters Climbs to Three New Jersey Cafes",
           "summary": "Fair Mountain Coffee Roasters continues to reach for new peaks with the opening of a cafe in Florham Park, New Jersey. The new shop joins an existing cafe in Gladstone...",
@@ -3731,15 +3763,6 @@
           "section": "Top stories of the week"
         },
         {
-          "headline": "Building for the Long Term: Advice from the 2026 Sustainability Award Winners",
-          "summary": "Sustainability is not a fixed destination. As coffee businesses and organizations evolve, so do the decisions, trade-offs, and opportunities that shape their impact. For the 2026 SCA Sustainability Award winners, Bean Voyage and Coffee Circle, thinking about…",
-          "url": "https://sca.coffee/sca-news/2026-sustainability-advice-3",
-          "publisher": "Specialty Coffee Association",
-          "published": "Thu, 10 Dec 2026 11:54:34 +0000",
-          "date": "Thu, 10 Dec",
-          "section": "Roasting & retail"
-        },
-        {
           "headline": "The Hidden Costs of Experimental Processing: Who Pays When Innovation Fails?",
           "summary": "The specialty coffee industry has developed quite a taste for experimentation. Anaerobic fermentation, extended ferments and carbonic maceration are part of the industry’s search for new flavors. The market loves...",
           "url": "https://dailycoffeenews.com/2026/12/09/the-hidden-costs-of-experimental-processing-who-pays-when-innovation-fails/",
@@ -3747,33 +3770,6 @@
           "published": "Wed, 09 Dec 2026 14:14:03 +0000",
           "date": "Wed, 9 Dec",
           "section": "Top stories of the week"
-        },
-        {
-          "headline": "1–2 Cups of Coffee Linked to Lower Blood Clot Recurrence",
-          "summary": "A Norwegian study involving more than 2,000 patients found that people who reported drinking one or two cups of coffee daily had a 51% lower estimated risk of recurring blood...",
-          "url": "https://dailycoffeenews.com/2026/12/09/1-2-cups-of-coffee-linked-to-lower-blood-clot-recurrence/",
-          "publisher": "Daily Coffee News",
-          "published": "Wed, 09 Dec 2026 14:13:34 +0000",
-          "date": "Wed, 9 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "Third Planet Opens a World of Specialty Coffee in State College, PA",
-          "summary": "With coffees by multiple roasters coming in and out of its orbit, Third Planet Coffee is open in State College, Pennsylvania, offering a constellation of flavor in a cozy, modern...",
-          "url": "https://dailycoffeenews.com/2026/12/09/third-planet-opens-a-world-of-specialty-coffee-in-state-college-pa/",
-          "publisher": "Daily Coffee News",
-          "published": "Wed, 09 Dec 2026 12:17:16 +0000",
-          "date": "Wed, 9 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "Mugg & Bean to challenge key competitors in South Africa’s booming convenience space",
-          "summary": "After opening 300 stores in 30 years, the Famous Brands-owned business wants to go faster with the rollout of its On The Move store format",
-          "url": "https://www.worldcoffeeportal.com/news/mugg-bean-to-challenge-key-competitors-in-south-africas-booming-convenience-space/",
-          "publisher": "World Coffee Portal",
-          "published": "Wed, 09 Dec 2026 11:40:48 GMT",
-          "date": "Wed, 9 Dec",
-          "section": "Roasting & retail"
         },
         {
           "headline": "Experimental E-Nose in Indonesia Sniffs Out Arabica Quality Differences",
@@ -3790,15 +3786,6 @@
           "url": "https://dailycoffeenews.com/2026/12/07/ecuador-study-finds-genetic-discrepancies-in-premium-seed-lots/",
           "publisher": "Daily Coffee News",
           "published": "Mon, 07 Dec 2026 16:48:44 +0000",
-          "date": "Mon, 7 Dec",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "Denmark’s Ønsk forges new Horeca business with acquisition",
-          "summary": "The specialty coffee roaster said onboarding long-term coffee machine and services partner Coffee by Storm is a “natural next step” as it seeks a greater share of Denmark’s competitive Horeca and workplace market",
-          "url": "https://www.worldcoffeeportal.com/news/denmarks-onsk-forges-new-horeca-business-with-acquisition/",
-          "publisher": "World Coffee Portal",
-          "published": "Mon, 07 Dec 2026 15:14:11 GMT",
           "date": "Mon, 7 Dec",
           "section": "Top stories of the week"
         },
@@ -3821,7 +3808,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-11T09:23:02.121Z",
+      "fetchedAt": "2026-12-11T22:44:12.545Z",
       "article": {
         "title": "The Hidden Costs of Experimental Processing: Who Pays When Innovation Fails?",
         "summary": "The specialty coffee industry has developed quite a taste for experimentation. Anaerobic fermentation, extended ferments and carbonic maceration are part of the industry’s search for new flavors. The market loves...",
@@ -4149,38 +4136,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 235
+      "ms": 289
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 324
+      "ms": 457
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 659
-    },
-    {
-      "source": "weekly-recap",
-      "ok": true,
-      "ms": 1329
+      "ms": 568
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 1592
+      "ms": 878
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 2068,
+      "ms": 1283,
       "error": "Table 5 (certified stocks) not found"
+    },
+    {
+      "source": "weekly-recap",
+      "ok": true,
+      "ms": 1462
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2245
+      "ms": 2510
     }
   ]
 }

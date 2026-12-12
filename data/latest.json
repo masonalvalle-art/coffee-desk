@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:44:14.594Z",
+  "generatedAt": "2026-12-12T09:52:07.317Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCZ26",
         "label": "Dec 2026",
-        "close": 279.55,
-        "volume": 32
+        "close": 277.2,
+        "volume": 0
       },
       "rolled": true,
       "mostActive": "KCH27",
@@ -35,43 +35,43 @@
         {
           "code": "KCZ26",
           "label": "Dec 2026",
-          "close": 279.55,
-          "volume": 32
+          "close": 277.2,
+          "volume": 0
         },
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 269.5,
+          "close": 273.1,
           "volume": 20743
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 261.3,
+          "close": 264.25,
           "volume": 8918
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 255.4,
+          "close": 257.95,
           "volume": 2470
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 249.9,
+          "close": 252.7,
           "volume": 1081
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 245.3,
+          "close": 247.45,
           "volume": 381
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 241.4,
+          "close": 243.4,
           "volume": 210
         }
       ],
@@ -83,7 +83,7 @@
         "previousClose": 275.54998779296875,
         "change": -6.05,
         "changePct": -2.196,
-        "volume": 20743,
+        "volume": 15267,
         "asOf": "2026-12-11T18:29:59.000Z"
       },
       "bars": [
@@ -2637,23 +2637,23 @@
           "high": 278.3999938964844,
           "low": 272.1499938964844,
           "close": 275.54998779296875,
-          "volume": 13491
+          "volume": 15267
         },
         {
           "date": "2026-12-11",
           "open": 274,
           "high": 280.20001220703125,
           "low": 268.25,
-          "close": 269.5,
-          "volume": 20743
+          "close": 273.1000061035156,
+          "volume": 15267
         }
       ],
       "crossCheck": {
-        "tradingView": 269.5,
+        "tradingView": 273.1,
         "yahoo": 269.5,
-        "diff": 0,
-        "diffPct": 0,
-        "agree": true
+        "diff": 3.6,
+        "diffPct": 1.336,
+        "agree": false
       },
       "sources": [
         {
@@ -2668,15 +2668,15 @@
         }
       ],
       "technicals": {
-        "observations": 504,
-        "sma20": 271.15250091552736,
-        "sma50": 277.9489996337891,
-        "sma200": 276.3954997253418,
-        "rsi14": 47.03141901366455,
+        "observations": 503,
+        "sma20": 271.33250122070314,
+        "sma50": 278.02099975585935,
+        "sma200": 276.4134997558594,
+        "rsi14": 50.33149173515273,
         "macd": {
-          "line": -1.4014315220658773,
-          "signal": -2.270560573476129,
-          "histogram": 0.8691290514102517
+          "line": -1.1142515479962753,
+          "signal": -2.2131245786622085,
+          "histogram": 1.0988730306659331
         },
         "atr14": 8.62326017469944,
         "donchian20": {
@@ -2687,23 +2687,19 @@
         "levels": {
           "support": [
             {
+              "price": 270,
+              "date": "2026-02-06"
+            },
+            {
               "price": 268.20001220703125,
               "date": "2025-04-07"
             },
             {
               "price": 262.6000061035156,
               "date": "2026-09-23"
-            },
-            {
-              "price": 262.1499938964844,
-              "date": "2026-11-11"
             }
           ],
           "resistance": [
-            {
-              "price": 272.6499938964844,
-              "date": "2026-04-15"
-            },
             {
               "price": 275.04998779296875,
               "date": "2026-05-05"
@@ -2711,6 +2707,10 @@
             {
               "price": 280.8500061035156,
               "date": "2026-03-26"
+            },
+            {
+              "price": 281.6000061035156,
+              "date": "2026-03-09"
             }
           ]
         },
@@ -2719,10 +2719,10 @@
           "low": 222.75
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
-        "basis": "504 daily bars for KCH27"
+        "basis": "503 daily bars for KCH27"
       },
       "barsPublished": 320,
-      "barsAnalysed": 504
+      "barsAnalysed": 503
     }
   },
   "fx": {
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-11T22:44:12.371Z",
+    "fetchedAt": "2026-12-12T09:52:04.616Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3277,19 +3277,19 @@
         "lat": -21.55,
         "lon": -45.43,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 27.4,
-          "tMin": 18.8,
-          "rain": 5.9,
-          "code": 95,
-          "cloud": 94,
+          "date": "2026-12-11",
+          "tMax": 27.9,
+          "tMin": 19.6,
+          "rain": 4.6,
+          "code": 81,
+          "cloud": 77,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 129.8,
-        "rainForecast7": 46.4,
-        "minForecast7": 17.7,
+        "rain14": 131.2,
+        "rainForecast7": 35.2,
+        "minForecast7": 17,
         "alerts": []
       },
       {
@@ -3300,19 +3300,19 @@
         "lat": -18.94,
         "lon": -46.99,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 27.4,
-          "tMin": 18.9,
-          "rain": 15.4,
-          "code": 95,
-          "cloud": 91,
+          "date": "2026-12-11",
+          "tMax": 28.3,
+          "tMin": 19.5,
+          "rain": 5.1,
+          "code": 81,
+          "cloud": 92,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 126.5,
-        "rainForecast7": 49.8,
-        "minForecast7": 18.7,
+        "rain14": 122.2,
+        "rainForecast7": 32.2,
+        "minForecast7": 19.2,
         "alerts": []
       },
       {
@@ -3323,19 +3323,19 @@
         "lat": -19.39,
         "lon": -40.07,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 31.6,
-          "tMin": 23.8,
-          "rain": 1.4,
-          "code": 51,
-          "cloud": 78,
+          "date": "2026-12-11",
+          "tMax": 33.8,
+          "tMin": 23.6,
+          "rain": 0,
+          "code": 3,
+          "cloud": 73,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 69.8,
-        "rainForecast7": 22.5,
-        "minForecast7": 23.5,
+        "rain14": 53.6,
+        "rainForecast7": 28,
+        "minForecast7": 22.8,
         "alerts": []
       },
       {
@@ -3346,19 +3346,19 @@
         "lat": 12.68,
         "lon": 108.05,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 30.9,
-          "tMin": 22.8,
-          "rain": 0,
-          "code": 3,
-          "cloud": 47,
+          "date": "2026-12-11",
+          "tMax": 29.4,
+          "tMin": 22,
+          "rain": 0.4,
+          "code": 51,
+          "cloud": 32,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 52.3,
-        "rainForecast7": 4.1,
-        "minForecast7": 21.8,
+        "rain14": 52.7,
+        "rainForecast7": 5.7,
+        "minForecast7": 21.7,
         "alerts": []
       },
       {
@@ -3369,19 +3369,19 @@
         "lat": 11.55,
         "lon": 107.81,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 29.1,
-          "tMin": 18.3,
-          "rain": 0.4,
+          "date": "2026-12-11",
+          "tMax": 29.5,
+          "tMin": 16.9,
+          "rain": 1.2,
           "code": 51,
-          "cloud": 54,
+          "cloud": 35,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 42.6,
-        "rainForecast7": 15.7,
-        "minForecast7": 14.1,
+        "rain14": 43.8,
+        "rainForecast7": 12.3,
+        "minForecast7": 13.9,
         "alerts": []
       },
       {
@@ -3392,19 +3392,19 @@
         "lat": 1.85,
         "lon": -76.05,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 27.9,
-          "tMin": 18,
-          "rain": 7.4,
-          "code": 81,
-          "cloud": 78,
+          "date": "2026-12-11",
+          "tMax": 28.6,
+          "tMin": 18.4,
+          "rain": 2.4,
+          "code": 80,
+          "cloud": 85,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 78.2,
-        "rainForecast7": 23.7,
-        "minForecast7": 16.8,
+        "rain14": 79.1,
+        "rainForecast7": 38.4,
+        "minForecast7": 16.6,
         "alerts": []
       },
       {
@@ -3415,18 +3415,18 @@
         "lat": 6.25,
         "lon": -75.56,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 27.5,
-          "tMin": 18,
-          "rain": 1.9,
-          "code": 53,
-          "cloud": 98,
+          "date": "2026-12-11",
+          "tMax": 28,
+          "tMin": 17.4,
+          "rain": 6,
+          "code": 80,
+          "cloud": 79,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 108.1,
-        "rainForecast7": 16.5,
+        "rain14": 113.4,
+        "rainForecast7": 17,
         "minForecast7": 17.4,
         "alerts": []
       },
@@ -3438,18 +3438,18 @@
         "lat": 4.63,
         "lon": 96.85,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 26.6,
-          "tMin": 17.2,
-          "rain": 5.8,
-          "code": 80,
-          "cloud": 93,
+          "date": "2026-12-11",
+          "tMax": 26.3,
+          "tMin": 17.5,
+          "rain": 1.4,
+          "code": 51,
+          "cloud": 91,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 196,
-        "rainForecast7": 32,
+        "rain14": 197.4,
+        "rainForecast7": 30.2,
         "minForecast7": 16.8,
         "alerts": []
       },
@@ -3461,24 +3461,24 @@
         "lat": -5.45,
         "lon": 105.27,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 34.2,
-          "tMin": 26.6,
-          "rain": 5.2,
-          "code": 80,
-          "cloud": 91,
+          "date": "2026-12-11",
+          "tMax": 33.2,
+          "tMin": 27.2,
+          "rain": 2.2,
+          "code": 53,
+          "cloud": 89,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 72.8,
-        "rainForecast7": 125.3,
-        "minForecast7": 24.8,
+        "rain14": 75,
+        "rainForecast7": 77.6,
+        "minForecast7": 24.9,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "125 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "78 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3490,18 +3490,18 @@
         "lat": 7.67,
         "lon": 36.83,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 25.9,
-          "tMin": 14.4,
-          "rain": 0,
-          "code": 3,
-          "cloud": 89,
+          "date": "2026-12-11",
+          "tMax": 26,
+          "tMin": 14.1,
+          "rain": 0.2,
+          "code": 51,
+          "cloud": 94,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 19.9,
-        "rainForecast7": 0.2,
+        "rain14": 20.1,
+        "rainForecast7": 0,
         "minForecast7": 12.8,
         "alerts": []
       },
@@ -3513,19 +3513,19 @@
         "lat": 14.16,
         "lon": -88.02,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 25.8,
-          "tMin": 15.4,
-          "rain": 1,
+          "date": "2026-12-11",
+          "tMax": 22.5,
+          "tMin": 16,
+          "rain": 2.8,
           "code": 51,
-          "cloud": 61,
+          "cloud": 95,
           "observed": true
         },
-        "condition": "dry",
-        "conditionLabel": "Clear / dry",
-        "rain14": 21.3,
-        "rainForecast7": 20.9,
-        "minForecast7": 15.3,
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
+        "rain14": 19.3,
+        "rainForecast7": 16,
+        "minForecast7": 14.7,
         "alerts": []
       },
       {
@@ -3536,24 +3536,24 @@
         "lat": -11.05,
         "lon": -75.33,
         "current": {
-          "date": "2026-12-10",
-          "tMax": 28.9,
-          "tMin": 20.9,
-          "rain": 3.8,
-          "code": 53,
-          "cloud": 68,
+          "date": "2026-12-11",
+          "tMax": 30.6,
+          "tMin": 22,
+          "rain": 8.4,
+          "code": 81,
+          "cloud": 70,
           "observed": true
         },
-        "condition": "very-wet",
-        "conditionLabel": "Very wet",
-        "rain14": 140.2,
-        "rainForecast7": 67.3,
-        "minForecast7": 20.5,
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 137.8,
+        "rainForecast7": 69.3,
+        "minForecast7": 20.4,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "67 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "69 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3568,24 +3568,24 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-11T22:44:14.593Z",
+      "fetchedAt": "2026-12-12T09:52:07.314Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
-          "summary": "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "The unbearable loneliness of Flávio Bolsonaro",
+          "summary": "Political influence of Brazil’s most powerful rightwing family is fading after their defeated presidential candidate fled to the US",
+          "url": "https://www.ft.com/content/fdca10e2-dbdf-48c7-9e8e-96987a232d7f?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "Brazil",
-          "published": "Fri, 11 Dec 2026 19:34:57 +0000"
+          "published": "Sat, 12 Dec 2026 05:00:27 GMT"
         },
         {
-          "title": "BUV honors nearly 600 graduates, setting benchmark for digital-age skills",
-          "summary": "British University Vietnam celebrated nearly 600 graduates across 14 degree programs at its 2026 graduation ceremony, highlighting academic excellence, practical experience, and career readiness in the digital age.",
-          "url": "https://e.vnexpress.net/news/news/education/buv-honors-nearly-600-graduates-setting-benchmark-for-digital-age-skills-5154287.html",
+          "title": "Thousands queue to touch missiles, tanks and drones at Vietnam's largest-ever defense expo",
+          "summary": "Thousands of people packed the weapons displays at Hanoi's Gia Lam Airport on Saturday as the Vietnam International Defense Expo 2026 opened to the public.",
+          "url": "https://e.vnexpress.net/photo/news/thousands-queue-to-touch-missiles-tanks-and-drones-at-vietnams-largest-ever-defense-expo-5155409.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Fri, 11 Dec 2026 16:30:00 +0700"
+          "published": "Sat, 12 Dec 2026 16:10:40 +0700"
         },
         {
           "title": "Singapore-born billionaire Low Tuck Kwong becomes Indonesia's third-richest despite 62% wealth drop",
@@ -3596,12 +3596,12 @@
           "published": "Fri, 11 Dec 2026 05:58:19 +0700"
         },
         {
-          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-          "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with…",
-          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-          "publisher": "The Guardian",
+          "title": "England drawn with Colombia for 2027 Women's World Cup",
+          "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "Colombia",
-          "published": "Fri, 11 Dec 2026 06:23:16 GMT"
+          "published": "Fri, 11 Dec 2026 17:44:45 GMT"
         },
         {
           "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
@@ -3620,20 +3620,20 @@
           "published": "Fri, 11 Dec 2026 19:32:10 GMT"
         },
         {
-          "title": "USA draw rivals Sweden at FIFA Women’s World Cup 2027",
-          "summary": "USA and Sweden headline the group-stage games, while hosts Brazil open FIFA Women's World Cup 2027 against New Zealand.",
-          "url": "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Octopus species now living in plastic bottles in Brazil ocean pollution ‘warning’",
+          "summary": "The Atlantic pygmy octopus, found only in Brazil, has adapted to marine pollution by living and reproducing in sunken rubbish A pygmy octopus uses its tiny arms to wriggle into the plastic bottle it calls home in Rio de Janeiro’s Guanabara Bay. This tiny…",
+          "url": "https://www.theguardian.com/world/2026/dec/11/brazil-octopus-living-breeding-in-plastic-bottles-ocean-pollution",
+          "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Fri, 11 Dec 2026 19:15:51 +0000"
+          "published": "Fri, 11 Dec 2026 01:48:17 GMT"
         },
         {
-          "title": "52 Singaporeans barred from leaving Vietnam over tax obligations",
-          "summary": "Vietnam has placed 52 Singaporean citizens under temporary exit bans over tax obligations, most of them linked to businesses that no longer operate at their registered addresses or owe tax debts.",
-          "url": "https://e.vnexpress.net/news/news/52-singaporeans-barred-from-leaving-vietnam-over-tax-obligations-5155078.html",
+          "title": "US rocket launcher that can fire six guided rockets in under a minute makes Vietnam debut",
+          "summary": "The U.S. is displaying its M142 HIMARS rocket artillery system, a weapon nicknamed \"God of Fire,\" for the first time at the Vietnam International Defense Expo 2026 in Hanoi.",
+          "url": "https://e.vnexpress.net/photo/news/us-rocket-launcher-that-can-fire-six-guided-rockets-in-under-a-minute-makes-vietnam-debut-5155386.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Fri, 11 Dec 2026 15:42:31 +0700"
+          "published": "Sat, 12 Dec 2026 14:29:00 +0700"
         },
         {
           "title": "What led to Indonesian Papua's deadliest riots in more than a decade?",
@@ -3644,12 +3644,12 @@
           "published": "Wed, 09 Dec 2026 07:50:31 GMT"
         },
         {
-          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-          "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+          "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with…",
+          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+          "publisher": "The Guardian",
           "region": "Colombia",
-          "published": "Thu, 10 Dec 2026 06:07:39 GMT"
+          "published": "Fri, 11 Dec 2026 06:23:16 GMT"
         },
         {
           "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
@@ -3668,30 +3668,30 @@
           "published": "Fri, 11 Dec 2026 18:56:18 GMT"
         },
         {
-          "title": "Brazil backs ‘big tech tax’, inflaming US tensions",
-          "summary": "More than a dozen tech titans including Meta and Google are likely to be hit with the levy",
-          "url": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "Six sides discover Women's World Cup play-off fate",
+          "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "Brazil",
-          "published": "Fri, 11 Dec 2026 15:15:22 GMT"
+          "published": "Thu, 10 Dec 2026 15:43:52 GMT"
         },
         {
-          "title": "Vietnam tightens fruit import checks as mandarins, strawberries breach pesticide safety limits",
-          "summary": "Vietnam has ordered stricter food safety checks on imported fresh produce after pesticide residues in some shipments of mandarins and strawberries were found at up to nearly six times the permitted levels.",
-          "url": "https://e.vnexpress.net/news/business/economy/vietnam-tightens-fruit-import-checks-as-mandarins-strawberries-breach-pesticide-safety-limits-5155072.html",
+          "title": "Thai investors fetch $1.69B in dividends from Vietnamese companies",
+          "summary": "Thai investors have received about VND43.81 trillion (US$1.69) in dividends from five manufacturers listed on Vietnam’s stock market over the past 14 years.",
+          "url": "https://e.vnexpress.net/news/business/companies/thai-investors-fetch-1-69b-in-dividends-from-vietnamese-companies-5154944.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Fri, 11 Dec 2026 14:56:01 +0700"
+          "published": "Sat, 12 Dec 2026 13:16:51 +0700"
         }
       ],
-      "totalTagged": 117,
+      "totalTagged": 112,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-11T22:44:13.548Z",
+      "fetchedAt": "2026-12-12T09:52:05.656Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3808,7 +3808,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-11T22:44:12.545Z",
+      "fetchedAt": "2026-12-12T09:52:04.718Z",
       "article": {
         "title": "The Hidden Costs of Experimental Processing: Who Pays When Innovation Fails?",
         "summary": "The specialty coffee industry has developed quite a taste for experimentation. Anaerobic fermentation, extended ferments and carbonic maceration are part of the industry’s search for new flavors. The market loves...",
@@ -4136,38 +4136,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 289
+      "ms": 247
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 457
+      "ms": 341
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 568
-    },
-    {
-      "source": "fx",
-      "ok": true,
-      "ms": 878
+      "ms": 510
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 1283,
+      "ms": 1275,
       "error": "Table 5 (certified stocks) not found"
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1462
+      "ms": 1282
+    },
+    {
+      "source": "fx",
+      "ok": true,
+      "ms": 1469
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2510
+      "ms": 2944
     }
   ]
 }

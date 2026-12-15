@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:08:40.491Z",
+  "generatedAt": "2026-12-15T14:18:59.359Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,7 +26,7 @@
       "frontMonth": {
         "code": "KCZ26",
         "label": "Dec 2026",
-        "close": 279.45,
+        "close": 278.7,
         "volume": 36
       },
       "rolled": true,
@@ -35,66 +35,58 @@
         {
           "code": "KCZ26",
           "label": "Dec 2026",
-          "close": 279.45,
+          "close": 278.7,
           "volume": 36
         },
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 270.7,
-          "volume": 11348
+          "close": 274.7,
+          "volume": 6123
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 262.05,
-          "volume": 4924
+          "close": 265.55,
+          "volume": 2516
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 256,
-          "volume": 1396
+          "close": 259.9,
+          "volume": 700
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 250.6,
-          "volume": 490
+          "close": 253.7,
+          "volume": 155
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 245.55,
-          "volume": 212
+          "close": 248.4,
+          "volume": 79
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 241.8,
-          "volume": 52
+          "close": 245.6,
+          "volume": 27
         }
       ],
       "quote": {
-        "last": 270.7,
-        "open": 273.1000061035156,
-        "high": 275.70001220703125,
-        "low": 269.20001220703125,
-        "previousClose": 273.1000061035156,
-        "change": -2.4,
-        "changePct": -0.879,
-        "volume": 11348,
-        "asOf": "2026-12-14T18:29:58.000Z"
+        "last": 274.3,
+        "open": 270.79998779296875,
+        "high": 276.8500061035156,
+        "low": 270.79998779296875,
+        "previousClose": 270.70001220703125,
+        "change": 3.6,
+        "changePct": 1.33,
+        "volume": 5812,
+        "asOf": "2026-12-15T13:58:54.000Z"
       },
       "bars": [
-        {
-          "date": "2025-09-08",
-          "open": 306.45001220703125,
-          "high": 312.5,
-          "low": 306.45001220703125,
-          "close": 313.29998779296875,
-          "volume": 361
-        },
         {
           "date": "2025-09-09",
           "open": 313.8999938964844,
@@ -2637,7 +2629,7 @@
           "high": 280.20001220703125,
           "low": 268.25,
           "close": 273.1000061035156,
-          "volume": 15267
+          "volume": 20743
         },
         {
           "date": "2026-12-14",
@@ -2645,14 +2637,22 @@
           "high": 275.70001220703125,
           "low": 269.20001220703125,
           "close": 270.70001220703125,
-          "volume": 11348
+          "volume": 20743
+        },
+        {
+          "date": "2026-12-15",
+          "open": 270.79998779296875,
+          "high": 276.8500061035156,
+          "low": 270.79998779296875,
+          "close": 274.29998779296875,
+          "volume": 5812
         }
       ],
       "crossCheck": {
-        "tradingView": 270.7,
-        "yahoo": 270.7,
-        "diff": 0,
-        "diffPct": 0,
+        "tradingView": 274.7,
+        "yahoo": 274.3,
+        "diff": 0.4,
+        "diffPct": 0.146,
         "agree": true
       },
       "sources": [
@@ -2668,17 +2668,17 @@
         }
       ],
       "technicals": {
-        "observations": 502,
-        "sma20": 271.1925018310547,
-        "sma50": 277.825,
-        "sma200": 276.44649978637693,
-        "rsi14": 47.91757734349987,
+        "observations": 503,
+        "sma20": 271.1625015258789,
+        "sma50": 277.625,
+        "sma200": 276.47899978637696,
+        "rsi14": 51.66247995832617,
         "macd": {
-          "line": -1.098167669787074,
-          "signal": -1.9901331968871818,
-          "histogram": 0.8919655271001079
+          "line": -0.7858740698071642,
+          "signal": -1.7492813714711783,
+          "histogram": 0.9634073016640141
         },
-        "atr14": 8.471598733649481,
+        "atr14": 8.305769816709116,
         "donchian20": {
           "high": 283.3500061035156,
           "low": 258.6499938964844,
@@ -2701,16 +2701,16 @@
           ],
           "resistance": [
             {
-              "price": 272.6499938964844,
-              "date": "2026-04-15"
-            },
-            {
               "price": 275.04998779296875,
               "date": "2026-05-05"
             },
             {
               "price": 280.8500061035156,
               "date": "2026-03-26"
+            },
+            {
+              "price": 281.6000061035156,
+              "date": "2026-03-09"
             }
           ]
         },
@@ -2719,10 +2719,10 @@
           "low": 222.75
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
-        "basis": "502 daily bars for KCH27"
+        "basis": "503 daily bars for KCH27"
       },
       "barsPublished": 320,
-      "barsAnalysed": 502
+      "barsAnalysed": 503
     }
   },
   "fx": {
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-15T00:08:37.397Z",
+    "fetchedAt": "2026-12-15T14:18:57.113Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3278,23 +3278,23 @@
         "lon": -45.43,
         "current": {
           "date": "2026-12-14",
-          "tMax": 30.3,
+          "tMax": 31.1,
           "tMin": 20,
-          "rain": 5,
-          "code": 95,
-          "cloud": 44,
+          "rain": 0.3,
+          "code": 51,
+          "cloud": 47,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 112.5,
-        "rainForecast7": 81.8,
-        "minForecast7": 18.3,
+        "rain14": 97.2,
+        "rainForecast7": 70.3,
+        "minForecast7": 19,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "82 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "70 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3308,24 +3308,18 @@
         "current": {
           "date": "2026-12-14",
           "tMax": 29.5,
-          "tMin": 21.5,
-          "rain": 4.3,
+          "tMin": 21.1,
+          "rain": 2.5,
           "code": 80,
-          "cloud": 70,
+          "cloud": 68,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 114.2,
-        "rainForecast7": 50.2,
-        "minForecast7": 19,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "50 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "rain14": 112.2,
+        "rainForecast7": 33.7,
+        "minForecast7": 18.6,
+        "alerts": []
       },
       {
         "key": "espirito-santo",
@@ -3338,15 +3332,15 @@
           "date": "2026-12-14",
           "tMax": 32.8,
           "tMin": 24.9,
-          "rain": 1.2,
+          "rain": 1.3,
           "code": 53,
-          "cloud": 92,
+          "cloud": 84,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 59.5,
-        "rainForecast7": 5.9,
+        "rain14": 57.2,
+        "rainForecast7": 5.5,
         "minForecast7": 24.4,
         "alerts": []
       },
@@ -3369,8 +3363,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 4.2,
-        "rainForecast7": 0.1,
-        "minForecast7": 20.8,
+        "rainForecast7": 1.7,
+        "minForecast7": 21.2,
         "alerts": [
           {
             "type": "dry",
@@ -3398,8 +3392,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 28,
-        "rainForecast7": 2.2,
-        "minForecast7": 14.4,
+        "rainForecast7": 2.6,
+        "minForecast7": 14.9,
         "alerts": []
       },
       {
@@ -3413,17 +3407,23 @@
           "date": "2026-12-14",
           "tMax": 27.7,
           "tMin": 16,
-          "rain": 1.5,
+          "rain": 2.1,
           "code": 53,
-          "cloud": 22,
+          "cloud": 17,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 87.5,
-        "rainForecast7": 33.6,
-        "minForecast7": 16.5,
-        "alerts": []
+        "rain14": 86.2,
+        "rainForecast7": 53.9,
+        "minForecast7": 16.9,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "54 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "antioquia",
@@ -3438,14 +3438,14 @@
           "tMin": 17.5,
           "rain": 0,
           "code": 45,
-          "cloud": 46,
+          "cloud": 42,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 112.8,
-        "rainForecast7": 8.1,
-        "minForecast7": 16.8,
+        "rain14": 104.8,
+        "rainForecast7": 11,
+        "minForecast7": 15.6,
         "alerts": []
       },
       {
@@ -3467,8 +3467,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 185.7,
-        "rainForecast7": 31.3,
-        "minForecast7": 16.4,
+        "rainForecast7": 35.6,
+        "minForecast7": 15.8,
         "alerts": []
       },
       {
@@ -3490,13 +3490,13 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 93.4,
-        "rainForecast7": 71.8,
+        "rainForecast7": 142.8,
         "minForecast7": 25.2,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "72 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "143 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3519,8 +3519,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 17.7,
-        "rainForecast7": 22.4,
-        "minForecast7": 12.7,
+        "rainForecast7": 0.6,
+        "minForecast7": 11.8,
         "alerts": []
       },
       {
@@ -3532,18 +3532,18 @@
         "lon": -88.02,
         "current": {
           "date": "2026-12-14",
-          "tMax": 31.2,
+          "tMax": 31,
           "tMin": 15.2,
-          "rain": 0.2,
-          "code": 51,
-          "cloud": 63,
+          "rain": 0,
+          "code": 45,
+          "cloud": 64,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 19.4,
-        "rainForecast7": 18.1,
-        "minForecast7": 15,
+        "rain14": 16.2,
+        "rainForecast7": 18.9,
+        "minForecast7": 14.1,
         "alerts": []
       },
       {
@@ -3557,21 +3557,21 @@
           "date": "2026-12-14",
           "tMax": 30.6,
           "tMin": 21,
-          "rain": 3.5,
-          "code": 53,
-          "cloud": 64,
+          "rain": 5.3,
+          "code": 55,
+          "cloud": 63,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 145.4,
-        "rainForecast7": 76.5,
-        "minForecast7": 20,
+        "rain14": 123.4,
+        "rainForecast7": 76.3,
+        "minForecast7": 20.8,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "77 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "76 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3586,24 +3586,24 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-15T00:08:39.605Z",
+      "fetchedAt": "2026-12-15T14:18:59.356Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-          "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction…",
-          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-          "publisher": "The Guardian",
+          "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+          "summary": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Brazil",
-          "published": "Mon, 14 Dec 2026 20:12:46 GMT"
+          "published": "Tue, 15 Dec 2026 13:59:00 +0000"
         },
         {
-          "title": "Hot weather persists in Ho Chi Minh City as Xmas around the corner",
-          "summary": "Southern Vietnam and Ho Chi Minh City are forecast to experience mostly clear skies and strong sunshine this week as a strong subtropical high-pressure system continues to influence the region, according to the Southern Regional Hydro-Meteorological Center.",
-          "url": "https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html",
+          "title": "Stavian Industrial Metal named among Vietnam's top 30 outstanding industrial, trade and service enterprises",
+          "summary": "Stavian Industrial Metal has been named among Vietnam's Top 30 Outstanding Industrial, Trade and Service Enterprises in 2026 for developing integrated business solutions and connecting global supply chains.",
+          "url": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-30-outstanding-industrial-trade-and-service-enterprises-5155963.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 15 Dec 2026 06:15:10 +0700"
+          "published": "Tue, 15 Dec 2026 19:00:00 +0700"
         },
         {
           "title": "Indonesia's top 5 billionaires lose nearly $84B wealth in a year",
@@ -3614,12 +3614,60 @@
           "published": "Mon, 14 Dec 2026 10:18:12 +0700"
         },
         {
-          "title": "Thirteen killed in Colombia’s Cauca region amid wave of attacks",
-          "summary": "President Abelardo de la Espriella accused two trucks of men of carrying out a predawn shooting in the province Cauca.",
-          "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "At least 13 killed in armed attack in Colombia, president says",
+          "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "Colombia",
-          "published": "Mon, 14 Dec 2026 18:51:45 +0000"
+          "published": "Mon, 14 Dec 2026 18:16:02 GMT"
+        },
+        {
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
+          "region": "South & Central America",
+          "published": "Tue, 15 Dec 2026 11:21:45 GMT"
+        },
+        {
+          "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
+          "summary": "It is unclear where they were heading, but Zambia lies on a major migration route to southern Africa.",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vgql02452o?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
+          "region": "East Africa",
+          "published": "Tue, 15 Dec 2026 11:37:02 GMT"
+        },
+        {
+          "title": "Women’s World Cup ticket sales cross one-million mark in second window",
+          "summary": "The tournament opener between Brazil and New Zealand, as well as the final, at the Maracana Stadium, are sold out.",
+          "url": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "region": "Brazil",
+          "published": "Tue, 15 Dec 2026 13:08:28 +0000"
+        },
+        {
+          "title": "Vietjet's founding shareholder proposes $7.8B driverless metro across Ho Chi Minh City",
+          "summary": "Sovico Group, a founding shareholder of budget carrier Vietjet, has proposed building Ho Chi Minh City's 45-km Dong Thanh-Hiep Phuoc metro line, estimated at nearly VND204.3 trillion (US$7.8 billion), from 2027 to 2032, three years ahead of the city's…",
+          "url": "https://e.vnexpress.net/news/news/traffic/vietjet-s-founding-shareholder-proposes-7-8b-driverless-metro-across-ho-chi-minh-city-5156497.html",
+          "publisher": "VnExpress International",
+          "region": "Vietnam",
+          "published": "Tue, 15 Dec 2026 17:41:04 +0700"
+        },
+        {
+          "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
+          "summary": "From beach clubs to operating theatres, some tattoo studios are pivoting to a whole new medical tourism frontier for those seeking to remake themselves Surrounded by half a dozen men in surgical scrubs, Rob Capital lies unconscious on an operating table in…",
+          "url": "https://www.theguardian.com/fashion/ng-interactive/2026/dec/13/your-whole-body-finished-pain-free-while-you-sleep-inside-balis-anaesthesia-tattoo-tourism-boom",
+          "publisher": "The Guardian",
+          "region": "Indonesia",
+          "published": "Sat, 12 Dec 2026 19:00:43 GMT"
+        },
+        {
+          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president…",
+          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+          "publisher": "The Guardian",
+          "region": "Colombia",
+          "published": "Mon, 14 Dec 2026 14:34:54 GMT"
         },
         {
           "title": "Thousands dress up as Santa for annual Mexico City race",
@@ -3638,85 +3686,70 @@
           "published": "Mon, 14 Dec 2026 13:33:39 GMT"
         },
         {
-          "title": "Octopus species now living in plastic bottles in Brazil ocean pollution ‘warning’",
-          "summary": "The Atlantic pygmy octopus, found only in Brazil, has adapted to marine pollution by living and reproducing in sunken rubbish A pygmy octopus uses its tiny arms to wriggle into the plastic bottle it calls home in Rio de Janeiro’s Guanabara Bay. This tiny…",
-          "url": "https://www.theguardian.com/world/2026/dec/11/brazil-octopus-living-breeding-in-plastic-bottles-ocean-pollution",
-          "publisher": "The Guardian",
-          "region": "Brazil",
-          "published": "Fri, 11 Dec 2026 01:48:17 GMT"
-        },
-        {
-          "title": "Vietnam's top leader proposes strategic orientations to promote growth at G20 Summit",
-          "summary": "Vietnam's Party General Secretary and President To Lam on Monday led a high-level Vietnamese delegation to activities on the opening day of the 2026 G20 Summit in Miami, the U.S., at the invitation of U.S. President Donald Trump.",
-          "url": "https://e.vnexpress.net/news/news/politics/vietnam-s-top-leader-proposes-strategic-orientations-to-promote-growth-at-g20-summit-5156162.html",
-          "publisher": "VnExpress International",
-          "region": "Vietnam",
-          "published": "Tue, 15 Dec 2026 06:10:39 +0700"
-        },
-        {
-          "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
-          "summary": "From beach clubs to operating theatres, some tattoo studios are pivoting to a whole new medical tourism frontier for those seeking to remake themselves Surrounded by half a dozen men in surgical scrubs, Rob Capital lies unconscious on an operating table in…",
-          "url": "https://www.theguardian.com/fashion/ng-interactive/2026/dec/13/your-whole-body-finished-pain-free-while-you-sleep-inside-balis-anaesthesia-tattoo-tourism-boom",
-          "publisher": "The Guardian",
-          "region": "Indonesia",
-          "published": "Sat, 12 Dec 2026 19:00:43 GMT"
-        },
-        {
-          "title": "At least 13 killed in armed attack in Colombia, president says",
-          "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
-          "region": "Colombia",
-          "published": "Mon, 14 Dec 2026 18:16:02 GMT"
-        },
-        {
-          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-          "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the…",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-          "publisher": "The Guardian",
-          "region": "South & Central America",
-          "published": "Fri, 11 Dec 2026 12:00:06 GMT"
-        },
-        {
-          "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-          "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a…",
-          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-          "publisher": "The Guardian",
-          "region": "East Africa",
-          "published": "Mon, 14 Dec 2026 09:57:54 GMT"
-        },
-        {
-          "title": "Six sides discover Women's World Cup play-off fate",
-          "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil.",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&amp;at_campaign=rss",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "Brazil",
-          "published": "Thu, 10 Dec 2026 15:43:52 GMT"
+          "published": "Tue, 15 Dec 2026 04:14:31 GMT"
         },
         {
-          "title": "Vietnam, US issue joint statement announcing conclusion of reciprocal trade negotiations",
-          "summary": "After more than 20 months of negotiations, Vietnam and the United States have reached an agreement on a reciprocal trade agreement, paving the way for its signing and implementation.",
-          "url": "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html",
+          "title": "Drukpa regent Gyalwa Dokhampa returns to Vietnam for New Year ceremonies",
+          "summary": "Gyalwa Dokhampa, a Bhutan-based regent of the Drukpa Lineage of Buddhism, returned to Vietnam on Monday and will lead a silent countdown to 2027 at the Tay Thien Mandala Great Stupa in Phu Tho Province.",
+          "url": "https://e.vnexpress.net/news/news/drukpa-regent-gyalwa-dokhampa-returns-to-vietnam-for-new-year-ceremonies-5156472.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 15 Dec 2026 05:50:27 +0700"
+          "published": "Tue, 15 Dec 2026 17:40:42 +0700"
         }
       ],
-      "totalTagged": 118,
+      "totalTagged": 119,
       "feedsQueried": 14,
-      "errors": [],
+      "errors": [
+        {
+          "feed": "The Guardian / Americas",
+          "error": "HTTP 403 for https://www.theguardian.com/world/americas/rss"
+        }
+      ],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-15T00:08:38.404Z",
+      "fetchedAt": "2026-12-15T14:18:57.885Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
         "Fresh Cup",
+        "Specialty Coffee Association",
         "World Coffee Portal"
       ],
       "items": [
+        {
+          "headline": "Peace Coffee and Blue Bottle Face Union Accusations",
+          "summary": "Peace Coffee workers authorize a strike over alleged surveillance during bargaining, and Blue Bottle's union calls a cafe closure union-busting. The post Peace Coffee and Blue Bottle Face Union Accusations appeared first on Fresh Cup .",
+          "url": "https://freshcup.com/peace-coffee-and-blue-bottle-face-union-accusations/",
+          "publisher": "Fresh Cup",
+          "published": "Tue, 15 Dec 2026 13:03:00 +0000",
+          "date": "Tue, 15 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "SIGEP World 2027 presents Hospitality Rituals",
+          "summary": "In Rimini, Italy, pastry and coffee reshape the rituals of contemporary hospitality with the world’s most prestigious international hotel brands",
+          "url": "https://www.worldcoffeeportal.com/news/sigep-world-2027-presents-hospitality-rituals/",
+          "publisher": "World Coffee Portal",
+          "published": "Tue, 15 Dec 2026 12:58:52 GMT",
+          "date": "Tue, 15 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Coffee Decoded: How Robust is Robusta? Understanding the Promise of Robusta in a Changing Climate",
+          "summary": "Welcome to Coffee, Decoded, the Specialty Coffee Association’s weekly column on science, research, and all things coffee knowledge. This week LAUREL CARMICHAEL discusses a recent study from researchers at the Royal Botanic Gardens, Kew, about the climate…",
+          "url": "https://sca.coffee/sca-news/coffee-decoded-robusta-climate-change",
+          "publisher": "Specialty Coffee Association",
+          "published": "Tue, 15 Dec 2026 11:05:45 +0000",
+          "date": "Tue, 15 Dec",
+          "section": "Top stories of the week"
+        },
         {
           "headline": "Design Details: Rolling with Rock at Peacock in Hail, Saudi Arabia",
           "summary": "Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior design, packaging design or branding. If you are a...",
@@ -3724,7 +3757,7 @@
           "publisher": "Daily Coffee News",
           "published": "Mon, 14 Dec 2026 16:10:14 +0000",
           "date": "Mon, 14 Dec",
-          "section": "Top stories of the week"
+          "section": "Roasting & retail"
         },
         {
           "headline": "South Korea’s Mega Coffee sizes up the US market",
@@ -3760,33 +3793,6 @@
           "publisher": "Daily Coffee News",
           "published": "Mon, 14 Dec 2026 12:50:35 +0000",
           "date": "Mon, 14 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "The Week in Coffee, 7-13 December 2026",
-          "summary": "Your weekly round-up of the five biggest stories from across the global coffee industry...",
-          "url": "https://www.worldcoffeeportal.com/news/the-week-in-coffee-7-13-december-2026/",
-          "publisher": "World Coffee Portal",
-          "published": "Mon, 14 Dec 2026 10:40:09 GMT",
-          "date": "Mon, 14 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "Qima Coffee owner unveils latest London venture",
-          "summary": "Affordability and speed of service are the focus in a new concept that aims to ‘democratise specialty coffee’",
-          "url": "https://www.worldcoffeeportal.com/news/qima-coffee-owner-unveils-latest-london-venture/",
-          "publisher": "World Coffee Portal",
-          "published": "Fri, 11 Dec 2026 16:35:30 GMT",
-          "date": "Fri, 11 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "Weekly Coffee News: Indies Fueling San Francisco Boom + A Coffee Festival Expands",
-          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Indie Shops Fuel New San Francisco...",
-          "url": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/",
-          "publisher": "Daily Coffee News",
-          "published": "Fri, 11 Dec 2026 13:52:57 +0000",
-          "date": "Fri, 11 Dec",
           "section": "Roasting & retail"
         },
         {
@@ -3826,7 +3832,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-15T00:08:37.421Z",
+      "fetchedAt": "2026-12-15T14:18:57.181Z",
       "article": {
         "title": "Study: Climate Change May Erode Coffee Quality and Price Premiums",
         "summary": "Climate change threatens to undermine the economic value of coffee for farmers not only by reducing yields, but also by diminishing cup quality and the associated price premiums, according to...",
@@ -4154,38 +4160,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 304
+      "ms": 212
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 323
+      "ms": 270
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 504
+      "ms": 360
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1308
+      "ms": 978
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 1760,
+      "ms": 1476,
       "error": "Table 5 (certified stocks) not found"
-    },
-    {
-      "source": "origin-wire",
-      "ok": true,
-      "ms": 2511
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 3398
+      "ms": 2097
+    },
+    {
+      "source": "origin-wire",
+      "ok": true,
+      "ms": 2454
     }
   ]
 }

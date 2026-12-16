@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:48:27.421Z",
+  "generatedAt": "2026-12-16T08:46:22.222Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -83,7 +83,7 @@
         "previousClose": 270.70001220703125,
         "change": 0.1,
         "changePct": 0.037,
-        "volume": 0,
+        "volume": 11348,
         "asOf": "2026-12-15T18:29:55.000Z"
       },
       "bars": [
@@ -2644,8 +2644,8 @@
           "open": 270.79998779296875,
           "high": 276.8500061035156,
           "low": 270.6499938964844,
-          "close": 270.79998779296875,
-          "volume": 0
+          "close": 272.70001220703125,
+          "volume": 11348
         }
       ],
       "crossCheck": {
@@ -2669,14 +2669,14 @@
       ],
       "technicals": {
         "observations": 503,
-        "sma20": 270.9875015258789,
-        "sma50": 277.555,
-        "sma200": 276.461499786377,
-        "rsi14": 48.029394473970996,
+        "sma20": 271.082502746582,
+        "sma50": 277.59300048828123,
+        "sma200": 276.47099990844725,
+        "rsi14": 50.06677434314716,
         "macd": {
-          "line": -1.0650763490094732,
-          "signal": -1.8051218273116403,
-          "histogram": 0.740045478302167
+          "line": -0.9135074498819336,
+          "signal": -1.7748080474861323,
+          "histogram": 0.8613005976041987
         },
         "atr14": 8.30934255317675,
         "donchian20": {
@@ -2701,16 +2701,16 @@
           ],
           "resistance": [
             {
-              "price": 272.6499938964844,
-              "date": "2026-04-15"
-            },
-            {
               "price": 275.04998779296875,
               "date": "2026-05-05"
             },
             {
               "price": 280.8500061035156,
               "date": "2026-03-26"
+            },
+            {
+              "price": 281.6000061035156,
+              "date": "2026-03-09"
             }
           ]
         },
@@ -3234,7 +3234,9 @@
       }
     },
     "ptax": {
-      "error": "Non-JSON response from https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-16-2026'&$top=1&$format=json: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your adminis"
+      "buy": 5.7862,
+      "sell": 5.7868,
+      "quotedAt": "2026-12-15 13:07:31.17371"
     },
     "sources": [
       {
@@ -3250,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-16T01:48:25.626Z",
+    "fetchedAt": "2026-12-16T08:46:19.112Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3280,19 +3282,19 @@
           "tMin": 20,
           "rain": 2.3,
           "code": 95,
-          "cloud": 96,
+          "cloud": 95,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 99.5,
-        "rainForecast7": 59.1,
-        "minForecast7": 18.3,
+        "rain14": 95.5,
+        "rainForecast7": 67.7,
+        "minForecast7": 18.7,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "59 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "68 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3309,14 +3311,14 @@
           "tMin": 20.7,
           "rain": 0.1,
           "code": 51,
-          "cloud": 89,
+          "cloud": 92,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 112.3,
-        "rainForecast7": 38.9,
-        "minForecast7": 18.8,
+        "rain14": 110.4,
+        "rainForecast7": 17.4,
+        "minForecast7": 18.2,
         "alerts": []
       },
       {
@@ -3332,14 +3334,14 @@
           "tMin": 25.1,
           "rain": 0,
           "code": 3,
-          "cloud": 51,
+          "cloud": 52,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 57.2,
-        "rainForecast7": 3.4,
-        "minForecast7": 24.2,
+        "rain14": 55.3,
+        "rainForecast7": 1.8,
+        "minForecast7": 24.6,
         "alerts": []
       },
       {
@@ -3361,8 +3363,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 4.1,
-        "rainForecast7": 1.2,
-        "minForecast7": 20.2,
+        "rainForecast7": 0.7,
+        "minForecast7": 20.6,
         "alerts": [
           {
             "type": "dry",
@@ -3390,8 +3392,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 27.6,
-        "rainForecast7": 6.1,
-        "minForecast7": 15.8,
+        "rainForecast7": 6.3,
+        "minForecast7": 15.9,
         "alerts": []
       },
       {
@@ -3407,15 +3409,21 @@
           "tMin": 17.3,
           "rain": 2.2,
           "code": 53,
-          "cloud": 37,
+          "cloud": 42,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 88.4,
-        "rainForecast7": 49.4,
+        "rain14": 84.7,
+        "rainForecast7": 53.3,
         "minForecast7": 16.8,
-        "alerts": []
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "53 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "antioquia",
@@ -3430,14 +3438,14 @@
           "tMin": 15.6,
           "rain": 0,
           "code": 45,
-          "cloud": 49,
+          "cloud": 47,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 104.8,
-        "rainForecast7": 16.2,
-        "minForecast7": 17.8,
+        "rain14": 94.4,
+        "rainForecast7": 15.5,
+        "minForecast7": 17.5,
         "alerts": []
       },
       {
@@ -3459,9 +3467,15 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 181.7,
-        "rainForecast7": 34.6,
-        "minForecast7": 15,
-        "alerts": []
+        "rainForecast7": 58.9,
+        "minForecast7": 15.9,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "59 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "lampung",
@@ -3482,13 +3496,13 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 102.8,
-        "rainForecast7": 104.5,
-        "minForecast7": 24.8,
+        "rainForecast7": 135.2,
+        "minForecast7": 25,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "105 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "135 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3511,8 +3525,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 17.7,
-        "rainForecast7": 0.4,
-        "minForecast7": 11.8,
+        "rainForecast7": 0,
+        "minForecast7": 11.7,
         "alerts": []
       },
       {
@@ -3526,16 +3540,16 @@
           "date": "2026-12-15",
           "tMax": 26.6,
           "tMin": 18.4,
-          "rain": 1.5,
-          "code": 53,
+          "rain": 1.4,
+          "code": 51,
           "cloud": 58,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 17.7,
-        "rainForecast7": 17.7,
-        "minForecast7": 13.4,
+        "rain14": 15.4,
+        "rainForecast7": 16.5,
+        "minForecast7": 13.9,
         "alerts": []
       },
       {
@@ -3556,14 +3570,14 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 137.2,
-        "rainForecast7": 55.4,
-        "minForecast7": 20.7,
+        "rain14": 133.9,
+        "rainForecast7": 59.1,
+        "minForecast7": 20.6,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "55 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "59 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3578,7 +3592,7 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-16T01:48:27.420Z",
+      "fetchedAt": "2026-12-16T08:46:22.220Z",
       "lookbackHours": 504,
       "headlines": [
         {
@@ -3590,12 +3604,12 @@
           "published": "Tue, 15 Dec 2026 04:14:31 GMT"
         },
         {
-          "title": "Stavian Industrial Metal named among Vietnam's top 30 outstanding industrial, trade and service enterprises",
-          "summary": "Stavian Industrial Metal has been named among Vietnam's Top 30 Outstanding Industrial, Trade and Service Enterprises in 2026 for developing integrated business solutions and connecting global supply chains.",
-          "url": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-30-outstanding-industrial-trade-and-service-enterprises-5155963.html",
+          "title": "Dollar falls against dong on black market",
+          "summary": "The U.S. dollar slipped against the Vietnamese dong on the black market on Wednesday.",
+          "url": "https://e.vnexpress.net/news/business/markets/dollar-falls-against-dong-on-black-market-5156778.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 15 Dec 2026 19:00:00 +0700"
+          "published": "Wed, 16 Dec 2026 13:01:48 +0700"
         },
         {
           "title": "Indonesia's top 5 billionaires lose nearly $84B wealth in a year",
@@ -3606,44 +3620,44 @@
           "published": "Mon, 14 Dec 2026 10:18:12 +0700"
         },
         {
-          "title": "At least 13 killed in armed attack in Colombia, president says",
-          "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+          "summary": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Colombia",
-          "published": "Mon, 14 Dec 2026 18:16:02 GMT"
+          "published": "Wed, 16 Dec 2026 04:54:05 +0000"
         },
         {
-          "title": "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
-          "summary": "Acquisition creates an area the size of Mallorca for a group of investors as debate grows over rural land use",
-          "url": "https://www.ft.com/content/89d4acd9-e09f-41d9-8bc7-6ae5b8d41123?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+          "summary": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Tue, 15 Dec 2026 18:25:12 GMT"
+          "published": "Wed, 16 Dec 2026 08:17:07 +0000"
         },
         {
-          "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-          "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+          "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Wed, 16 Dec 2026 00:25:42 GMT"
+          "published": "Wed, 16 Dec 2026 07:38:40 GMT"
         },
         {
-          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-          "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction…",
-          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-          "publisher": "The Guardian",
+          "title": "Six sides discover Women's World Cup play-off fate",
+          "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "Brazil",
-          "published": "Mon, 14 Dec 2026 20:12:46 GMT"
+          "published": "Thu, 10 Dec 2026 15:43:52 GMT"
         },
         {
-          "title": "Vietjet's founding shareholder proposes $7.8B driverless metro across Ho Chi Minh City",
-          "summary": "Sovico Group, a founding shareholder of budget carrier Vietjet, has proposed building Ho Chi Minh City's 45-km Dong Thanh-Hiep Phuoc metro line, estimated at nearly VND204.3 trillion (US$7.8 billion), from 2027 to 2032, three years ahead of the city's…",
-          "url": "https://e.vnexpress.net/news/news/traffic/vietjet-s-founding-shareholder-proposes-7-8b-driverless-metro-across-ho-chi-minh-city-5156497.html",
+          "title": "Fruit, vegetable imports from US top $1B for first time",
+          "summary": "Vietnam’s fruit and vegetable imports from the U.S. have exceeded US$1 billion in value for the first time ever this year.",
+          "url": "https://e.vnexpress.net/news/business/economy/fruit-vegetable-imports-from-us-top-1b-for-first-time-5156657.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 15 Dec 2026 17:41:04 +0700"
+          "published": "Wed, 16 Dec 2026 10:59:56 +0700"
         },
         {
           "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
@@ -3654,54 +3668,71 @@
           "published": "Sat, 12 Dec 2026 19:00:43 GMT"
         },
         {
-          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president…",
-          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-          "publisher": "The Guardian",
+          "title": "At least 13 killed in armed attack in Colombia, president says",
+          "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "Colombia",
-          "published": "Mon, 14 Dec 2026 14:34:54 GMT"
+          "published": "Mon, 14 Dec 2026 18:16:02 GMT"
         },
         {
-          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
-          "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. Delcy Rodríguez had promised the pardons two…",
-          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-          "publisher": "The Guardian",
-          "region": "South & Central America",
-          "published": "Tue, 15 Dec 2026 13:52:00 GMT"
-        },
-        {
-          "title": "How is Sudan’s war testing regional alliances?",
-          "summary": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
-          "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+          "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+          "summary": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
+          "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
           "publisher": "Al Jazeera",
+          "region": "South & Central America",
+          "published": "Wed, 16 Dec 2026 04:49:01 +0000"
+        },
+        {
+          "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+          "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+          "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Wed, 16 Dec 2026 00:11:02 +0000"
+          "published": "Wed, 16 Dec 2026 05:41:11 GMT"
         },
         {
-          "title": "Octopus species now living in plastic bottles in Brazil ocean pollution ‘warning’",
-          "summary": "The Atlantic pygmy octopus, found only in Brazil, has adapted to marine pollution by living and reproducing in sunken rubbish A pygmy octopus uses its tiny arms to wriggle into the plastic bottle it calls home in Rio de Janeiro’s Guanabara Bay. This tiny…",
-          "url": "https://www.theguardian.com/world/2026/dec/11/brazil-octopus-living-breeding-in-plastic-bottles-ocean-pollution",
-          "publisher": "The Guardian",
-          "region": "Brazil",
-          "published": "Fri, 11 Dec 2026 01:48:17 GMT"
-        },
-        {
-          "title": "Drukpa regent Gyalwa Dokhampa returns to Vietnam for New Year ceremonies",
-          "summary": "Gyalwa Dokhampa, a Bhutan-based regent of the Drukpa Lineage of Buddhism, returned to Vietnam on Monday and will lead a silent countdown to 2027 at the Tay Thien Mandala Great Stupa in Phu Tho Province.",
-          "url": "https://e.vnexpress.net/news/news/drukpa-regent-gyalwa-dokhampa-returns-to-vietnam-for-new-year-ceremonies-5156472.html",
+          "title": "Vietnam’s beverage workers earn over $600 a month, twice national average",
+          "summary": "Employees at Vietnamese beverage companies have earned an average monthly income of VND16 million (US$614) over the past five years, double the national average.",
+          "url": "https://e.vnexpress.net/news/business/economy/vietnam-s-beverage-workers-earn-over-600-a-month-twice-national-average-5156692.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 15 Dec 2026 17:40:42 +0700"
+          "published": "Wed, 16 Dec 2026 10:58:10 +0700"
+        },
+        {
+          "title": "Singapore-born billionaire Low Tuck Kwong becomes Indonesia's third-richest despite 62% wealth drop",
+          "summary": "Singapore-born coal billionaire Low Tuck Kwong ranks third on Forbes' 2026 list of Indonesia's 50 richest people, even as his net worth has fallen by 62% year-on-year to US$9.4 billion.",
+          "url": "https://e.vnexpress.net/news/business/billionaires/singapore-born-billionaire-low-tuck-kwong-becomes-indonesia-s-third-richest-despite-62-wealth-drop-5154768.html",
+          "publisher": "VnExpress International",
+          "region": "Indonesia",
+          "published": "Fri, 11 Dec 2026 05:58:19 +0700"
         }
       ],
-      "totalTagged": 127,
+      "totalTagged": 95,
       "feedsQueried": 14,
-      "errors": [],
+      "errors": [
+        {
+          "feed": "The Guardian / Americas",
+          "error": "HTTP 403 for https://www.theguardian.com/world/americas/rss"
+        },
+        {
+          "feed": "The Guardian / Africa",
+          "error": "HTTP 403 for https://www.theguardian.com/world/africa/rss"
+        },
+        {
+          "feed": "The Guardian / Brazil",
+          "error": "HTTP 403 for https://www.theguardian.com/world/brazil/rss"
+        },
+        {
+          "feed": "The Guardian / Colombia",
+          "error": "HTTP 403 for https://www.theguardian.com/world/colombia/rss"
+        }
+      ],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-16T01:48:26.407Z",
+      "fetchedAt": "2026-12-16T08:46:20.070Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3819,7 +3850,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-16T01:48:25.657Z",
+      "fetchedAt": "2026-12-16T08:46:19.264Z",
       "article": {
         "title": "Study: Climate Change May Erode Coffee Quality and Price Premiums",
         "summary": "Climate change threatens to undermine the economic value of coffee for farmers not only by reducing yields, but also by diminishing cup quality and the associated price premiums, according to...",
@@ -4147,38 +4178,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 93
+      "ms": 215
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 117
+      "ms": 360
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 248
+      "ms": 503
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 708,
+      "ms": 992,
       "error": "Table 5 (certified stocks) not found"
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 870
+      "ms": 1169
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 1126
+      "ms": 1654
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 1886
+      "ms": 3322
     }
   ]
 }

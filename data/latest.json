@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:12:47.404Z",
+  "generatedAt": "2026-12-17T22:23:44.904Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCZ26",
         "label": "Dec 2026",
-        "close": 281,
-        "volume": 46
+        "close": 289.1,
+        "volume": 3
       },
       "rolled": true,
       "mostActive": "KCH27",
@@ -35,56 +35,56 @@
         {
           "code": "KCZ26",
           "label": "Dec 2026",
-          "close": 281,
-          "volume": 46
+          "close": 289.1,
+          "volume": 3
         },
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 276.95,
-          "volume": 2839
+          "close": 282.6,
+          "volume": 18669
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 268.05,
-          "volume": 1084
+          "close": 273.45,
+          "volume": 6698
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 262.9,
-          "volume": 373
+          "close": 267,
+          "volume": 2318
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 257.55,
-          "volume": 89
+          "close": 261.3,
+          "volume": 817
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 251.05,
-          "volume": 22
+          "close": 256.25,
+          "volume": 274
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 247.45,
-          "volume": 6
+          "close": 252.05,
+          "volume": 71
         }
       ],
       "quote": {
-        "last": 277,
+        "last": 282.6,
         "open": 273.3999938964844,
-        "high": 277.6499938964844,
+        "high": 283.79998779296875,
         "low": 273,
         "previousClose": 272.5,
-        "change": 4.5,
-        "changePct": 1.651,
-        "volume": 2738,
-        "asOf": "2026-12-17T11:52:26.000Z"
+        "change": 10.1,
+        "changePct": 3.706,
+        "volume": 18669,
+        "asOf": "2026-12-17T18:29:59.000Z"
       },
       "bars": [
         {
@@ -2642,17 +2642,17 @@
         {
           "date": "2026-12-17",
           "open": 273.3999938964844,
-          "high": 277.6499938964844,
+          "high": 283.79998779296875,
           "low": 273,
-          "close": 277,
-          "volume": 2738
+          "close": 282.6000061035156,
+          "volume": 18669
         }
       ],
       "crossCheck": {
-        "tradingView": 276.95,
-        "yahoo": 277,
-        "diff": -0.05,
-        "diffPct": -0.018,
+        "tradingView": 282.6,
+        "yahoo": 282.6,
+        "diff": 0,
+        "diffPct": 0,
         "agree": true
       },
       "sources": [
@@ -2669,23 +2669,27 @@
       ],
       "technicals": {
         "observations": 504,
-        "sma20": 270.7150024414062,
-        "sma50": 276.96800048828123,
-        "sma200": 276.54349990844725,
-        "rsi14": 54.70143896356009,
+        "sma20": 270.99500274658203,
+        "sma50": 277.0800006103516,
+        "sma200": 276.57149993896485,
+        "rsi14": 59.57262762219345,
         "macd": {
-          "line": -0.2975701684309229,
-          "signal": -1.3192912941317925,
-          "histogram": 1.0217211257008696
+          "line": 0.14915396518284751,
+          "signal": -1.2299464674090383,
+          "histogram": 1.3791004325918859
         },
-        "atr14": 8.079738806314552,
+        "atr14": 8.519024084634864,
         "donchian20": {
-          "high": 283.3500061035156,
+          "high": 283.79998779296875,
           "low": 258.6499938964844,
           "period": 20
         },
         "levels": {
           "support": [
+            {
+              "price": 281.8500061035156,
+              "date": "2025-03-27"
+            },
             {
               "price": 276.45001220703125,
               "date": "2026-10-12"
@@ -2693,24 +2697,20 @@
             {
               "price": 270,
               "date": "2026-02-06"
-            },
-            {
-              "price": 268.20001220703125,
-              "date": "2025-04-07"
             }
           ],
           "resistance": [
             {
-              "price": 280.8500061035156,
-              "date": "2026-03-26"
+              "price": 283.3500061035156,
+              "date": "2026-11-19"
             },
             {
-              "price": 281.6000061035156,
-              "date": "2026-03-09"
+              "price": 289.6499938964844,
+              "date": "2026-02-13"
             },
             {
-              "price": 282.04998779296875,
-              "date": "2026-04-24"
+              "price": 289.95001220703125,
+              "date": "2025-03-05"
             }
           ]
         },
@@ -2726,22 +2726,18 @@
     }
   },
   "fx": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "pairs": {
       "GBPUSD": {
         "pair": "GBP/USD",
-        "rate": 1.276,
-        "previous": 1.2825,
+        "rate": 1.2774,
+        "previous": 1.276,
         "dp": 4,
         "note": "Sterling stronger means a dollar-priced contract costs a UK buyer less.",
-        "change": -0.0065,
-        "changePct": -0.507,
-        "change1m": -3.27,
+        "change": 0.0014,
+        "changePct": 0.11,
+        "change1m": -2.99,
         "history": [
-          {
-            "date": "2026-09-24",
-            "rate": 1.322
-          },
           {
             "date": "2026-09-25",
             "rate": 1.3252
@@ -2977,23 +2973,23 @@
           {
             "date": "2026-12-16",
             "rate": 1.276
+          },
+          {
+            "date": "2026-12-17",
+            "rate": 1.2774
           }
         ]
       },
       "USDBRL": {
         "pair": "USD/BRL",
-        "rate": 5.7535,
-        "previous": 5.7825,
+        "rate": 5.7207,
+        "previous": 5.7535,
         "dp": 4,
         "note": "A weaker real encourages Brazilian producer selling.",
-        "change": -0.029,
-        "changePct": -0.502,
-        "change1m": -0.49,
+        "change": -0.0328,
+        "changePct": -0.57,
+        "change1m": -1.68,
         "history": [
-          {
-            "date": "2026-09-24",
-            "rate": 5.1808
-          },
           {
             "date": "2026-09-25",
             "rate": 5.1821
@@ -3229,14 +3225,18 @@
           {
             "date": "2026-12-16",
             "rate": 5.7535
+          },
+          {
+            "date": "2026-12-17",
+            "rate": 5.7207
           }
         ]
       }
     },
     "ptax": {
-      "buy": 5.7685,
-      "sell": 5.7691,
-      "quotedAt": "2026-12-16 13:10:05.138644"
+      "buy": 5.725,
+      "sell": 5.7256,
+      "quotedAt": "2026-12-17 13:10:25.413193"
     },
     "sources": [
       {
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-17T12:12:44.396Z",
+    "fetchedAt": "2026-12-17T22:23:42.722Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3288,8 +3288,8 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 100.2,
-        "rainForecast7": 44.1,
-        "minForecast7": 18.3,
+        "rainForecast7": 44.5,
+        "minForecast7": 19.1,
         "alerts": []
       },
       {
@@ -3311,8 +3311,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 97,
-        "rainForecast7": 31.8,
-        "minForecast7": 19.4,
+        "rainForecast7": 41.4,
+        "minForecast7": 19,
         "alerts": []
       },
       {
@@ -3334,8 +3334,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 55.9,
-        "rainForecast7": 3.8,
-        "minForecast7": 23.8,
+        "rainForecast7": 9.6,
+        "minForecast7": 23.5,
         "alerts": []
       },
       {
@@ -3357,8 +3357,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 3.8,
-        "rainForecast7": 1.1,
-        "minForecast7": 20.3,
+        "rainForecast7": 1.6,
+        "minForecast7": 19.7,
         "alerts": [
           {
             "type": "dry",
@@ -3385,9 +3385,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 27.6,
-        "rainForecast7": 11.6,
-        "minForecast7": 15.5,
+        "rain14": 26.5,
+        "rainForecast7": 15.5,
+        "minForecast7": 15.9,
         "alerts": []
       },
       {
@@ -3409,13 +3409,13 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 78.1,
-        "rainForecast7": 64.2,
-        "minForecast7": 16.6,
+        "rainForecast7": 55.2,
+        "minForecast7": 16.9,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "64 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "55 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3438,8 +3438,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 80.6,
-        "rainForecast7": 13.8,
-        "minForecast7": 17.8,
+        "rainForecast7": 17.6,
+        "minForecast7": 17.6,
         "alerts": []
       },
       {
@@ -3460,9 +3460,9 @@
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 171.4,
-        "rainForecast7": 40.2,
-        "minForecast7": 16.7,
+        "rain14": 166.5,
+        "rainForecast7": 24.8,
+        "minForecast7": 15.9,
         "alerts": []
       },
       {
@@ -3483,14 +3483,14 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 102.8,
-        "rainForecast7": 110.9,
-        "minForecast7": 25,
+        "rain14": 100.9,
+        "rainForecast7": 127.5,
+        "minForecast7": 24.8,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "111 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "128 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3512,9 +3512,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 17.7,
-        "rainForecast7": 0.4,
-        "minForecast7": 13.2,
+        "rain14": 14,
+        "rainForecast7": 2.2,
+        "minForecast7": 13.3,
         "alerts": []
       },
       {
@@ -3536,8 +3536,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 18.8,
-        "rainForecast7": 12.4,
-        "minForecast7": 13,
+        "rainForecast7": 11.6,
+        "minForecast7": 12.8,
         "alerts": []
       },
       {
@@ -3559,13 +3559,13 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 125.7,
-        "rainForecast7": 65.5,
-        "minForecast7": 20.8,
+        "rainForecast7": 62.3,
+        "minForecast7": 20.6,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "66 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "62 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3580,7 +3580,7 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-17T12:12:46.872Z",
+      "fetchedAt": "2026-12-17T22:23:44.409Z",
       "lookbackHours": 504,
       "headlines": [
         {
@@ -3592,12 +3592,12 @@
           "published": "Tue, 15 Dec 2026 04:14:31 GMT"
         },
         {
-          "title": "Vietnam’s central exchange rate hits record high",
-          "summary": "The State Bank of Vietnam raised its central exchange rate by 0.04% to a record VND25,717 per U.S. dollar on Thursday, pushing the dollar sharply higher at banks and on the black market.",
-          "url": "https://e.vnexpress.net/news/business/markets/vietnam-s-central-exchange-rate-hits-record-high-5157242.html",
+          "title": "Work on Vietnam's $67B bullet train could start in late 2027",
+          "summary": "Construction Minister Tran Hong Minh has asked consultants to plan for work on the North-South high-speed railway to begin in late 2027, with the Hanoi-Vinh and Ho Chi Minh City-Nha Trang sections possibly breaking ground first.",
+          "url": "https://e.vnexpress.net/news/news/traffic/work-on-vietnam-s-67b-bullet-train-could-start-in-late-2027-5157392.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 17 Dec 2026 14:53:09 +0700"
+          "published": "Thu, 17 Dec 2026 22:52:49 +0700"
         },
         {
           "title": "Indonesia's top 5 billionaires lose nearly $84B wealth in a year",
@@ -3616,20 +3616,20 @@
           "published": "Mon, 14 Dec 2026 18:16:02 GMT"
         },
         {
-          "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
-          "summary": "Argentina, Paraguay and Uruguay qualify despite hosting only one game each.",
-          "url": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "At least 13 killed by mudslide in Peruvian Andes",
+          "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "South & Central America",
-          "published": "Thu, 17 Dec 2026 08:02:31 +0000"
+          "published": "Thu, 17 Dec 2026 20:51:07 GMT"
         },
         {
-          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-          "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Thu, 17 Dec 2026 11:22:57 GMT"
+          "published": "Thu, 17 Dec 2026 16:38:34 GMT"
         },
         {
           "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
@@ -3640,12 +3640,12 @@
           "published": "Mon, 14 Dec 2026 20:12:46 GMT"
         },
         {
-          "title": "Dollar gains 0.23% against dong",
-          "summary": "The U.S. dollar rose 0.23% to VND26,320 against the Vietnamese dong at Vietcombank on Thursday.",
-          "url": "https://e.vnexpress.net/news/business/markets/dollar-gains-0-23-against-dong-5157161.html",
+          "title": "HCMC pushes for investment in six industrial parks worth over $2B",
+          "summary": "Ho Chi Minh City is promoting investment in six large-scale industrial parks spanning over 4,000 hectares, with total capital exceeding VND57 trillion (US$2.18 billion), to expand industrial space and attract new manufacturing investments.",
+          "url": "https://e.vnexpress.net/infographics/business/hcmc-pushes-for-investment-in-six-industrial-parks-worth-over-2b-5157351.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 17 Dec 2026 12:16:00 +0700"
+          "published": "Thu, 17 Dec 2026 21:00:00 +0700"
         },
         {
           "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
@@ -3664,20 +3664,20 @@
           "published": "Mon, 14 Dec 2026 14:34:54 GMT"
         },
         {
-          "title": "Reliance and Repsol join forces to drill Venezuelan oil",
-          "summary": "Indian-Spanish partnership comes as US pushes to revive production in South American country",
-          "url": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
+          "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+          "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Thu, 17 Dec 2026 06:26:43 GMT"
+          "published": "Thu, 17 Dec 2026 16:51:48 +0000"
         },
         {
-          "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-          "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+          "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Thu, 17 Dec 2026 10:55:00 GMT"
+          "published": "Thu, 17 Dec 2026 14:42:20 GMT"
         },
         {
           "title": "Octopus species now living in plastic bottles in Brazil ocean pollution ‘warning’",
@@ -3688,22 +3688,27 @@
           "published": "Fri, 11 Dec 2026 01:48:17 GMT"
         },
         {
-          "title": "Tet flights sell out early on some routes",
-          "summary": "Many flights between Ho Chi Minh City and destinations in central and northern Vietnam are sold out on peak travel days before and after Lunar New Year, nearly two months ahead of the festival next February.",
-          "url": "https://e.vnexpress.net/news/business/economy/tet-flights-sell-out-early-on-some-routes-5157046.html",
+          "title": "Vietnam weighs pausing exit bans over tax debts until mid-2028",
+          "summary": "Vietnam's Ministry of Finance has been tasked with studying a pause on temporary exit bans over tax debts until the end of June 2028, and with reporting back to the government this month.",
+          "url": "https://e.vnexpress.net/news/news/vietnam-weighs-pausing-exit-bans-over-tax-debts-until-mid-2028-5157302.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 17 Dec 2026 11:18:30 +0700"
+          "published": "Thu, 17 Dec 2026 16:19:48 +0700"
         }
       ],
-      "totalTagged": 108,
+      "totalTagged": 106,
       "feedsQueried": 14,
-      "errors": [],
+      "errors": [
+        {
+          "feed": "The Guardian / Americas",
+          "error": "HTTP 403 for https://www.theguardian.com/world/americas/rss"
+        }
+      ],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-17T12:12:45.451Z",
+      "fetchedAt": "2026-12-17T22:23:43.768Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3712,6 +3717,51 @@
         "World Coffee Portal"
       ],
       "items": [
+        {
+          "headline": "Sustainable Harvest Bringing Let’s Talk Coffee to Guatemala in 2027",
+          "summary": "Seattle-based green coffee trading company Sustainable Harvest is bringing its long-running Let’s Talk Coffee event to Antigua, Guatemala, in 2027. Taking place Oct. 14-16, the 21st edition of the invitation-only...",
+          "url": "https://dailycoffeenews.com/2026/12/17/sustainable-harvest-bringing-lets-talk-coffee-to-guatemala-in-2027/",
+          "publisher": "Daily Coffee News",
+          "published": "Thu, 17 Dec 2026 16:53:02 +0000",
+          "date": "Thu, 17 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "UAE’s Roasters Specialty Coffee House to enter second GCC market",
+          "summary": "The specialty coffee roaster and café group is bringing its rare microlots and highly prized coffees to Qatar following a first international venture in Hong Kong earlier this year",
+          "url": "https://www.worldcoffeeportal.com/news/uaes-roasters-specialty-coffee-house-to-enter-second-gcc-market/",
+          "publisher": "World Coffee Portal",
+          "published": "Thu, 17 Dec 2026 16:46:34 GMT",
+          "date": "Thu, 17 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "Global Coffee Market Outlook: Record Production, Persistent Risks",
+          "summary": "Global coffee production is forecast to rise by 6.1% to a record 191.6 million 60-kilogram bags in market year 2026/27, although global coffee stocks are expected to remain relatively tight,...",
+          "url": "https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/",
+          "publisher": "Daily Coffee News",
+          "published": "Thu, 17 Dec 2026 16:42:44 +0000",
+          "date": "Thu, 17 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "CremaLoop Separates Chaff From Grounds with New Dechaffer",
+          "summary": "Boutique coffee accessory maker CremaLoop is rolling out a new device called the Dechaffer that mechanically separates flakes of chaff and loose fines from doses of ground coffee prior to...",
+          "url": "https://dailycoffeenews.com/2026/12/17/cremaloop-separates-chaff-from-grounds-with-new-dechaffer/",
+          "publisher": "Daily Coffee News",
+          "published": "Thu, 17 Dec 2026 14:07:12 +0000",
+          "date": "Thu, 17 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year",
+          "summary": "In a recent live session, Kyle Ramage explained how Black & White Coffee Roasters prices coffee, keeps an efficient roastery, and grows sustainably. The post Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year appeared first on…",
+          "url": "https://freshcup.com/black-whites-kyle-ramage-on-pricing-margins-and-roasting-700000-pounds-a-year/",
+          "publisher": "Fresh Cup",
+          "published": "Thu, 17 Dec 2026 12:44:00 +0000",
+          "date": "Thu, 17 Dec",
+          "section": "Trade & production"
+        },
         {
           "headline": "10 stories that rewrote the rules of coffee in 2026 – Part 1: 10-6",
           "summary": "From coffeehouse comebacks to cold foam, from Riyadh to Nashville, the coffee industry developed in new and sometimes unexpected ways in 2026. In part one of our annual review, World Coffee Portal counts down stories ten to six: the regions, formats and…",
@@ -3776,15 +3826,6 @@
           "section": "Roasting & retail"
         },
         {
-          "headline": "Tradition Coffee Roasters Solidified in Hawaii with Expanded Roastery",
-          "summary": "With a growing wholesale business and a steady stream of coffees from Hawaiian farms and beyond, Tradition Coffee Roasters has nearly tripled its roasting capacity in Kailua, Hawaii, with the...",
-          "url": "https://dailycoffeenews.com/2026/12/16/tradition-coffee-roasters-solidified-in-hawaii-with-expanded-roastery/",
-          "publisher": "Daily Coffee News",
-          "published": "Wed, 16 Dec 2026 12:42:53 +0000",
-          "date": "Wed, 16 Dec",
-          "section": "Roasting & retail"
-        },
-        {
           "headline": "Coffee Decoded: How Robust is Robusta? Understanding the Promise of Robusta in a Changing Climate",
           "summary": "Welcome to Coffee, Decoded, the Specialty Coffee Association’s weekly column on science, research, and all things coffee knowledge. This week LAUREL CARMICHAEL discusses a recent study from researchers at the Royal Botanic Gardens, Kew, about the climate…",
           "url": "https://sca.coffee/sca-news/coffee-decoded-robusta-climate-change",
@@ -3800,25 +3841,7 @@
           "publisher": "World Coffee Portal",
           "published": "Mon, 14 Dec 2026 15:34:23 GMT",
           "date": "Mon, 14 Dec",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "Study: Climate Change May Erode Coffee Quality and Price Premiums",
-          "summary": "Climate change threatens to undermine the economic value of coffee for farmers not only by reducing yields, but also by diminishing cup quality and the associated price premiums, according to...",
-          "url": "https://dailycoffeenews.com/2026/12/14/study-climate-change-may-erode-coffee-quality-and-price-premiums/",
-          "publisher": "Daily Coffee News",
-          "published": "Mon, 14 Dec 2026 12:55:19 +0000",
-          "date": "Mon, 14 Dec",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "Nestlé Will Pay More For Coffee In Chiapas, But Farmers Wanted More",
-          "summary": "Following protests from farmers and intervention from Mexico’s government, Nestlé has announced that it will increase the price it pays for Mexican robusta. The post Nestlé Will Pay More For Coffee In Chiapas, But Farmers Wanted More appeared first on Fresh…",
-          "url": "https://freshcup.com/nestle-will-pay-more-for-coffee-in-chiapas-but-farmers-wanted-more/",
-          "publisher": "Fresh Cup",
-          "published": "Thu, 10 Dec 2026 13:01:00 +0000",
-          "date": "Thu, 10 Dec",
-          "section": "Top stories of the week"
+          "section": "Trade & production"
         }
       ],
       "errors": [
@@ -3830,13 +3853,13 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-17T12:12:44.449Z",
+      "fetchedAt": "2026-12-17T22:23:42.771Z",
       "article": {
-        "title": "Study: Climate Change May Erode Coffee Quality and Price Premiums",
-        "summary": "Climate change threatens to undermine the economic value of coffee for farmers not only by reducing yields, but also by diminishing cup quality and the associated price premiums, according to...",
-        "url": "https://dailycoffeenews.com/2026/12/14/study-climate-change-may-erode-coffee-quality-and-price-premiums/",
+        "title": "Global Coffee Market Outlook: Record Production, Persistent Risks",
+        "summary": "Global coffee production is forecast to rise by 6.1% to a record 191.6 million 60-kilogram bags in market year 2026/27, although global coffee stocks are expected to remain relatively tight,...",
+        "url": "https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/",
         "publisher": "Daily Coffee News",
-        "published": "Mon, 14 Dec 2026 12:55:19 +0000"
+        "published": "Thu, 17 Dec 2026 16:42:44 +0000"
       },
       "considered": 10
     }
@@ -4158,38 +4181,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 278
+      "ms": 74
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 326
+      "ms": 117
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 520
+      "ms": 379
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1330
-    },
-    {
-      "source": "ico-report",
-      "ok": false,
-      "ms": 1719,
-      "error": "Table 5 (certified stocks) not found"
-    },
-    {
-      "source": "origin-wire",
-      "ok": true,
-      "ms": 2753
+      "ms": 1116
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 3286
+      "ms": 1444
+    },
+    {
+      "source": "origin-wire",
+      "ok": true,
+      "ms": 1760
+    },
+    {
+      "source": "ico-report",
+      "ok": false,
+      "ms": 2247,
+      "error": "Table 5 (certified stocks) not found"
     }
   ]
 }

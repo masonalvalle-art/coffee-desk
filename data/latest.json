@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:51:53.725Z",
+  "generatedAt": "2026-12-18T22:20:25.110Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCZ26",
         "label": "Dec 2026",
-        "close": 289.1,
-        "volume": 3
+        "close": 289.7,
+        "volume": 1
       },
       "rolled": true,
       "mostActive": "KCH27",
@@ -35,56 +35,56 @@
         {
           "code": "KCZ26",
           "label": "Dec 2026",
-          "close": 289.1,
-          "volume": 3
+          "close": 289.7,
+          "volume": 1
         },
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 286.15,
-          "volume": 3679
+          "close": 287.25,
+          "volume": 20607
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 277.15,
-          "volume": 1347
+          "close": 279.3,
+          "volume": 9057
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 270.85,
-          "volume": 430
+          "close": 273.15,
+          "volume": 2962
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 265.45,
-          "volume": 69
+          "close": 267.5,
+          "volume": 953
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 259.85,
-          "volume": 36
+          "close": 261.7,
+          "volume": 490
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 257.5,
-          "volume": 36
+          "close": 256.85,
+          "volume": 237
         }
       ],
       "quote": {
-        "last": 286.65,
+        "last": 287.25,
         "open": 281.45001220703125,
-        "high": 288.45001220703125,
+        "high": 289.6499938964844,
         "low": 281.45001220703125,
         "previousClose": 279.1000061035156,
-        "change": 7.55,
-        "changePct": 2.705,
-        "volume": 3563,
-        "asOf": "2026-12-18T11:31:47.000Z"
+        "change": 8.15,
+        "changePct": 2.92,
+        "volume": 20606,
+        "asOf": "2026-12-18T18:29:58.000Z"
       },
       "bars": [
         {
@@ -2642,17 +2642,17 @@
         {
           "date": "2026-12-18",
           "open": 281.45001220703125,
-          "high": 288.45001220703125,
+          "high": 289.6499938964844,
           "low": 281.45001220703125,
-          "close": 286.6499938964844,
-          "volume": 3563
+          "close": 287.25,
+          "volume": 20606
         }
       ],
       "crossCheck": {
-        "tradingView": 286.15,
-        "yahoo": 286.65,
-        "diff": -0.5,
-        "diffPct": -0.174,
+        "tradingView": 287.25,
+        "yahoo": 287.25,
+        "diff": 0,
+        "diffPct": 0,
         "agree": true
       },
       "sources": [
@@ -2669,23 +2669,27 @@
       ],
       "technicals": {
         "observations": 504,
-        "sma20": 271.3525024414063,
-        "sma50": 277.1160003662109,
-        "sma200": 276.6317498779297,
-        "rsi14": 62.87398322015602,
+        "sma20": 271.382502746582,
+        "sma50": 277.12800048828126,
+        "sma200": 276.63474990844725,
+        "rsi14": 63.292259169334784,
         "macd": {
-          "line": 0.9785268405674401,
-          "signal": -0.8329241704861122,
-          "histogram": 1.8114510110535522
+          "line": 1.0263905753208178,
+          "signal": -0.8233514235354367,
+          "histogram": 1.8497419988562545
         },
-        "atr14": 8.578379943126347,
+        "atr14": 8.664092920944428,
         "donchian20": {
-          "high": 288.45001220703125,
+          "high": 289.6499938964844,
           "low": 258.6499938964844,
           "period": 20
         },
         "levels": {
           "support": [
+            {
+              "price": 287.20001220703125,
+              "date": "2026-07-24"
+            },
             {
               "price": 285.45001220703125,
               "date": "2025-06-03"
@@ -2693,10 +2697,6 @@
             {
               "price": 283.79998779296875,
               "date": "2025-09-19"
-            },
-            {
-              "price": 281.8500061035156,
-              "date": "2025-03-27"
             }
           ],
           "resistance": [
@@ -2726,22 +2726,18 @@
     }
   },
   "fx": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "pairs": {
       "GBPUSD": {
         "pair": "GBP/USD",
-        "rate": 1.2774,
-        "previous": 1.276,
+        "rate": 1.2796,
+        "previous": 1.2774,
         "dp": 4,
         "note": "Sterling stronger means a dollar-priced contract costs a UK buyer less.",
-        "change": 0.0014,
-        "changePct": 0.11,
-        "change1m": -2.99,
+        "change": 0.0022,
+        "changePct": 0.172,
+        "change1m": -2.7,
         "history": [
-          {
-            "date": "2026-09-25",
-            "rate": 1.3252
-          },
           {
             "date": "2026-09-28",
             "rate": 1.3263
@@ -2977,23 +2973,23 @@
           {
             "date": "2026-12-17",
             "rate": 1.2774
+          },
+          {
+            "date": "2026-12-18",
+            "rate": 1.2796
           }
         ]
       },
       "USDBRL": {
         "pair": "USD/BRL",
-        "rate": 5.7207,
-        "previous": 5.7535,
+        "rate": 5.6756,
+        "previous": 5.7207,
         "dp": 4,
         "note": "A weaker real encourages Brazilian producer selling.",
-        "change": -0.0328,
-        "changePct": -0.57,
-        "change1m": -1.68,
+        "change": -0.0451,
+        "changePct": -0.788,
+        "change1m": -3.67,
         "history": [
-          {
-            "date": "2026-09-25",
-            "rate": 5.1821
-          },
           {
             "date": "2026-09-28",
             "rate": 5.2018
@@ -3229,14 +3225,18 @@
           {
             "date": "2026-12-17",
             "rate": 5.7207
+          },
+          {
+            "date": "2026-12-18",
+            "rate": 5.6756
           }
         ]
       }
     },
     "ptax": {
-      "buy": 5.725,
-      "sell": 5.7256,
-      "quotedAt": "2026-12-17 13:10:25.413193"
+      "buy": 5.6801,
+      "sell": 5.6807,
+      "quotedAt": "2026-12-18 13:04:25.465995"
     },
     "sources": [
       {
@@ -3252,7 +3252,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-18T11:51:51.155Z",
+    "fetchedAt": "2026-12-18T22:20:23.108Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3288,8 +3288,8 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 105,
-        "rainForecast7": 26.8,
-        "minForecast7": 18.8,
+        "rainForecast7": 28.4,
+        "minForecast7": 18.9,
         "alerts": []
       },
       {
@@ -3311,8 +3311,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 94.7,
-        "rainForecast7": 20.7,
-        "minForecast7": 19.1,
+        "rainForecast7": 15.7,
+        "minForecast7": 19.3,
         "alerts": []
       },
       {
@@ -3334,8 +3334,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 45.8,
-        "rainForecast7": 1.3,
-        "minForecast7": 23.9,
+        "rainForecast7": 1.4,
+        "minForecast7": 23.3,
         "alerts": []
       },
       {
@@ -3356,9 +3356,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 4.2,
-        "rainForecast7": 1.2,
-        "minForecast7": 20.3,
+        "rain14": 4.1,
+        "rainForecast7": 0.9,
+        "minForecast7": 20.2,
         "alerts": [
           {
             "type": "dry",
@@ -3385,8 +3385,8 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 27.8,
-        "rainForecast7": 9,
+        "rain14": 26.9,
+        "rainForecast7": 13.9,
         "minForecast7": 15.8,
         "alerts": []
       },
@@ -3409,13 +3409,13 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 62.3,
-        "rainForecast7": 71.7,
-        "minForecast7": 17,
+        "rainForecast7": 59.2,
+        "minForecast7": 16.9,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "72 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "59 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3438,8 +3438,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 76.9,
-        "rainForecast7": 7.8,
-        "minForecast7": 17.1,
+        "rainForecast7": 12.1,
+        "minForecast7": 17.5,
         "alerts": []
       },
       {
@@ -3460,9 +3460,9 @@
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 171.7,
-        "rainForecast7": 29.8,
-        "minForecast7": 16,
+        "rain14": 152.1,
+        "rainForecast7": 35.3,
+        "minForecast7": 16.6,
         "alerts": []
       },
       {
@@ -3483,14 +3483,14 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 113.9,
-        "rainForecast7": 133,
-        "minForecast7": 24.9,
+        "rain14": 108.6,
+        "rainForecast7": 166,
+        "minForecast7": 25.1,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "133 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "166 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3512,8 +3512,8 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 14,
-        "rainForecast7": 1,
+        "rain14": 5.1,
+        "rainForecast7": 1.5,
         "minForecast7": 12.8,
         "alerts": []
       },
@@ -3536,8 +3536,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 22.5,
-        "rainForecast7": 6.9,
-        "minForecast7": 12.9,
+        "rainForecast7": 5.8,
+        "minForecast7": 13.4,
         "alerts": []
       },
       {
@@ -3559,15 +3559,9 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 125.3,
-        "rainForecast7": 65,
-        "minForecast7": 20.8,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "65 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "rainForecast7": 44.6,
+        "minForecast7": 20.3,
+        "alerts": []
       }
     ],
     "sources": [
@@ -3580,7 +3574,7 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-18T11:51:53.722Z",
+      "fetchedAt": "2026-12-18T22:20:25.108Z",
       "lookbackHours": 504,
       "headlines": [
         {
@@ -3590,6 +3584,54 @@
           "publisher": "BBC News",
           "region": "Brazil",
           "published": "Tue, 15 Dec 2026 04:14:31 GMT"
+        },
+        {
+          "title": "Days before its scheduled opening, Vietnam's Long Thanh airport may be pushed back to October 2027",
+          "summary": "The Airports Corporation of Vietnam (ACV) has proposed opening Long Thanh International Airport in October 2027, nearly a year later than planned, as several facilities remain unfinished.",
+          "url": "https://e.vnexpress.net/news/news/traffic/days-before-its-scheduled-opening-vietnam-s-long-thanh-airport-may-be-pushed-back-to-october-2027-5157758.html",
+          "publisher": "VnExpress International",
+          "region": "Vietnam",
+          "published": "Fri, 18 Dec 2026 22:02:01 +0700"
+        },
+        {
+          "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+          "summary": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "region": "Indonesia",
+          "published": "Fri, 18 Dec 2026 20:53:31 +0000"
+        },
+        {
+          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president…",
+          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+          "publisher": "The Guardian",
+          "region": "Colombia",
+          "published": "Mon, 14 Dec 2026 14:34:54 GMT"
+        },
+        {
+          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+          "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
+          "region": "South & Central America",
+          "published": "Fri, 18 Dec 2026 21:18:24 GMT"
+        },
+        {
+          "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+          "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+          "publisher": "The Guardian",
+          "region": "East Africa",
+          "published": "Fri, 18 Dec 2026 20:06:26 GMT"
+        },
+        {
+          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+          "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction…",
+          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+          "publisher": "The Guardian",
+          "region": "Brazil",
+          "published": "Mon, 14 Dec 2026 20:12:46 GMT"
         },
         {
           "title": "Ho Chi Minh City braces for 35 C heat this Christmas as El Nino intensifies",
@@ -3608,12 +3650,12 @@
           "published": "Fri, 18 Dec 2026 07:03:02 +0700"
         },
         {
-          "title": "At least 13 killed in armed attack in Colombia, president says",
-          "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&amp;at_campaign=rss",
+          "title": "England drawn with Morocco for 2027 Women's World Cup",
+          "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "Colombia",
-          "published": "Mon, 14 Dec 2026 18:16:02 GMT"
+          "published": "Fri, 11 Dec 2026 17:44:45 GMT"
         },
         {
           "title": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
@@ -3621,63 +3663,15 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/18/arizona-guns-trafficking-mexico",
           "publisher": "The Guardian",
           "region": "South & Central America",
-          "published": "Fri, 18 Dec 2026 11:00:08 GMT"
+          "published": "Fri, 18 Dec 2026 20:58:21 GMT"
         },
         {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Arrests after nearly six million Kenyan coins stolen in UK",
+          "summary": "Police say the coins, destined for Kenya, are believed to be hidden in the West Midlands.",
+          "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Thu, 17 Dec 2026 16:38:34 GMT"
-        },
-        {
-          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-          "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction…",
-          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-          "publisher": "The Guardian",
-          "region": "Brazil",
-          "published": "Mon, 14 Dec 2026 20:12:46 GMT"
-        },
-        {
-          "title": "Vietnam's three homegrown armored vehicles boast advanced firepower and mobility",
-          "summary": "Three Vietnamese-made armored vehicles were presented at the 2026 Vietnam International Defense Expo this month, with the XCB-01 showcasing versatile firepower, the XTC-02 high mobility, and the XTC-03 modern automated weapons system.",
-          "url": "https://e.vnexpress.net/photo/news/vietnams-three-homegrown-armored-vehicles-boast-advanced-firepower-and-mobility-5157595.html",
-          "publisher": "VnExpress International",
-          "region": "Vietnam",
-          "published": "Fri, 18 Dec 2026 13:49:08 +0700"
-        },
-        {
-          "title": "Indonesia's top 5 billionaires lose nearly $84B wealth in a year",
-          "summary": "The five richest billionaires in Indonesia saw a US$83.9 billion decline in their combined net worth within the last year, with energy tycoon Prajogo Pangestu posting the biggest drop.",
-          "url": "https://e.vnexpress.net/news/business/billionaires/indonesia-s-top-5-billionaires-lose-nearly-84b-wealth-in-a-year-5155055.html",
-          "publisher": "VnExpress International",
-          "region": "Indonesia",
-          "published": "Mon, 14 Dec 2026 10:18:12 +0700"
-        },
-        {
-          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president…",
-          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-          "publisher": "The Guardian",
-          "region": "Colombia",
-          "published": "Mon, 14 Dec 2026 14:34:54 GMT"
-        },
-        {
-          "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
-          "summary": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for them Words and photographs by Ana María Arevalo Gosen At six in the morning, well before any child arrives, Esperanza…",
-          "url": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
-          "publisher": "The Guardian",
-          "region": "South & Central America",
-          "published": "Fri, 18 Dec 2026 11:00:08 GMT"
-        },
-        {
-          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-          "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
-          "region": "East Africa",
-          "published": "Thu, 17 Dec 2026 14:42:20 GMT"
+          "published": "Fri, 18 Dec 2026 12:46:04 GMT"
         },
         {
           "title": "Octopus species now living in plastic bottles in Brazil ocean pollution ‘warning’",
@@ -3688,22 +3682,22 @@
           "published": "Fri, 11 Dec 2026 01:48:17 GMT"
         },
         {
-          "title": "Hanoi committee proposes cutting population in city center by 36% over 20 years",
-          "summary": "The People's Committee of Hoan Kiem Ward in central Hanoi has proposed a population resettlement scheme aimed at reducing the population of the historic inner-city core from approximately 148,700 in 2025 to 94,800 by 2045, a decline of more than 36%.",
-          "url": "https://e.vnexpress.net/news/news/hanoi-committee-proposes-cutting-population-in-city-center-by-36-over-20-years-5157490.html",
+          "title": "Vietnam's three homegrown armored vehicles boast advanced firepower and mobility",
+          "summary": "Three Vietnamese-made armored vehicles were presented at the 2026 Vietnam International Defense Expo this month, with the XCB-01 showcasing versatile firepower, the XTC-02 high mobility, and the XTC-03 modern automated weapons system.",
+          "url": "https://e.vnexpress.net/photo/news/vietnams-three-homegrown-armored-vehicles-boast-advanced-firepower-and-mobility-5157595.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Fri, 18 Dec 2026 10:51:42 +0700"
+          "published": "Fri, 18 Dec 2026 13:49:08 +0700"
         }
       ],
-      "totalTagged": 108,
+      "totalTagged": 111,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-18T11:51:52.365Z",
+      "fetchedAt": "2026-12-18T22:20:24.160Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3713,11 +3707,47 @@
       ],
       "items": [
         {
+          "headline": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
+          "summary": "Global green coffee exports reached a record 123.91 million 60-kilogram bags in the 2025/26 coffee year, as a surge in robusta shipments more than offset declining arabica exports. The figures...",
+          "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
+          "publisher": "Daily Coffee News",
+          "published": "Fri, 18 Dec 2026 16:49:29 +0000",
+          "date": "Fri, 18 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "Weekly Coffee News: The World AeroPress Champion + Supporting Public Broadcasting",
+          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Colombia’s Derlin Roa Wins 2026 World...",
+          "url": "https://dailycoffeenews.com/2026/12/18/weekly-coffee-news-the-world-aeropress-champion-supporting-public-broadcasting/",
+          "publisher": "Daily Coffee News",
+          "published": "Fri, 18 Dec 2026 13:30:41 +0000",
+          "date": "Fri, 18 Dec",
+          "section": "Trade & production"
+        },
+        {
+          "headline": "New Product: Franke’s New A800 Fresh Brew Supports Larger Beverages and High-Volume Coffee Service",
+          "summary": "Franke's New A800 Fresh Brew introduces enhanced brewing capabilities, larger beverage sizes, and simpler operations for high-volume self-service coffee programs. The post New Product: Franke’s New A800 Fresh Brew Supports Larger Beverages and High-Volume…",
+          "url": "https://freshcup.com/new-product-frankes-new-a800-fresh-brew-supports-larger-beverages-and-high-volume-coffee-service/",
+          "publisher": "Fresh Cup",
+          "published": "Fri, 18 Dec 2026 13:00:00 +0000",
+          "date": "Fri, 18 Dec",
+          "section": "Roasting & retail"
+        },
+        {
           "headline": "10 stories that rewrote the rules of coffee in 2026. Part Two: 5-1",
           "summary": "In the second part of our annual review, World Coffee Portal reveals the five biggest stories of 2026 and the seismic shifts that will shape the business of coffee for years to come",
           "url": "https://www.worldcoffeeportal.com/10-stories-that-rewrote-the-rules-of-coffee-in-2026-part-two-5-1/",
           "publisher": "World Coffee Portal",
-          "published": "Fri, 18 Dec 2026 10:40:31 GMT",
+          "published": "Fri, 18 Dec 2026 12:30:00 GMT",
+          "date": "Fri, 18 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "Specialty Coffee Association Celebrates Two Visionary Leaders and Looks Ahead to a New Chapter",
+          "summary": "Kim Elena Ionescu and Cindy Ludviksen will step down at the end of 2026; Dr. Eliana Cossio named Chief Knowledge and Standards Officer",
+          "url": "https://sca.coffee/sca-news/celebrating-vision-and-leadership-2026",
+          "publisher": "Specialty Coffee Association",
+          "published": "Fri, 18 Dec 2026 08:00:09 +0000",
           "date": "Fri, 18 Dec",
           "section": "Roasting & retail"
         },
@@ -3776,15 +3806,6 @@
           "section": "Roasting & retail"
         },
         {
-          "headline": "Japan’s % Arabica to hit the surf Down Under",
-          "summary": "The boutique café operator is lining-up prominent surf locations in Australia as it makes its most Southerly move yet",
-          "url": "https://www.worldcoffeeportal.com/news/japans-arabica-to-hit-the-surf-down-under/",
-          "publisher": "World Coffee Portal",
-          "published": "Wed, 16 Dec 2026 16:03:20 GMT",
-          "date": "Wed, 16 Dec",
-          "section": "Roasting & retail"
-        },
-        {
           "headline": "Bacterial Fermentation Lifts Liberica Scores by 10 Points in Indonesia",
           "summary": "Researchers in Indonesia reported raising the cupping score of a liberica coffee by nearly 10 points through controlled bacterial fermentation, offering fresh evidence that targeted post-harvest processing could improve the...",
           "url": "https://dailycoffeenews.com/2026/12/16/bacterial-fermentation-lifts-liberica-scores-by-10-points-in-indonesia/",
@@ -3800,16 +3821,7 @@
           "publisher": "Daily Coffee News",
           "published": "Wed, 16 Dec 2026 14:22:50 +0000",
           "date": "Wed, 16 Dec",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "Saddle Café brings a taste of the UAE to the US",
-          "summary": "From the sands of Dubai’s deserts to those of Miami Beach, the Emirati specialty coffee group is advancing an ambitious global growth agenda",
-          "url": "https://www.worldcoffeeportal.com/news/saddle-cafe-brings-a-taste-of-the-uae-to-the-us/",
-          "publisher": "World Coffee Portal",
-          "published": "Wed, 16 Dec 2026 13:21:22 GMT",
-          "date": "Wed, 16 Dec",
-          "section": "Roasting & retail"
+          "section": "Trade & production"
         },
         {
           "headline": "Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates",
@@ -3839,7 +3851,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-18T11:51:51.187Z",
+      "fetchedAt": "2026-12-18T22:20:23.169Z",
       "article": {
         "title": "Global Coffee Market Outlook: Record Production, Persistent Risks",
         "summary": "Global coffee production is forecast to rise by 6.1% to a record 191.6 million 60-kilogram bags in market year 2026/27, although global coffee stocks are expected to remain relatively tight,...",
@@ -4167,38 +4179,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 251
+      "ms": 72
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 275
+      "ms": 127
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 559
-    },
-    {
-      "source": "ico-report",
-      "ok": false,
-      "ms": 1450,
-      "error": "Table 5 (certified stocks) not found"
+      "ms": 329
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1456
+      "ms": 1120
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 2526
+      "ms": 1288
+    },
+    {
+      "source": "ico-report",
+      "ok": false,
+      "ms": 2059,
+      "error": "Table 5 (certified stocks) not found"
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2818
+      "ms": 2071
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:57:47.740Z",
+  "generatedAt": "2026-12-22T00:57:30.123Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCH27",
         "label": "Mar 2027",
-        "close": 283.75,
-        "volume": 5948
+        "close": 287.8,
+        "volume": 13768
       },
       "rolled": false,
       "mostActive": "KCH27",
@@ -35,50 +35,50 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 283.75,
-          "volume": 5948
+          "close": 287.8,
+          "volume": 13768
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 276.05,
-          "volume": 1894
+          "close": 279.7,
+          "volume": 5621
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 270.55,
-          "volume": 519
+          "close": 273.9,
+          "volume": 1852
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 265.55,
-          "volume": 146
+          "close": 268.3,
+          "volume": 801
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 258.65,
-          "volume": 43
+          "close": 262.45,
+          "volume": 210
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 254.6,
-          "volume": 3
+          "close": 256.8,
+          "volume": 87
         }
       ],
       "quote": {
-        "last": 275.35,
+        "last": 279.7,
         "open": 278.04998779296875,
-        "high": 279.54998779296875,
+        "high": 280.6000061035156,
         "low": 274.1000061035156,
         "previousClose": 278.54998779296875,
-        "change": -3.2,
-        "changePct": -1.149,
-        "volume": 1788,
-        "asOf": "2026-12-21T13:37:39.000Z"
+        "change": 1.15,
+        "changePct": 0.413,
+        "volume": 0,
+        "asOf": "2026-12-21T18:29:58.000Z"
       },
       "bars": [
         {
@@ -2636,17 +2636,17 @@
         {
           "date": "2026-12-21",
           "open": 278.04998779296875,
-          "high": 279.54998779296875,
+          "high": 280.6000061035156,
           "low": 274.1000061035156,
-          "close": 275.3500061035156,
-          "volume": 1788
+          "close": 279.70001220703125,
+          "volume": 0
         }
       ],
       "crossCheck": {
-        "tradingView": 276.05,
-        "yahoo": 275.35,
-        "diff": 0.7,
-        "diffPct": 0.254,
+        "tradingView": 279.7,
+        "yahoo": 279.7,
+        "diff": 0,
+        "diffPct": 0,
         "agree": true
       },
       "sources": [
@@ -2663,16 +2663,16 @@
       ],
       "technicals": {
         "observations": 502,
-        "sma20": 265.0675018310547,
-        "sma50": 271.6990020751953,
-        "sma200": 273.93699958801267,
-        "rsi14": 57.972771673063235,
+        "sma20": 265.28500213623045,
+        "sma50": 271.78600219726565,
+        "sma200": 273.95874961853025,
+        "rsi14": 62.819241978470004,
         "macd": {
-          "line": 0.6554705029921024,
-          "signal": -1.1998505882106114,
-          "histogram": 1.8553210912027138
+          "line": 1.002479536890803,
+          "signal": -1.1304487814308712,
+          "histogram": 2.1329283183216745
         },
-        "atr14": 7.9369305591600945,
+        "atr14": 8.0119318670563,
         "donchian20": {
           "high": 281.20001220703125,
           "low": 253.3000030517578,
@@ -2681,30 +2681,30 @@
         "levels": {
           "support": [
             {
+              "price": 279.1000061035156,
+              "date": "2025-09-19"
+            },
+            {
               "price": 273.3999938964844,
               "date": "2026-10-12"
             },
             {
               "price": 273.3500061035156,
               "date": "2025-03-27"
-            },
-            {
-              "price": 267.5,
-              "date": "2026-02-06"
             }
           ],
           "resistance": [
             {
-              "price": 277.1499938964844,
-              "date": "2026-11-17"
-            },
-            {
-              "price": 278.29998779296875,
-              "date": "2026-03-26"
-            },
-            {
               "price": 280,
               "date": "2026-03-09"
+            },
+            {
+              "price": 280.20001220703125,
+              "date": "2026-04-24"
+            },
+            {
+              "price": 282.3999938964844,
+              "date": "2025-03-05"
             }
           ]
         },
@@ -2720,22 +2720,18 @@
     }
   },
   "fx": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-21",
     "pairs": {
       "GBPUSD": {
         "pair": "GBP/USD",
-        "rate": 1.2796,
-        "previous": 1.2774,
+        "rate": 1.2786,
+        "previous": 1.2796,
         "dp": 4,
         "note": "Sterling stronger means a dollar-priced contract costs a UK buyer less.",
-        "change": 0.0022,
-        "changePct": 0.172,
-        "change1m": -2.7,
+        "change": -0.001,
+        "changePct": -0.078,
+        "change1m": -2.58,
         "history": [
-          {
-            "date": "2026-09-28",
-            "rate": 1.3263
-          },
           {
             "date": "2026-09-29",
             "rate": 1.3247
@@ -2971,23 +2967,23 @@
           {
             "date": "2026-12-18",
             "rate": 1.2796
+          },
+          {
+            "date": "2026-12-21",
+            "rate": 1.2786
           }
         ]
       },
       "USDBRL": {
         "pair": "USD/BRL",
-        "rate": 5.6756,
-        "previous": 5.7207,
+        "rate": 5.6755,
+        "previous": 5.6756,
         "dp": 4,
         "note": "A weaker real encourages Brazilian producer selling.",
-        "change": -0.0451,
-        "changePct": -0.788,
-        "change1m": -3.67,
+        "change": -0.0001,
+        "changePct": -0.002,
+        "change1m": -4.42,
         "history": [
-          {
-            "date": "2026-09-28",
-            "rate": 5.2018
-          },
           {
             "date": "2026-09-29",
             "rate": 5.2115
@@ -3223,14 +3219,18 @@
           {
             "date": "2026-12-18",
             "rate": 5.6756
+          },
+          {
+            "date": "2026-12-21",
+            "rate": 5.6755
           }
         ]
       }
     },
     "ptax": {
-      "buy": 5.6801,
-      "sell": 5.6807,
-      "quotedAt": "2026-12-18 13:04:25.465995"
+      "buy": 5.6753,
+      "sell": 5.6759,
+      "quotedAt": "2026-12-21 13:03:25.727464"
     },
     "sources": [
       {
@@ -3246,7 +3246,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-21T13:57:45.269Z",
+    "fetchedAt": "2026-12-22T00:57:27.573Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3271,19 +3271,19 @@
         "lat": -21.55,
         "lon": -45.43,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 30.2,
-          "tMin": 19.8,
-          "rain": 7.7,
-          "code": 95,
-          "cloud": 85,
+          "date": "2026-12-21",
+          "tMax": 29.4,
+          "tMin": 18.8,
+          "rain": 12.3,
+          "code": 96,
+          "cloud": 61,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 94,
-        "rainForecast7": 2,
-        "minForecast7": 18.8,
+        "rain14": 106.3,
+        "rainForecast7": 2.6,
+        "minForecast7": 19,
         "alerts": []
       },
       {
@@ -3294,19 +3294,19 @@
         "lat": -18.94,
         "lon": -46.99,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 30.3,
-          "tMin": 20.4,
-          "rain": 7,
+          "date": "2026-12-21",
+          "tMax": 29.6,
+          "tMin": 20,
+          "rain": 1.1,
           "code": 95,
-          "cloud": 85,
+          "cloud": 91,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 71.1,
-        "rainForecast7": 2.5,
-        "minForecast7": 20,
+        "rain14": 72.2,
+        "rainForecast7": 0.1,
+        "minForecast7": 20.3,
         "alerts": []
       },
       {
@@ -3317,18 +3317,18 @@
         "lat": -19.39,
         "lon": -40.07,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 33.6,
-          "tMin": 24.2,
+          "date": "2026-12-21",
+          "tMax": 34.6,
+          "tMin": 23.4,
           "rain": 0,
           "code": 3,
-          "cloud": 27,
+          "cloud": 90,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 41.7,
-        "rainForecast7": 1.8,
+        "rainForecast7": 0.9,
         "minForecast7": 23.4,
         "alerts": []
       },
@@ -3340,19 +3340,19 @@
         "lat": 12.68,
         "lon": 108.05,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 28.9,
-          "tMin": 20.3,
-          "rain": 1.9,
-          "code": 53,
-          "cloud": 67,
+          "date": "2026-12-21",
+          "tMax": 25.3,
+          "tMin": 19.5,
+          "rain": 0,
+          "code": 3,
+          "cloud": 91,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 6,
-        "rainForecast7": 1.2,
-        "minForecast7": 19.4,
+        "rain14": 5.2,
+        "rainForecast7": 1.3,
+        "minForecast7": 19.1,
         "alerts": []
       },
       {
@@ -3363,19 +3363,19 @@
         "lat": 11.55,
         "lon": 107.81,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 27.9,
+          "date": "2026-12-21",
+          "tMax": 24.7,
           "tMin": 17.3,
           "rain": 0,
-          "code": 45,
-          "cloud": 72,
+          "code": 3,
+          "cloud": 67,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 24.8,
-        "rainForecast7": 12.6,
-        "minForecast7": 16.5,
+        "rain14": 24.5,
+        "rainForecast7": 20.5,
+        "minForecast7": 15.6,
         "alerts": []
       },
       {
@@ -3386,18 +3386,18 @@
         "lat": 1.85,
         "lon": -76.05,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 26.3,
-          "tMin": 18.8,
-          "rain": 6.3,
-          "code": 55,
-          "cloud": 72,
+          "date": "2026-12-21",
+          "tMax": 27.2,
+          "tMin": 19,
+          "rain": 2.6,
+          "code": 53,
+          "cloud": 65,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 64.3,
-        "rainForecast7": 35.8,
+        "rain14": 66.9,
+        "rainForecast7": 35.6,
         "minForecast7": 17.1,
         "alerts": []
       },
@@ -3409,19 +3409,19 @@
         "lat": 6.25,
         "lon": -75.56,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 29.8,
-          "tMin": 18.8,
-          "rain": 0.3,
+          "date": "2026-12-21",
+          "tMax": 29.6,
+          "tMin": 17.9,
+          "rain": 0.1,
           "code": 51,
-          "cloud": 65,
+          "cloud": 75,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 33.6,
-        "rainForecast7": 9.5,
-        "minForecast7": 16.9,
+        "rain14": 33.7,
+        "rainForecast7": 10.9,
+        "minForecast7": 17.1,
         "alerts": []
       },
       {
@@ -3432,19 +3432,19 @@
         "lat": 4.63,
         "lon": 96.85,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 24.6,
-          "tMin": 18.1,
-          "rain": 14.8,
-          "code": 82,
-          "cloud": 98,
+          "date": "2026-12-21",
+          "tMax": 25.5,
+          "tMin": 17.4,
+          "rain": 3.3,
+          "code": 53,
+          "cloud": 92,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 167.7,
-        "rainForecast7": 22.4,
-        "minForecast7": 16.3,
+        "rain14": 160.6,
+        "rainForecast7": 26.8,
+        "minForecast7": 16.5,
         "alerts": []
       },
       {
@@ -3455,24 +3455,24 @@
         "lat": -5.45,
         "lon": 105.27,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 29.9,
-          "tMin": 25.9,
-          "rain": 15.2,
+          "date": "2026-12-21",
+          "tMax": 28.1,
+          "tMin": 25.5,
+          "rain": 67.6,
           "code": 95,
-          "cloud": 94,
+          "cloud": 100,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 144.4,
-        "rainForecast7": 202.4,
+        "rain14": 202.2,
+        "rainForecast7": 91.9,
         "minForecast7": 24.6,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "202 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "92 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3484,26 +3484,20 @@
         "lat": 7.67,
         "lon": 36.83,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 26.4,
-          "tMin": 15,
-          "rain": 0,
-          "code": 3,
-          "cloud": 42,
+          "date": "2026-12-21",
+          "tMax": 25.8,
+          "tMin": 15.3,
+          "rain": 0.8,
+          "code": 51,
+          "cloud": 32,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 4.9,
-        "rainForecast7": 1.6,
-        "minForecast7": 15.3,
-        "alerts": [
-          {
-            "type": "dry",
-            "severity": "watch",
-            "text": "Only 5 mm in the past 14 days — moisture stress."
-          }
-        ]
+        "rain14": 5.4,
+        "rainForecast7": 0.3,
+        "minForecast7": 14.9,
+        "alerts": []
       },
       {
         "key": "marcala",
@@ -3513,19 +3507,19 @@
         "lat": 14.16,
         "lon": -88.02,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 26.3,
-          "tMin": 15.8,
-          "rain": 0.2,
-          "code": 51,
-          "cloud": 53,
+          "date": "2026-12-21",
+          "tMax": 28,
+          "tMin": 14.5,
+          "rain": 0,
+          "code": 45,
+          "cloud": 34,
           "observed": true
         },
-        "condition": "wet",
-        "conditionLabel": "Wet",
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
         "rain14": 26.1,
-        "rainForecast7": 13,
-        "minForecast7": 12.5,
+        "rainForecast7": 13.2,
+        "minForecast7": 13.3,
         "alerts": []
       },
       {
@@ -3536,24 +3530,24 @@
         "lat": -11.05,
         "lon": -75.33,
         "current": {
-          "date": "2026-12-20",
-          "tMax": 32,
-          "tMin": 21.3,
-          "rain": 17.8,
-          "code": 81,
-          "cloud": 86,
+          "date": "2026-12-21",
+          "tMax": 33.1,
+          "tMin": 20.6,
+          "rain": 5.1,
+          "code": 80,
+          "cloud": 91,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 121.3,
-        "rainForecast7": 80.4,
-        "minForecast7": 20.6,
+        "rain14": 126.4,
+        "rainForecast7": 100.2,
+        "minForecast7": 20.7,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "80 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "100 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3568,7 +3562,7 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-21T13:57:46.840Z",
+      "fetchedAt": "2026-12-22T00:57:30.121Z",
       "lookbackHours": 504,
       "headlines": [
         {
@@ -3604,20 +3598,20 @@
           "published": "Mon, 21 Dec 2026 12:00:34 GMT"
         },
         {
-          "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-          "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
-          "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+          "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Mon, 21 Dec 2026 12:47:35 GMT"
+          "published": "Mon, 21 Dec 2026 21:37:11 +0000"
         },
         {
-          "title": "Storm Diane batters Spain with 20-metre waves",
-          "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought…",
-          "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-          "publisher": "The Guardian",
+          "title": "Famine threatens South Sudan as millions face worsening hunger",
+          "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "East Africa",
-          "published": "Mon, 21 Dec 2026 09:28:17 GMT"
+          "published": "Mon, 21 Dec 2026 21:41:29 +0000"
         },
         {
           "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
@@ -3652,20 +3646,20 @@
           "published": "Mon, 14 Dec 2026 14:34:54 GMT"
         },
         {
-          "title": "Escalating US threats against Cuba raise fears of surprise attack",
-          "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise…",
-          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-          "publisher": "The Guardian",
+          "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+          "summary": "Ten-day suspension at the Los Bronces facility comes after intervention by environmental regulator",
+          "url": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "South & Central America",
-          "published": "Mon, 21 Dec 2026 10:00:31 GMT"
+          "published": "Mon, 21 Dec 2026 19:28:28 GMT"
         },
         {
-          "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-          "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Storm Diane batters Spain with 20-metre waves",
+          "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought…",
+          "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+          "publisher": "The Guardian",
           "region": "East Africa",
-          "published": "Mon, 21 Dec 2026 05:29:11 GMT"
+          "published": "Mon, 21 Dec 2026 09:28:17 GMT"
         },
         {
           "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
@@ -3684,14 +3678,14 @@
           "published": "Mon, 21 Dec 2026 15:27:14 +0700"
         }
       ],
-      "totalTagged": 108,
+      "totalTagged": 109,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-21T13:57:46.084Z",
+      "fetchedAt": "2026-12-22T00:57:28.868Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3854,7 +3848,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-21T13:57:45.244Z",
+      "fetchedAt": "2026-12-22T00:57:27.889Z",
       "article": {
         "title": "Global Coffee Market Outlook: Record Production, Persistent Risks",
         "summary": "Global coffee production is forecast to rise by 6.1% to a record 191.6 million 60-kilogram bags in market year 2026/27, although global coffee stocks are expected to remain relatively tight,...",
@@ -4180,40 +4174,40 @@
   },
   "status": [
     {
-      "source": "daily-read",
-      "ok": true,
-      "ms": 158
-    },
-    {
       "source": "weather",
       "ok": true,
-      "ms": 191
+      "ms": 233
     },
     {
-      "source": "weekly-recap",
+      "source": "daily-read",
       "ok": true,
-      "ms": 1001
+      "ms": 543
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 1745,
+      "ms": 1324,
       "error": "Table 5 (certified stocks) not found"
     },
     {
-      "source": "origin-wire",
+      "source": "weekly-recap",
       "ok": true,
-      "ms": 1761
+      "ms": 1524
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 2032
+      "ms": 2114
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 2662
+      "ms": 2272
+    },
+    {
+      "source": "origin-wire",
+      "ok": true,
+      "ms": 2780
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:57:49.796Z",
+  "generatedAt": "2026-12-23T23:25:16.347Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCH27",
         "label": "Mar 2027",
-        "close": 284.95,
-        "volume": 2887
+        "close": 293.8,
+        "volume": 20119
       },
       "rolled": false,
       "mostActive": "KCH27",
@@ -35,50 +35,50 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 284.95,
-          "volume": 2887
+          "close": 293.8,
+          "volume": 20119
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 276.1,
-          "volume": 1458
+          "close": 283.9,
+          "volume": 8709
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 271.05,
-          "volume": 640
+          "close": 277.7,
+          "volume": 3436
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 266.45,
-          "volume": 152
+          "close": 272.15,
+          "volume": 1224
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 260.7,
-          "volume": 74
+          "close": 265.6,
+          "volume": 499
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 257.05,
-          "volume": 57
+          "close": 261.25,
+          "volume": 159
         }
       ],
       "quote": {
-        "last": 276.15,
+        "last": 283.9,
         "open": 274.20001220703125,
-        "high": 277.29998779296875,
+        "high": 286.1000061035156,
         "low": 274.1000061035156,
         "previousClose": 272.25,
-        "change": 3.9,
-        "changePct": 1.433,
-        "volume": 1414,
-        "asOf": "2026-12-23T12:37:35.000Z"
+        "change": 11.65,
+        "changePct": 4.279,
+        "volume": 8706,
+        "asOf": "2026-12-23T18:29:55.000Z"
       },
       "bars": [
         {
@@ -2636,17 +2636,17 @@
         {
           "date": "2026-12-23",
           "open": 274.20001220703125,
-          "high": 277.29998779296875,
+          "high": 286.1000061035156,
           "low": 274.1000061035156,
-          "close": 276.1499938964844,
-          "volume": 1414
+          "close": 283.8999938964844,
+          "volume": 8706
         }
       ],
       "crossCheck": {
-        "tradingView": 276.1,
-        "yahoo": 276.15,
-        "diff": -0.05,
-        "diffPct": -0.018,
+        "tradingView": 283.9,
+        "yahoo": 283.9,
+        "diff": 0,
+        "diffPct": 0,
         "agree": true
       },
       "sources": [
@@ -2663,48 +2663,48 @@
       ],
       "technicals": {
         "observations": 504,
-        "sma20": 266.7150024414062,
-        "sma50": 271.4900018310547,
-        "sma200": 273.95224952697754,
-        "rsi14": 57.677012128510164,
+        "sma20": 267.1025024414063,
+        "sma50": 271.6450018310547,
+        "sma200": 273.99099952697753,
+        "rsi14": 63.321979437090064,
         "macd": {
-          "line": 1.5497819958446257,
-          "signal": -0.25059432241436785,
-          "histogram": 1.8003763182589936
+          "line": 2.1680156140782287,
+          "signal": -0.12694759876764722,
+          "histogram": 2.294963212845876
         },
-        "atr14": 7.985288534036665,
+        "atr14": 8.6138612705043,
         "donchian20": {
-          "high": 282.45001220703125,
+          "high": 286.1000061035156,
           "low": 253.3000030517578,
           "period": 20
         },
         "levels": {
           "support": [
             {
-              "price": 273.3999938964844,
-              "date": "2026-10-12"
+              "price": 283.75,
+              "date": "2025-05-13"
             },
             {
-              "price": 273.3500061035156,
-              "date": "2025-03-27"
+              "price": 280.29998779296875,
+              "date": "2025-05-30"
             },
             {
-              "price": 267.5,
-              "date": "2026-02-06"
+              "price": 279.1000061035156,
+              "date": "2025-09-19"
             }
           ],
           "resistance": [
             {
-              "price": 277.1499938964844,
-              "date": "2026-11-17"
+              "price": 286.20001220703125,
+              "date": "2026-02-13"
             },
             {
-              "price": 278.29998779296875,
-              "date": "2026-03-26"
+              "price": 288.04998779296875,
+              "date": "2025-02-10"
             },
             {
-              "price": 280,
-              "date": "2026-03-09"
+              "price": 289.8999938964844,
+              "date": "2025-02-19"
             }
           ]
         },
@@ -2720,22 +2720,18 @@
     }
   },
   "fx": {
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "pairs": {
       "GBPUSD": {
         "pair": "GBP/USD",
-        "rate": 1.2786,
+        "rate": 1.2762,
         "previous": 1.2786,
         "dp": 4,
         "note": "Sterling stronger means a dollar-priced contract costs a UK buyer less.",
-        "change": 0,
-        "changePct": 0,
-        "change1m": -2.2,
+        "change": -0.0024,
+        "changePct": -0.188,
+        "change1m": -2.57,
         "history": [
-          {
-            "date": "2026-09-30",
-            "rate": 1.3286
-          },
           {
             "date": "2026-10-01",
             "rate": 1.3234
@@ -2971,23 +2967,23 @@
           {
             "date": "2026-12-22",
             "rate": 1.2786
+          },
+          {
+            "date": "2026-12-23",
+            "rate": 1.2762
           }
         ]
       },
       "USDBRL": {
         "pair": "USD/BRL",
-        "rate": 5.6769,
-        "previous": 5.6755,
+        "rate": 5.652,
+        "previous": 5.6769,
         "dp": 4,
         "note": "A weaker real encourages Brazilian producer selling.",
-        "change": 0.0014,
-        "changePct": 0.025,
-        "change1m": -5.35,
+        "change": -0.0249,
+        "changePct": -0.439,
+        "change1m": -3.71,
         "history": [
-          {
-            "date": "2026-09-30",
-            "rate": 5.2027
-          },
           {
             "date": "2026-10-01",
             "rate": 5.1885
@@ -3223,14 +3219,18 @@
           {
             "date": "2026-12-22",
             "rate": 5.6769
+          },
+          {
+            "date": "2026-12-23",
+            "rate": 5.652
           }
         ]
       }
     },
     "ptax": {
-      "buy": 5.6629,
-      "sell": 5.6635,
-      "quotedAt": "2026-12-22 13:11:21.128598"
+      "buy": 5.6562,
+      "sell": 5.6568,
+      "quotedAt": "2026-12-23 13:09:22.115922"
     },
     "sources": [
       {
@@ -3246,7 +3246,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-23T12:57:47.445Z",
+    "fetchedAt": "2026-12-23T23:25:13.978Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3305,8 +3305,8 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 58.1,
-        "rainForecast7": 0.3,
-        "minForecast7": 20.9,
+        "rainForecast7": 0.5,
+        "minForecast7": 21.1,
         "alerts": []
       },
       {
@@ -3328,8 +3328,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 35.2,
-        "rainForecast7": 2.1,
-        "minForecast7": 23.5,
+        "rainForecast7": 3.9,
+        "minForecast7": 23.6,
         "alerts": []
       },
       {
@@ -3350,10 +3350,16 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 5.1,
-        "rainForecast7": 2.3,
-        "minForecast7": 17.2,
-        "alerts": []
+        "rain14": 5,
+        "rainForecast7": 1.5,
+        "minForecast7": 17.1,
+        "alerts": [
+          {
+            "type": "dry",
+            "severity": "watch",
+            "text": "Only 5 mm in the past 14 days — moisture stress."
+          }
+        ]
       },
       {
         "key": "lam-dong",
@@ -3373,9 +3379,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 23.7,
-        "rainForecast7": 9.2,
-        "minForecast7": 13.4,
+        "rain14": 17.6,
+        "rainForecast7": 12.2,
+        "minForecast7": 13.3,
         "alerts": []
       },
       {
@@ -3397,8 +3403,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 59.7,
-        "rainForecast7": 35.3,
-        "minForecast7": 17.6,
+        "rainForecast7": 33.4,
+        "minForecast7": 16.9,
         "alerts": []
       },
       {
@@ -3420,8 +3426,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 17.5,
-        "rainForecast7": 27,
-        "minForecast7": 17,
+        "rainForecast7": 19.6,
+        "minForecast7": 17.1,
         "alerts": []
       },
       {
@@ -3442,16 +3448,10 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 121,
-        "rainForecast7": 56.6,
+        "rain14": 89.9,
+        "rainForecast7": 40.3,
         "minForecast7": 16.9,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "57 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "alerts": []
       },
       {
         "key": "lampung",
@@ -3471,14 +3471,14 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 210.5,
-        "rainForecast7": 131.4,
-        "minForecast7": 24.9,
+        "rain14": 201.3,
+        "rainForecast7": 159.8,
+        "minForecast7": 24.7,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "131 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "160 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3500,8 +3500,8 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 4.8,
-        "rainForecast7": 1,
+        "rain14": 4.7,
+        "rainForecast7": 0.7,
         "minForecast7": 14.8,
         "alerts": [
           {
@@ -3530,7 +3530,7 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 23.4,
-        "rainForecast7": 24.9,
+        "rainForecast7": 26.8,
         "minForecast7": 14.3,
         "alerts": []
       },
@@ -3553,13 +3553,13 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 113.4,
-        "rainForecast7": 107.9,
+        "rainForecast7": 138.1,
         "minForecast7": 20.5,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "108 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "138 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3574,24 +3574,24 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-23T12:57:48.900Z",
+      "fetchedAt": "2026-12-23T23:25:16.345Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-          "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Brazil police foil group alleged to be plotting violence before Lula’s inauguration",
+          "summary": "Intercepted communications suggest network was planning to attack public institutions and transport hubs prior to a ceremony set to be attended by dozens of heads of state",
+          "url": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "Brazil",
-          "published": "Wed, 23 Dec 2026 00:36:26 GMT"
+          "published": "Wed, 23 Dec 2026 22:28:46 GMT"
         },
         {
-          "title": "Dollar dips against dong",
-          "summary": "The U.S. dollar weakened against the Vietnamese dong on Wednesday.",
-          "url": "https://e.vnexpress.net/news/business/markets/dollar-dips-against-dong-5159273.html",
+          "title": "Vietnamese 'trash king' faces up to 75 years in US prison for fraud, bribery",
+          "summary": "A U.S. federal jury on Tuesday convicted Vietnamese American \"trash king\" David Duong, his son Andy and former Oakland Mayor Sheng Thao of bribery and fraud, crimes that could send them to prison for decades.",
+          "url": "https://e.vnexpress.net/news/news/crime/vietnamese-trash-king-faces-up-to-75-years-in-us-prison-for-fraud-bribery-5159502.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 23 Dec 2026 14:15:44 +0700"
+          "published": "Thu, 24 Dec 2026 06:19:30 +0700"
         },
         {
           "title": "Jakarta, Kuala Lumpur among world’s cheapest major cities for apartment rent",
@@ -3610,12 +3610,12 @@
           "published": "Mon, 21 Dec 2026 12:00:34 GMT"
         },
         {
-          "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
-          "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a…",
-          "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
-          "publisher": "The Guardian",
+          "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+          "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Wed, 23 Dec 2026 12:38:02 GMT"
+          "published": "Wed, 23 Dec 2026 22:32:54 +0000"
         },
         {
           "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
@@ -3626,20 +3626,20 @@
           "published": "Wed, 23 Dec 2026 11:09:01 GMT"
         },
         {
-          "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-          "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no…",
-          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+          "title": "'We are suffering': parts of south-west Brazil submerged by flooding - video",
+          "summary": "Brazil's south-western state of Mato Grosso do Sul has been hit by flooding of a severity that one resident says he has not witnessed in his 71 years living in the region. Countries across Latin America have been battered by rains during this year’s so-called…",
+          "url": "https://www.theguardian.com/world/video/2026/dec/23/we-are-suffering-parts-of-south-west-brazil-submerged-by-flooding-video",
           "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Sat, 19 Dec 2026 11:00:36 GMT"
+          "published": "Wed, 23 Dec 2026 15:20:06 GMT"
         },
         {
-          "title": "Phu Quoc strengthens administrative structure, prepares personnel for APEC 2027",
-          "summary": "Phu Quoc Island in southern Vietnam is strengthening administrative structure and preparing a workforce capable of meeting the demands of hosting APEC 2027, with a focus on developing expertise in foreign affairs, foreign languages and international event…",
-          "url": "https://e.vnexpress.net/news/news/phu-quoc-strengthens-administrative-structure-prepares-personnel-for-apec-2027-5159145.html",
+          "title": "Vietnamese teacher leaves home with $383, lands Harvard medical AI role",
+          "summary": "Armed with just VND10 million (US$383) after winning a scholarship to South Korea, a Vietnamese math teacher pivoted into medical AI and is now a postdoctoral researcher at Harvard Medical School.",
+          "url": "https://e.vnexpress.net/news/news/education/vietnamese-teacher-leaves-home-with-383-lands-harvard-medical-ai-role-5158516.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 23 Dec 2026 11:24:07 +0700"
+          "published": "Thu, 24 Dec 2026 06:03:18 +0700"
         },
         {
           "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
@@ -3658,12 +3658,12 @@
           "published": "Mon, 14 Dec 2026 14:34:54 GMT"
         },
         {
-          "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
-          "summary": "With mine’s entrance blocked by debris, workers reportedly climbed in to ventilation shafts to escape flood waters Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods linked to El Niño. Thirty-six workers are believed to have been…",
-          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-          "publisher": "The Guardian",
+          "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+          "summary": "Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.",
+          "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Wed, 23 Dec 2026 12:33:43 GMT"
+          "published": "Wed, 23 Dec 2026 21:32:01 +0000"
         },
         {
           "title": "Somalia's national airline is back, but for how long can it stay airborne?",
@@ -3674,30 +3674,35 @@
           "published": "Wed, 23 Dec 2026 00:23:56 GMT"
         },
         {
-          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-          "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss",
+          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+          "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "Brazil",
-          "published": "Tue, 15 Dec 2026 04:14:31 GMT"
+          "published": "Wed, 23 Dec 2026 00:36:26 GMT"
         },
         {
-          "title": "Chinese brands target urban consumers as they expand in Vietnam",
-          "summary": "With urban workers earning 1.4 times as much as their rural counterparts, Vietnam's cities offer Chinese consumer brands opportunities to build recognition and attract customers ahead of Tet.",
-          "url": "https://e.vnexpress.net/news/business/chinese-brands-target-urban-consumers-as-they-expand-in-vietnam-5158984.html",
+          "title": "Dollar dips against dong",
+          "summary": "The U.S. dollar weakened against the Vietnamese dong on Wednesday.",
+          "url": "https://e.vnexpress.net/news/business/markets/dollar-dips-against-dong-5159273.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 23 Dec 2026 10:30:00 +0700"
+          "published": "Wed, 23 Dec 2026 14:15:44 +0700"
         }
       ],
-      "totalTagged": 100,
+      "totalTagged": 97,
       "feedsQueried": 14,
-      "errors": [],
+      "errors": [
+        {
+          "feed": "The Guardian / Americas",
+          "error": "HTTP 403 for https://www.theguardian.com/world/americas/rss"
+        }
+      ],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-23T12:57:48.322Z",
+      "fetchedAt": "2026-12-23T23:25:15.366Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3705,6 +3710,42 @@
         "World Coffee Portal"
       ],
       "items": [
+        {
+          "headline": "The Power of the Playlist",
+          "summary": "The soundtrack of a space influences its ambiance and can shape customer behavior. Here’s how to approach your cafe playlist thoughtfully. The post The Power of the Playlist appeared first on Fresh Cup .",
+          "url": "https://freshcup.com/the-power-of-the-playlist/",
+          "publisher": "Fresh Cup",
+          "published": "Wed, 23 Dec 2026 14:04:00 +0000",
+          "date": "Wed, 23 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "2026 in Review: Big Coffee Got Even Bigger",
+          "summary": "Billions of dollars changed hands throughout the global coffee industry in 2026, as some of the world’s largest coffee companies grew considerably larger and investment firms poured money into rapidly...",
+          "url": "https://dailycoffeenews.com/2026/12/23/2026-in-review-big-coffee-got-even-bigger/",
+          "publisher": "Daily Coffee News",
+          "published": "Wed, 23 Dec 2026 13:46:00 +0000",
+          "date": "Wed, 23 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "2026 in Review: 10 Standout New Coffee Shops on the West Coast",
+          "summary": "Having reported on nearly 30 outstanding coffee shop openings on the U.S. West Coast this year, narrowing the list to 10 involved some hard choices. Many of these shops came...",
+          "url": "https://dailycoffeenews.com/2026/12/23/2026-in-review-10-standout-new-coffee-shops-on-the-west-coast/",
+          "publisher": "Daily Coffee News",
+          "published": "Wed, 23 Dec 2026 13:43:47 +0000",
+          "date": "Wed, 23 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "2026 in Review: Standout New Coffee Shops in the Rockies, Plains and Southwest",
+          "summary": "Expansion was the name of the game for a number of established independent specialty coffee purveyors in the Plains, Rockies and Southwestern United States this year. While every new location...",
+          "url": "https://dailycoffeenews.com/2026/12/23/2026-in-review-standout-new-coffee-shops-in-the-rockies-plains-and-southwest/",
+          "publisher": "Daily Coffee News",
+          "published": "Wed, 23 Dec 2026 13:41:40 +0000",
+          "date": "Wed, 23 Dec",
+          "section": "Roasting & retail"
+        },
         {
           "headline": "2026 in Review: 10 Standout New Coffee Shops in the Southeast",
           "summary": "Subtlety was not necessarily the selling point among some of the most compelling new coffee shops in the American Southeast this year. Instead, bombastic branding, expressive interiors and playful drink...",
@@ -3715,49 +3756,13 @@
           "section": "Roasting & retail"
         },
         {
-          "headline": "2026 in Review: 10 Standout New Coffee Shops in the Northeast",
-          "summary": "Two of the more intriguing coffee shop concepts we encountered in New York City this year came from operators with vastly different definitions of growth. In Brooklyn, Field Study Coffee...",
-          "url": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-northeast/",
-          "publisher": "Daily Coffee News",
-          "published": "Tue, 22 Dec 2026 13:07:18 +0000",
-          "date": "Tue, 22 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "Is Big Coffee Skipping the Coffee?",
-          "summary": "Starbucks, McDonald’s, and Dutch Bros are leaning into refreshers, energy drinks, and cold foams to win younger customers. Independent cafes are following. The post Is Big Coffee Skipping the Coffee? appeared first on Fresh Cup .",
-          "url": "https://freshcup.com/is-big-coffee-skipping-the-coffee/",
-          "publisher": "Fresh Cup",
-          "published": "Tue, 22 Dec 2026 13:03:00 +0000",
-          "date": "Tue, 22 Dec",
-          "section": "Roasting & retail"
-        },
-        {
           "headline": "Coffee News Club: December 21st",
           "summary": "The EU’s deforestation law is imminent. Is the coffee industry ready? Plus, wild elephants threaten workers in India, and how coffee could help us as we age. The post Coffee News Club: December 21st appeared first on Fresh Cup .",
           "url": "https://freshcup.com/coffee-news-club-december-21st/",
           "publisher": "Fresh Cup",
           "published": "Mon, 21 Dec 2026 12:57:00 +0000",
           "date": "Mon, 21 Dec",
-          "section": "Trade & production"
-        },
-        {
-          "headline": "Korean Coffee Giant Mega MGC Makes US Debut in New York",
-          "summary": "South Korean coffee retail giant Mega MGC Coffee has entered the United States, bringing its formula of oversized drinks, relatively low prices and distinctly Korean menu items to Manhattan. The...",
-          "url": "https://dailycoffeenews.com/2026/12/21/korean-coffee-giant-mega-mgc-makes-us-debut-in-new-york/",
-          "publisher": "Daily Coffee News",
-          "published": "Mon, 21 Dec 2026 12:10:10 +0000",
-          "date": "Mon, 21 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "The Week in Coffee, 14-20 December 2026",
-          "summary": "South Korea’s Mega Coffee opened its first US store % Arabica announced location of Australia debut Tims China put its business under review The Coffee Bean & Tea Leaf exited South Korea after 25 years Howard Schultz backed a fast-growing US wellness café…",
-          "url": "https://www.worldcoffeeportal.com/news/the-week-in-coffee-14-20-december-2026/",
-          "publisher": "World Coffee Portal",
-          "published": "Mon, 21 Dec 2026 07:00:00 GMT",
-          "date": "Mon, 21 Dec",
-          "section": "Roasting & retail"
+          "section": "Top stories of the week"
         },
         {
           "headline": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
@@ -3775,7 +3780,7 @@
           "publisher": "Daily Coffee News",
           "published": "Fri, 18 Dec 2026 13:30:41 +0000",
           "date": "Fri, 18 Dec",
-          "section": "Trade & production"
+          "section": "Top stories of the week"
         },
         {
           "headline": "Sustainable Harvest Bringing Let’s Talk Coffee to Guatemala in 2027",
@@ -3796,39 +3801,12 @@
           "section": "Top stories of the week"
         },
         {
-          "headline": "Global Coffee Market Outlook: Record Production, Persistent Risks",
-          "summary": "Global coffee production is forecast to rise by 6.1% to a record 191.6 million 60-kilogram bags in market year 2026/27, although global coffee stocks are expected to remain relatively tight,...",
-          "url": "https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/",
-          "publisher": "Daily Coffee News",
-          "published": "Thu, 17 Dec 2026 16:42:44 +0000",
-          "date": "Thu, 17 Dec",
-          "section": "Top stories of the week"
-        },
-        {
           "headline": "Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year",
           "summary": "In a recent live session, Kyle Ramage explained how Black & White Coffee Roasters prices coffee, keeps an efficient roastery, and grows sustainably. The post Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year appeared first on…",
           "url": "https://freshcup.com/black-whites-kyle-ramage-on-pricing-margins-and-roasting-700000-pounds-a-year/",
           "publisher": "Fresh Cup",
           "published": "Thu, 17 Dec 2026 12:44:00 +0000",
           "date": "Thu, 17 Dec",
-          "section": "Trade & production"
-        },
-        {
-          "headline": "Bacterial Fermentation Lifts Liberica Scores by 10 Points in Indonesia",
-          "summary": "Researchers in Indonesia reported raising the cupping score of a liberica coffee by nearly 10 points through controlled bacterial fermentation, offering fresh evidence that targeted post-harvest processing could improve the...",
-          "url": "https://dailycoffeenews.com/2026/12/16/bacterial-fermentation-lifts-liberica-scores-by-10-points-in-indonesia/",
-          "publisher": "Daily Coffee News",
-          "published": "Wed, 16 Dec 2026 15:14:24 +0000",
-          "date": "Wed, 16 Dec",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates",
-          "summary": "Grief, climate stress, and labor shortages push two growers to trade yield targets for stability, tending the land and the people who work it as one inheritance. The post Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient…",
-          "url": "https://freshcup.com/mothering-the-land-how-two-women-producers-are-transforming-coffee-farms-into-resilient-family-estates/",
-          "publisher": "Fresh Cup",
-          "published": "Wed, 16 Dec 2026 13:05:00 +0000",
-          "date": "Wed, 16 Dec",
           "section": "Top stories of the week"
         }
       ],
@@ -3841,13 +3819,13 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-23T12:57:47.449Z",
+      "fetchedAt": "2026-12-23T23:25:14.477Z",
       "article": {
-        "title": "Global Coffee Market Outlook: Record Production, Persistent Risks",
-        "summary": "Global coffee production is forecast to rise by 6.1% to a record 191.6 million 60-kilogram bags in market year 2026/27, although global coffee stocks are expected to remain relatively tight,...",
-        "url": "https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/",
+        "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
+        "summary": "Global green coffee exports reached a record 123.91 million 60-kilogram bags in the 2025/26 coffee year, as a surge in robusta shipments more than offset declining arabica exports. The figures...",
+        "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
         "publisher": "Daily Coffee News",
-        "published": "Thu, 17 Dec 2026 16:42:44 +0000"
+        "published": "Fri, 18 Dec 2026 16:49:29 +0000"
       },
       "considered": 10
     }
@@ -4169,38 +4147,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 132
+      "ms": 228
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 130
-    },
-    {
-      "source": "weekly-recap",
-      "ok": true,
-      "ms": 1005
-    },
-    {
-      "source": "origin-wire",
-      "ok": true,
-      "ms": 1586
-    },
-    {
-      "source": "arabica-futures",
-      "ok": true,
-      "ms": 2010
+      "ms": 722
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 2207
+      "ms": 1362
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 2474,
+      "ms": 1489,
       "error": "Table 5 (certified stocks) not found"
+    },
+    {
+      "source": "weekly-recap",
+      "ok": true,
+      "ms": 1613
+    },
+    {
+      "source": "arabica-futures",
+      "ok": true,
+      "ms": 2115
+    },
+    {
+      "source": "origin-wire",
+      "ok": true,
+      "ms": 2594
     }
   ]
 }

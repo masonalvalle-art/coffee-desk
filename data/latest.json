@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:25:16.347Z",
+  "generatedAt": "2026-12-24T13:03:01.082Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCH27",
         "label": "Mar 2027",
-        "close": 293.8,
-        "volume": 20119
+        "close": 294.65,
+        "volume": 2964
       },
       "rolled": false,
       "mostActive": "KCH27",
@@ -35,60 +35,52 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 293.8,
-          "volume": 20119
+          "close": 294.65,
+          "volume": 2964
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 283.9,
-          "volume": 8709
+          "close": 285.3,
+          "volume": 1442
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 277.7,
-          "volume": 3436
+          "close": 279.35,
+          "volume": 432
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 272.15,
-          "volume": 1224
+          "close": 273.1,
+          "volume": 78
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 265.6,
-          "volume": 499
+          "close": 266.45,
+          "volume": 29
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 261.25,
-          "volume": 159
+          "close": 260.2,
+          "volume": 12
         }
       ],
       "quote": {
-        "last": 283.9,
+        "last": 284.3,
         "open": 274.20001220703125,
-        "high": 286.1000061035156,
-        "low": 274.1000061035156,
-        "previousClose": 272.25,
-        "change": 11.65,
-        "changePct": 4.279,
-        "volume": 8706,
-        "asOf": "2026-12-23T18:29:55.000Z"
+        "high": 285.8999938964844,
+        "low": 282.3999938964844,
+        "previousClose": 285.70001220703125,
+        "change": -1.4,
+        "changePct": -0.49,
+        "volume": 1358,
+        "asOf": "2026-12-24T12:40:00.000Z"
       },
       "bars": [
-        {
-          "date": "2025-09-17",
-          "open": 305.29998779296875,
-          "high": 305.3500061035156,
-          "low": 291.8999938964844,
-          "close": 292.3999938964844,
-          "volume": 200
-        },
         {
           "date": "2025-09-18",
           "open": 294.1000061035156,
@@ -2631,22 +2623,30 @@
           "high": 282.45001220703125,
           "low": 271.6499938964844,
           "close": 272.25,
-          "volume": 5621
+          "volume": 6370
         },
         {
           "date": "2026-12-23",
           "open": 274.20001220703125,
           "high": 286.1000061035156,
           "low": 274.1000061035156,
-          "close": 283.8999938964844,
-          "volume": 8706
+          "close": 285.70001220703125,
+          "volume": 6370
+        },
+        {
+          "date": "2026-12-24",
+          "open": 274.20001220703125,
+          "high": 285.8999938964844,
+          "low": 282.3999938964844,
+          "close": 284.29998779296875,
+          "volume": 1358
         }
       ],
       "crossCheck": {
-        "tradingView": 283.9,
-        "yahoo": 283.9,
-        "diff": 0,
-        "diffPct": 0,
+        "tradingView": 285.3,
+        "yahoo": 284.3,
+        "diff": 1,
+        "diffPct": 0.352,
         "agree": true
       },
       "sources": [
@@ -2663,19 +2663,19 @@
       ],
       "technicals": {
         "observations": 504,
-        "sma20": 267.1025024414063,
-        "sma50": 271.6450018310547,
-        "sma200": 273.99099952697753,
-        "rsi14": 63.321979437090064,
+        "sma20": 268.25250244140625,
+        "sma50": 271.6360021972656,
+        "sma200": 274.08649955749513,
+        "rsi14": 62.84243038811965,
         "macd": {
-          "line": 2.1680156140782287,
-          "signal": -0.12694759876764722,
-          "histogram": 2.294963212845876
+          "line": 3.124314326560466,
+          "signal": 0.5462793789795968,
+          "histogram": 2.578034947580869
         },
-        "atr14": 8.6138612705043,
+        "atr14": 8.248585465468278,
         "donchian20": {
           "high": 286.1000061035156,
-          "low": 253.3000030517578,
+          "low": 256.95001220703125,
           "period": 20
         },
         "levels": {
@@ -2710,7 +2710,7 @@
         },
         "fiftyTwoWeek": {
           "high": 334.75,
-          "low": 221.5
+          "low": 226.25
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
         "basis": "504 daily bars for KCK27"
@@ -3246,7 +3246,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-23T23:25:13.978Z",
+    "fetchedAt": "2026-12-24T13:02:58.695Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3271,19 +3271,19 @@
         "lat": -21.55,
         "lon": -45.43,
         "current": {
-          "date": "2026-12-22",
-          "tMax": 30.9,
-          "tMin": 20.4,
-          "rain": 2.3,
-          "code": 80,
-          "cloud": 56,
+          "date": "2026-12-23",
+          "tMax": 31.2,
+          "tMin": 19.1,
+          "rain": 0.5,
+          "code": 51,
+          "cloud": 92,
           "observed": true
         },
-        "condition": "very-wet",
-        "conditionLabel": "Very wet",
-        "rain14": 77.1,
-        "rainForecast7": 2.9,
-        "minForecast7": 19.1,
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
+        "rain14": 71.7,
+        "rainForecast7": 0.9,
+        "minForecast7": 19.6,
         "alerts": []
       },
       {
@@ -3294,19 +3294,19 @@
         "lat": -18.94,
         "lon": -46.99,
         "current": {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "tMax": 31.6,
-          "tMin": 21,
-          "rain": 0,
-          "code": 3,
-          "cloud": 22,
+          "tMin": 21.1,
+          "rain": 0.3,
+          "code": 51,
+          "cloud": 93,
           "observed": true
         },
-        "condition": "very-wet",
-        "conditionLabel": "Very wet",
-        "rain14": 58.1,
-        "rainForecast7": 0.5,
-        "minForecast7": 21.1,
+        "condition": "cloudy",
+        "conditionLabel": "Cloudy",
+        "rain14": 47.1,
+        "rainForecast7": 0,
+        "minForecast7": 20.8,
         "alerts": []
       },
       {
@@ -3317,19 +3317,19 @@
         "lat": -19.39,
         "lon": -40.07,
         "current": {
-          "date": "2026-12-22",
-          "tMax": 34.1,
-          "tMin": 25.3,
-          "rain": 0.2,
+          "date": "2026-12-23",
+          "tMax": 33.2,
+          "tMin": 23.6,
+          "rain": 0.3,
           "code": 51,
-          "cloud": 73,
+          "cloud": 90,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 35.2,
-        "rainForecast7": 3.9,
-        "minForecast7": 23.6,
+        "rain14": 11.4,
+        "rainForecast7": 2.6,
+        "minForecast7": 24.1,
         "alerts": []
       },
       {
@@ -3340,26 +3340,20 @@
         "lat": 12.68,
         "lon": 108.05,
         "current": {
-          "date": "2026-12-22",
-          "tMax": 26.5,
-          "tMin": 19.4,
-          "rain": 0,
-          "code": 3,
-          "cloud": 91,
+          "date": "2026-12-23",
+          "tMax": 27.5,
+          "tMin": 19.7,
+          "rain": 0.7,
+          "code": 51,
+          "cloud": 95,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 5,
-        "rainForecast7": 1.5,
-        "minForecast7": 17.1,
-        "alerts": [
-          {
-            "type": "dry",
-            "severity": "watch",
-            "text": "Only 5 mm in the past 14 days — moisture stress."
-          }
-        ]
+        "rain14": 5.7,
+        "rainForecast7": 0.8,
+        "minForecast7": 17.4,
+        "alerts": []
       },
       {
         "key": "lam-dong",
@@ -3369,19 +3363,19 @@
         "lat": 11.55,
         "lon": 107.81,
         "current": {
-          "date": "2026-12-22",
-          "tMax": 27.8,
-          "tMin": 16.2,
-          "rain": 1.2,
+          "date": "2026-12-23",
+          "tMax": 28.6,
+          "tMin": 16.1,
+          "rain": 1.4,
           "code": 53,
-          "cloud": 82,
+          "cloud": 83,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 17.6,
-        "rainForecast7": 12.2,
-        "minForecast7": 13.3,
+        "rain14": 19,
+        "rainForecast7": 10,
+        "minForecast7": 13.6,
         "alerts": []
       },
       {
@@ -3392,19 +3386,19 @@
         "lat": 1.85,
         "lon": -76.05,
         "current": {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "tMax": 27.3,
-          "tMin": 19.1,
-          "rain": 10.5,
-          "code": 81,
-          "cloud": 99,
+          "tMin": 17.7,
+          "rain": 1.9,
+          "code": 53,
+          "cloud": 75,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 59.7,
-        "rainForecast7": 33.4,
-        "minForecast7": 16.9,
+        "rain14": 58.8,
+        "rainForecast7": 48.2,
+        "minForecast7": 17.8,
         "alerts": []
       },
       {
@@ -3415,19 +3409,19 @@
         "lat": 6.25,
         "lon": -75.56,
         "current": {
-          "date": "2026-12-22",
-          "tMax": 28.6,
-          "tMin": 18,
+          "date": "2026-12-23",
+          "tMax": 28.9,
+          "tMin": 17.8,
           "rain": 0,
           "code": 45,
-          "cloud": 89,
+          "cloud": 63,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 17.5,
-        "rainForecast7": 19.6,
-        "minForecast7": 17.1,
+        "rain14": 12,
+        "rainForecast7": 19.5,
+        "minForecast7": 16.1,
         "alerts": []
       },
       {
@@ -3438,18 +3432,18 @@
         "lat": 4.63,
         "lon": 96.85,
         "current": {
-          "date": "2026-12-22",
-          "tMax": 25.4,
+          "date": "2026-12-23",
+          "tMax": 23.4,
           "tMin": 16.9,
-          "rain": 1.6,
-          "code": 53,
-          "cloud": 63,
+          "rain": 7.8,
+          "code": 80,
+          "cloud": 92,
           "observed": true
         },
-        "condition": "very-wet",
-        "conditionLabel": "Very wet",
-        "rain14": 89.9,
-        "rainForecast7": 40.3,
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 97.7,
+        "rainForecast7": 27.7,
         "minForecast7": 16.9,
         "alerts": []
       },
@@ -3461,24 +3455,24 @@
         "lat": -5.45,
         "lon": 105.27,
         "current": {
-          "date": "2026-12-22",
-          "tMax": 29.2,
-          "tMin": 24.5,
-          "rain": 17.9,
-          "code": 81,
-          "cloud": 97,
+          "date": "2026-12-23",
+          "tMax": 30.3,
+          "tMin": 26.3,
+          "rain": 41.5,
+          "code": 95,
+          "cloud": 91,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 201.3,
-        "rainForecast7": 159.8,
-        "minForecast7": 24.7,
+        "rain14": 242.8,
+        "rainForecast7": 124.3,
+        "minForecast7": 24.4,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "160 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "124 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3490,19 +3484,19 @@
         "lat": 7.67,
         "lon": 36.83,
         "current": {
-          "date": "2026-12-22",
-          "tMax": 26.2,
-          "tMin": 15,
+          "date": "2026-12-23",
+          "tMax": 26.3,
+          "tMin": 14.8,
           "rain": 0,
           "code": 2,
-          "cloud": 20,
+          "cloud": 30,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 4.7,
-        "rainForecast7": 0.7,
-        "minForecast7": 14.8,
+        "rainForecast7": 1.1,
+        "minForecast7": 14.5,
         "alerts": [
           {
             "type": "dry",
@@ -3519,19 +3513,19 @@
         "lat": 14.16,
         "lon": -88.02,
         "current": {
-          "date": "2026-12-22",
-          "tMax": 27.8,
-          "tMin": 14.2,
+          "date": "2026-12-23",
+          "tMax": 29.5,
+          "tMin": 14.6,
           "rain": 0,
           "code": 45,
-          "cloud": 33,
+          "cloud": 9,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 23.4,
-        "rainForecast7": 26.8,
-        "minForecast7": 14.3,
+        "rain14": 22.8,
+        "rainForecast7": 25.3,
+        "minForecast7": 13.9,
         "alerts": []
       },
       {
@@ -3542,24 +3536,24 @@
         "lat": -11.05,
         "lon": -75.33,
         "current": {
-          "date": "2026-12-22",
-          "tMax": 30.9,
+          "date": "2026-12-23",
+          "tMax": 29.3,
           "tMin": 20.5,
-          "rain": 8.4,
-          "code": 81,
-          "cloud": 69,
+          "rain": 21.1,
+          "code": 95,
+          "cloud": 81,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 113.4,
-        "rainForecast7": 138.1,
+        "rain14": 132.1,
+        "rainForecast7": 221.7,
         "minForecast7": 20.5,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "138 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "222 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3574,24 +3568,24 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-23T23:25:16.345Z",
+      "fetchedAt": "2026-12-24T13:03:01.079Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Brazil police foil group alleged to be plotting violence before Lula’s inauguration",
-          "summary": "Intercepted communications suggest network was planning to attack public institutions and transport hubs prior to a ceremony set to be attended by dozens of heads of state",
-          "url": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "'We are suffering': parts of south-west Brazil submerged by flooding - video",
+          "summary": "Brazil's south-western state of Mato Grosso do Sul has been hit by flooding of a severity that one resident says he has not witnessed in his 71 years living in the region. Countries across Latin America have been battered by rains during this year’s so-called…",
+          "url": "https://www.theguardian.com/world/video/2026/dec/23/we-are-suffering-parts-of-south-west-brazil-submerged-by-flooding-video",
+          "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Wed, 23 Dec 2026 22:28:46 GMT"
+          "published": "Wed, 23 Dec 2026 15:20:06 GMT"
         },
         {
-          "title": "Vietnamese 'trash king' faces up to 75 years in US prison for fraud, bribery",
-          "summary": "A U.S. federal jury on Tuesday convicted Vietnamese American \"trash king\" David Duong, his son Andy and former Oakland Mayor Sheng Thao of bribery and fraud, crimes that could send them to prison for decades.",
-          "url": "https://e.vnexpress.net/news/news/crime/vietnamese-trash-king-faces-up-to-75-years-in-us-prison-for-fraud-bribery-5159502.html",
+          "title": "Vietnam eases travel restrictions on tax debtors",
+          "summary": "Many individuals with outstanding tax obligations have had their exit bans lifted, even though their cases have yet to be fully resolved.",
+          "url": "https://e.vnexpress.net/news/business/economy/vietnam-eases-travel-restrictions-on-tax-debtors-5159812.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 24 Dec 2026 06:19:30 +0700"
+          "published": "Thu, 24 Dec 2026 18:05:12 +0700"
         },
         {
           "title": "Jakarta, Kuala Lumpur among world’s cheapest major cities for apartment rent",
@@ -3610,36 +3604,36 @@
           "published": "Mon, 21 Dec 2026 12:00:34 GMT"
         },
         {
-          "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-          "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
-          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+          "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods…",
+          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+          "publisher": "The Guardian",
           "region": "South & Central America",
-          "published": "Wed, 23 Dec 2026 22:32:54 +0000"
+          "published": "Thu, 24 Dec 2026 12:13:31 GMT"
         },
         {
-          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-          "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&amp;at_campaign=rss",
+          "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
+          "summary": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Wed, 23 Dec 2026 11:09:01 GMT"
+          "published": "Thu, 24 Dec 2026 08:40:13 GMT"
         },
         {
-          "title": "'We are suffering': parts of south-west Brazil submerged by flooding - video",
-          "summary": "Brazil's south-western state of Mato Grosso do Sul has been hit by flooding of a severity that one resident says he has not witnessed in his 71 years living in the region. Countries across Latin America have been battered by rains during this year’s so-called…",
-          "url": "https://www.theguardian.com/world/video/2026/dec/23/we-are-suffering-parts-of-south-west-brazil-submerged-by-flooding-video",
-          "publisher": "The Guardian",
+          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+          "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "Brazil",
-          "published": "Wed, 23 Dec 2026 15:20:06 GMT"
+          "published": "Wed, 23 Dec 2026 00:36:26 GMT"
         },
         {
-          "title": "Vietnamese teacher leaves home with $383, lands Harvard medical AI role",
-          "summary": "Armed with just VND10 million (US$383) after winning a scholarship to South Korea, a Vietnamese math teacher pivoted into medical AI and is now a postdoctoral researcher at Harvard Medical School.",
-          "url": "https://e.vnexpress.net/news/news/education/vietnamese-teacher-leaves-home-with-383-lands-harvard-medical-ai-role-5158516.html",
+          "title": "Gold prices increase by 0.45%",
+          "summary": "Vietnam gold prices rose 0.45% to VND135.1 million (US$5,197.15) per tael on Thursday.",
+          "url": "https://e.vnexpress.net/news/business/markets/gold-prices-increase-by-0-45-5159679.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 24 Dec 2026 06:03:18 +0700"
+          "published": "Thu, 24 Dec 2026 18:04:58 +0700"
         },
         {
           "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
@@ -3658,51 +3652,46 @@
           "published": "Mon, 14 Dec 2026 14:34:54 GMT"
         },
         {
-          "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-          "summary": "Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.",
-          "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
+          "summary": "Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume The darkness of night is the only reprieve from the infernal Chihuahuan desert summers…",
+          "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+          "publisher": "The Guardian",
           "region": "South & Central America",
-          "published": "Wed, 23 Dec 2026 21:32:01 +0000"
+          "published": "Thu, 24 Dec 2026 12:00:23 GMT"
         },
         {
-          "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-          "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-          "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&amp;at_campaign=rss",
+          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Wed, 23 Dec 2026 00:23:56 GMT"
+          "published": "Wed, 23 Dec 2026 11:09:01 GMT"
         },
         {
-          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-          "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
+          "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no…",
+          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+          "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Wed, 23 Dec 2026 00:36:26 GMT"
+          "published": "Sat, 19 Dec 2026 11:00:36 GMT"
         },
         {
-          "title": "Dollar dips against dong",
-          "summary": "The U.S. dollar weakened against the Vietnamese dong on Wednesday.",
-          "url": "https://e.vnexpress.net/news/business/markets/dollar-dips-against-dong-5159273.html",
+          "title": "Dollar slips 0.23% against dong",
+          "summary": "The U.S. dollar dropped 0.23% to VND26,190 against the Vietnamese dong on Thursday.",
+          "url": "https://e.vnexpress.net/news/business/markets/dollar-slips-0-23-against-dong-5159683.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 23 Dec 2026 14:15:44 +0700"
+          "published": "Thu, 24 Dec 2026 17:56:41 +0700"
         }
       ],
-      "totalTagged": 97,
+      "totalTagged": 101,
       "feedsQueried": 14,
-      "errors": [
-        {
-          "feed": "The Guardian / Americas",
-          "error": "HTTP 403 for https://www.theguardian.com/world/americas/rss"
-        }
-      ],
+      "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-23T23:25:15.366Z",
+      "fetchedAt": "2026-12-24T13:02:59.539Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3717,7 +3706,7 @@
           "publisher": "Fresh Cup",
           "published": "Wed, 23 Dec 2026 14:04:00 +0000",
           "date": "Wed, 23 Dec",
-          "section": "Roasting & retail"
+          "section": "Top stories of the week"
         },
         {
           "headline": "2026 in Review: Big Coffee Got Even Bigger",
@@ -3752,6 +3741,15 @@
           "url": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-southeast/",
           "publisher": "Daily Coffee News",
           "published": "Tue, 22 Dec 2026 13:08:04 +0000",
+          "date": "Tue, 22 Dec",
+          "section": "Roasting & retail"
+        },
+        {
+          "headline": "2026 in Review: 10 Standout New Coffee Shops in the Northeast",
+          "summary": "Two of the more intriguing coffee shop concepts we encountered in New York City this year came from operators with vastly different definitions of growth. In Brooklyn, Field Study Coffee...",
+          "url": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-northeast/",
+          "publisher": "Daily Coffee News",
+          "published": "Tue, 22 Dec 2026 13:07:18 +0000",
           "date": "Tue, 22 Dec",
           "section": "Roasting & retail"
         },
@@ -3799,15 +3797,6 @@
           "published": "Thu, 17 Dec 2026 16:46:34 GMT",
           "date": "Thu, 17 Dec",
           "section": "Top stories of the week"
-        },
-        {
-          "headline": "Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year",
-          "summary": "In a recent live session, Kyle Ramage explained how Black & White Coffee Roasters prices coffee, keeps an efficient roastery, and grows sustainably. The post Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year appeared first on…",
-          "url": "https://freshcup.com/black-whites-kyle-ramage-on-pricing-margins-and-roasting-700000-pounds-a-year/",
-          "publisher": "Fresh Cup",
-          "published": "Thu, 17 Dec 2026 12:44:00 +0000",
-          "date": "Thu, 17 Dec",
-          "section": "Top stories of the week"
         }
       ],
       "errors": [
@@ -3819,7 +3808,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-23T23:25:14.477Z",
+      "fetchedAt": "2026-12-24T13:02:58.658Z",
       "article": {
         "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
         "summary": "Global green coffee exports reached a record 123.91 million 60-kilogram bags in the 2025/26 coffee year, as a surge in robusta shipments more than offset declining arabica exports. The figures...",
@@ -4145,40 +4134,40 @@
   },
   "status": [
     {
-      "source": "weather",
-      "ok": true,
-      "ms": 228
-    },
-    {
       "source": "daily-read",
       "ok": true,
-      "ms": 722
+      "ms": 312
+    },
+    {
+      "source": "weather",
+      "ok": true,
+      "ms": 357
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 1362
-    },
-    {
-      "source": "ico-report",
-      "ok": false,
-      "ms": 1489,
-      "error": "Table 5 (certified stocks) not found"
+      "ms": 723
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1613
+      "ms": 1196
+    },
+    {
+      "source": "ico-report",
+      "ok": false,
+      "ms": 1812,
+      "error": "Table 5 (certified stocks) not found"
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 2115
+      "ms": 2145
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2594
+      "ms": 2740
     }
   ]
 }

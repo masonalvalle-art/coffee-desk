@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:55:22.892Z",
+  "generatedAt": "2026-12-25T23:08:57.801Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -3246,7 +3246,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-25T12:55:20.597Z",
+    "fetchedAt": "2026-12-25T23:08:55.328Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3282,7 +3282,7 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 65.8,
-        "rainForecast7": 1.4,
+        "rainForecast7": 0.8,
         "minForecast7": 19.9,
         "alerts": []
       },
@@ -3305,7 +3305,7 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 31.7,
-        "rainForecast7": 0.3,
+        "rainForecast7": 0,
         "minForecast7": 20.9,
         "alerts": []
       },
@@ -3328,8 +3328,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 10,
-        "rainForecast7": 3.5,
-        "minForecast7": 23.9,
+        "rainForecast7": 2.8,
+        "minForecast7": 24.2,
         "alerts": []
       },
       {
@@ -3350,9 +3350,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 5.7,
-        "rainForecast7": 0.7,
-        "minForecast7": 17.3,
+        "rain14": 5.3,
+        "rainForecast7": 1.3,
+        "minForecast7": 17.5,
         "alerts": []
       },
       {
@@ -3373,9 +3373,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 19.1,
-        "rainForecast7": 3.7,
-        "minForecast7": 13.2,
+        "rain14": 17.9,
+        "rainForecast7": 6.3,
+        "minForecast7": 13.4,
         "alerts": []
       },
       {
@@ -3397,15 +3397,9 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 54.2,
-        "rainForecast7": 58.8,
+        "rainForecast7": 38.8,
         "minForecast7": 17.7,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "59 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "alerts": []
       },
       {
         "key": "antioquia",
@@ -3426,8 +3420,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 10.1,
-        "rainForecast7": 38.3,
-        "minForecast7": 16.7,
+        "rainForecast7": 41.2,
+        "minForecast7": 16.4,
         "alerts": []
       },
       {
@@ -3448,10 +3442,16 @@
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 92.9,
-        "rainForecast7": 44.3,
+        "rain14": 91.5,
+        "rainForecast7": 62.7,
         "minForecast7": 16.6,
-        "alerts": []
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "63 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "lampung",
@@ -3471,14 +3471,14 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 257.8,
-        "rainForecast7": 102.9,
-        "minForecast7": 24.2,
+        "rain14": 255.6,
+        "rainForecast7": 134.2,
+        "minForecast7": 24.3,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "103 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "134 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3500,10 +3500,16 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 5.2,
-        "rainForecast7": 3,
+        "rain14": 5,
+        "rainForecast7": 4.6,
         "minForecast7": 14.7,
-        "alerts": []
+        "alerts": [
+          {
+            "type": "dry",
+            "severity": "watch",
+            "text": "Only 5 mm in the past 14 days — moisture stress."
+          }
+        ]
       },
       {
         "key": "marcala",
@@ -3524,8 +3530,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 22.7,
-        "rainForecast7": 28.2,
-        "minForecast7": 14,
+        "rainForecast7": 24.6,
+        "minForecast7": 12,
         "alerts": []
       },
       {
@@ -3547,13 +3553,13 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 134.3,
-        "rainForecast7": 154.8,
+        "rainForecast7": 176.8,
         "minForecast7": 20.1,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "155 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "177 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3568,7 +3574,7 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-25T12:55:22.643Z",
+      "fetchedAt": "2026-12-25T23:08:57.799Z",
       "lookbackHours": 504,
       "headlines": [
         {
@@ -3604,20 +3610,20 @@
           "published": "Mon, 21 Dec 2026 12:00:34 GMT"
         },
         {
-          "title": "A Christmas of grief for Venezuela families six months after earthquake",
-          "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+          "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods…",
+          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+          "publisher": "The Guardian",
           "region": "South & Central America",
-          "published": "Fri, 25 Dec 2026 08:46:24 +0000"
+          "published": "Thu, 24 Dec 2026 15:23:55 GMT"
         },
         {
-          "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-          "summary": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "We can be heroes: the inspiring people we met around the world in 2026",
+          "summary": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan…",
+          "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
+          "publisher": "The Guardian",
           "region": "East Africa",
-          "published": "Fri, 25 Dec 2026 12:05:27 +0000"
+          "published": "Fri, 25 Dec 2026 13:00:53 GMT"
         },
         {
           "title": "Malaysian tycoon's Yinson secures $3.6B oil-processing vessel contracts",
@@ -3636,14 +3642,6 @@
           "published": "Fri, 25 Dec 2026 14:05:06 +0700"
         },
         {
-          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across…",
-          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-          "publisher": "The Guardian",
-          "region": "Indonesia",
-          "published": "Fri, 04 Dec 2026 14:46:45 GMT"
-        },
-        {
           "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
           "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president…",
           "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
@@ -3652,20 +3650,20 @@
           "published": "Mon, 14 Dec 2026 14:34:54 GMT"
         },
         {
-          "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-          "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-          "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
+          "summary": "Those living in the world’s largest international dark sky reserve worry about the impact on livelihoods and wildlife after the US high court allowed construction to resume The darkness of night is the only reprieve from the infernal Chihuahuan desert summers…",
+          "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+          "publisher": "The Guardian",
           "region": "South & Central America",
-          "published": "Fri, 25 Dec 2026 08:15:01 +0000"
+          "published": "Thu, 24 Dec 2026 12:00:23 GMT"
         },
         {
-          "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-          "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
-          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "The Nairobi roundabout home to 50 churches",
+          "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Fri, 25 Dec 2026 10:04:12 +0000"
+          "published": "Fri, 25 Dec 2026 00:09:13 GMT"
         },
         {
           "title": "'We are suffering': parts of south-west Brazil submerged by flooding - video",
@@ -3682,20 +3680,29 @@
           "publisher": "VnExpress International",
           "region": "Vietnam",
           "published": "Fri, 25 Dec 2026 14:00:00 +0700"
+        },
+        {
+          "title": "England drawn with Morocco for 2027 Women's World Cup",
+          "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
+          "region": "Colombia",
+          "published": "Fri, 11 Dec 2026 17:44:45 GMT"
         }
       ],
-      "totalTagged": 108,
+      "totalTagged": 101,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-25T12:55:21.765Z",
+      "fetchedAt": "2026-12-25T23:08:56.064Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
-        "Fresh Cup"
+        "Fresh Cup",
+        "World Coffee Portal"
       ],
       "items": [
         {
@@ -3741,7 +3748,7 @@
           "publisher": "Daily Coffee News",
           "published": "Wed, 23 Dec 2026 13:43:47 +0000",
           "date": "Wed, 23 Dec",
-          "section": "Roasting & retail"
+          "section": "Top stories of the week"
         },
         {
           "headline": "2026 in Review: Standout New Coffee Shops in the Rockies, Plains and Southwest",
@@ -3780,21 +3787,21 @@
           "section": "Roasting & retail"
         },
         {
+          "headline": "Project Cafe Global 2027",
+          "summary": "Project-Cafe-Global-2027-Brochure.pdf",
+          "url": "https://www.worldcoffeeportal.com/industry-report/project-cafe-global-2027/",
+          "publisher": "World Coffee Portal",
+          "published": "Mon, 21 Dec 2026 14:29:00 GMT",
+          "date": "Mon, 21 Dec",
+          "section": "Roasting & retail"
+        },
+        {
           "headline": "Coffee News Club: December 21st",
           "summary": "The EU’s deforestation law is imminent. Is the coffee industry ready? Plus, wild elephants threaten workers in India, and how coffee could help us as we age. The post Coffee News Club: December 21st appeared first on Fresh Cup .",
           "url": "https://freshcup.com/coffee-news-club-december-21st/",
           "publisher": "Fresh Cup",
           "published": "Mon, 21 Dec 2026 12:57:00 +0000",
           "date": "Mon, 21 Dec",
-          "section": "Top stories of the week"
-        },
-        {
-          "headline": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
-          "summary": "Global green coffee exports reached a record 123.91 million 60-kilogram bags in the 2025/26 coffee year, as a surge in robusta shipments more than offset declining arabica exports. The figures...",
-          "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
-          "publisher": "Daily Coffee News",
-          "published": "Fri, 18 Dec 2026 16:49:29 +0000",
-          "date": "Fri, 18 Dec",
           "section": "Top stories of the week"
         }
       ],
@@ -3807,7 +3814,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-25T12:55:20.726Z",
+      "fetchedAt": "2026-12-25T23:08:55.338Z",
       "article": {
         "title": "Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash",
         "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Rabobank Identifies Potential for Deforestation-Free Coffee...",
@@ -4135,38 +4142,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 204
+      "ms": 248
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 326
+      "ms": 252
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1368
-    },
-    {
-      "source": "arabica-futures",
-      "ok": true,
-      "ms": 2059
-    },
-    {
-      "source": "fx",
-      "ok": true,
-      "ms": 2241
-    },
-    {
-      "source": "origin-wire",
-      "ok": true,
-      "ms": 2249
+      "ms": 980
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 2490,
+      "ms": 1928,
       "error": "Table 5 (certified stocks) not found"
+    },
+    {
+      "source": "arabica-futures",
+      "ok": true,
+      "ms": 2081
+    },
+    {
+      "source": "fx",
+      "ok": true,
+      "ms": 2128
+    },
+    {
+      "source": "origin-wire",
+      "ok": true,
+      "ms": 2719
     }
   ]
 }

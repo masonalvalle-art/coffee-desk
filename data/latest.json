@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:11:13.409Z",
+  "generatedAt": "2026-12-25T12:55:22.892Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,7 +26,7 @@
       "frontMonth": {
         "code": "KCH27",
         "label": "Mar 2027",
-        "close": 293.4,
+        "close": 293.15,
         "volume": 11939
       },
       "rolled": false,
@@ -35,7 +35,7 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 293.4,
+          "close": 293.15,
           "volume": 11939
         },
         {
@@ -47,37 +47,37 @@
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 278.95,
+          "close": 279.2,
           "volume": 2738
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 273.2,
+          "close": 273.65,
           "volume": 729
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 267.1,
+          "close": 267.3,
           "volume": 125
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 262.15,
+          "close": 262.4,
           "volume": 40
         }
       ],
       "quote": {
         "last": 285,
-        "open": 274.20001220703125,
-        "high": 287,
+        "open": 285.25,
+        "high": 287.29998779296875,
         "low": 282.3999938964844,
         "previousClose": 285.70001220703125,
         "change": -0.7,
         "changePct": -0.245,
-        "volume": 8252,
+        "volume": 8709,
         "asOf": "2026-12-24T18:04:50.000Z"
       },
       "bars": [
@@ -2631,15 +2631,15 @@
           "high": 286.1000061035156,
           "low": 274.1000061035156,
           "close": 285.70001220703125,
-          "volume": 6370
+          "volume": 8709
         },
         {
           "date": "2026-12-24",
-          "open": 274.20001220703125,
-          "high": 287,
+          "open": 285.25,
+          "high": 287.29998779296875,
           "low": 282.3999938964844,
           "close": 285,
-          "volume": 8252
+          "volume": 8709
         }
       ],
       "crossCheck": {
@@ -2672,9 +2672,9 @@
           "signal": 0.5574476649037309,
           "histogram": 2.6227080912774055
         },
-        "atr14": 8.32715733000511,
+        "atr14": 8.348585029502877,
         "donchian20": {
-          "high": 287,
+          "high": 287.29998779296875,
           "low": 256.95001220703125,
           "period": 20
         },
@@ -3246,7 +3246,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-24T23:11:11.091Z",
+    "fetchedAt": "2026-12-25T12:55:20.597Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3271,19 +3271,19 @@
         "lat": -21.55,
         "lon": -45.43,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 31.2,
-          "tMin": 19.1,
-          "rain": 0.5,
-          "code": 51,
-          "cloud": 92,
+          "date": "2026-12-24",
+          "tMax": 31.6,
+          "tMin": 19.6,
+          "rain": 0,
+          "code": 3,
+          "cloud": 69,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 71.7,
-        "rainForecast7": 1.8,
-        "minForecast7": 19.6,
+        "rain14": 65.8,
+        "rainForecast7": 1.4,
+        "minForecast7": 19.9,
         "alerts": []
       },
       {
@@ -3294,19 +3294,19 @@
         "lat": -18.94,
         "lon": -46.99,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 31.6,
-          "tMin": 21.1,
-          "rain": 0.3,
-          "code": 51,
-          "cloud": 93,
+          "date": "2026-12-24",
+          "tMax": 32.7,
+          "tMin": 21.4,
+          "rain": 0,
+          "code": 3,
+          "cloud": 49,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 47.1,
-        "rainForecast7": 0,
-        "minForecast7": 21,
+        "rain14": 31.7,
+        "rainForecast7": 0.3,
+        "minForecast7": 20.9,
         "alerts": []
       },
       {
@@ -3317,19 +3317,19 @@
         "lat": -19.39,
         "lon": -40.07,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 33.2,
-          "tMin": 23.6,
-          "rain": 0.3,
-          "code": 51,
-          "cloud": 90,
+          "date": "2026-12-24",
+          "tMax": 33.6,
+          "tMin": 24.1,
+          "rain": 0,
+          "code": 3,
+          "cloud": 54,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 11.4,
-        "rainForecast7": 2.9,
-        "minForecast7": 24.1,
+        "rain14": 10,
+        "rainForecast7": 3.5,
+        "minForecast7": 23.9,
         "alerts": []
       },
       {
@@ -3340,19 +3340,19 @@
         "lat": 12.68,
         "lon": 108.05,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 27.5,
-          "tMin": 19.7,
-          "rain": 0.7,
-          "code": 51,
-          "cloud": 95,
+          "date": "2026-12-24",
+          "tMax": 28.6,
+          "tMin": 21.6,
+          "rain": 0,
+          "code": 3,
+          "cloud": 86,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 5.7,
-        "rainForecast7": 0.3,
-        "minForecast7": 17.4,
+        "rainForecast7": 0.7,
+        "minForecast7": 17.3,
         "alerts": []
       },
       {
@@ -3363,19 +3363,19 @@
         "lat": 11.55,
         "lon": 107.81,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 28.6,
-          "tMin": 16.1,
-          "rain": 1.4,
-          "code": 53,
-          "cloud": 83,
+          "date": "2026-12-24",
+          "tMax": 28.2,
+          "tMin": 18.7,
+          "rain": 0.5,
+          "code": 51,
+          "cloud": 67,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 18.6,
-        "rainForecast7": 9.3,
-        "minForecast7": 13.7,
+        "rain14": 19.1,
+        "rainForecast7": 3.7,
+        "minForecast7": 13.2,
         "alerts": []
       },
       {
@@ -3386,20 +3386,26 @@
         "lat": 1.85,
         "lon": -76.05,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 27.3,
-          "tMin": 17.7,
-          "rain": 1.9,
-          "code": 53,
-          "cloud": 75,
+          "date": "2026-12-24",
+          "tMax": 27.6,
+          "tMin": 18.7,
+          "rain": 2.8,
+          "code": 80,
+          "cloud": 84,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 58.8,
-        "rainForecast7": 28.8,
-        "minForecast7": 18,
-        "alerts": []
+        "rain14": 54.2,
+        "rainForecast7": 58.8,
+        "minForecast7": 17.7,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "59 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "antioquia",
@@ -3409,19 +3415,19 @@
         "lat": 6.25,
         "lon": -75.56,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 28.9,
-          "tMin": 17.8,
+          "date": "2026-12-24",
+          "tMax": 29.5,
+          "tMin": 16.6,
           "rain": 0,
           "code": 45,
-          "cloud": 63,
+          "cloud": 49,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 12,
-        "rainForecast7": 22.1,
-        "minForecast7": 16.6,
+        "rain14": 10.1,
+        "rainForecast7": 38.3,
+        "minForecast7": 16.7,
         "alerts": []
       },
       {
@@ -3432,26 +3438,20 @@
         "lat": 4.63,
         "lon": 96.85,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 23.4,
-          "tMin": 16.9,
-          "rain": 7.8,
-          "code": 80,
-          "cloud": 92,
+          "date": "2026-12-24",
+          "tMax": 26.2,
+          "tMin": 17.5,
+          "rain": 1,
+          "code": 51,
+          "cloud": 82,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 91.9,
-        "rainForecast7": 52.7,
+        "rain14": 92.9,
+        "rainForecast7": 44.3,
         "minForecast7": 16.6,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "53 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "alerts": []
       },
       {
         "key": "lampung",
@@ -3461,24 +3461,24 @@
         "lat": -5.45,
         "lon": 105.27,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 30.3,
-          "tMin": 26.3,
-          "rain": 41.5,
+          "date": "2026-12-24",
+          "tMax": 29.7,
+          "tMin": 25.7,
+          "rain": 20.2,
           "code": 95,
-          "cloud": 91,
+          "cloud": 97,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 237.6,
-        "rainForecast7": 114.2,
+        "rain14": 257.8,
+        "rainForecast7": 102.9,
         "minForecast7": 24.2,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "114 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "103 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3490,26 +3490,20 @@
         "lat": 7.67,
         "lon": 36.83,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 26.3,
-          "tMin": 14.8,
-          "rain": 0,
-          "code": 2,
-          "cloud": 30,
+          "date": "2026-12-24",
+          "tMax": 26,
+          "tMin": 14.5,
+          "rain": 0.5,
+          "code": 51,
+          "cloud": 21,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 4.7,
-        "rainForecast7": 2.5,
-        "minForecast7": 14.5,
-        "alerts": [
-          {
-            "type": "dry",
-            "severity": "watch",
-            "text": "Only 5 mm in the past 14 days — moisture stress."
-          }
-        ]
+        "rain14": 5.2,
+        "rainForecast7": 3,
+        "minForecast7": 14.7,
+        "alerts": []
       },
       {
         "key": "marcala",
@@ -3519,19 +3513,19 @@
         "lat": 14.16,
         "lon": -88.02,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 29.5,
-          "tMin": 14.6,
-          "rain": 0,
-          "code": 45,
-          "cloud": 9,
+          "date": "2026-12-24",
+          "tMax": 28.5,
+          "tMin": 14.1,
+          "rain": 0.9,
+          "code": 51,
+          "cloud": 14,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 22.8,
-        "rainForecast7": 25.8,
-        "minForecast7": 13.2,
+        "rain14": 22.7,
+        "rainForecast7": 28.2,
+        "minForecast7": 14,
         "alerts": []
       },
       {
@@ -3542,24 +3536,24 @@
         "lat": -11.05,
         "lon": -75.33,
         "current": {
-          "date": "2026-12-23",
-          "tMax": 29.3,
-          "tMin": 20.5,
-          "rain": 21.1,
-          "code": 95,
-          "cloud": 81,
+          "date": "2026-12-24",
+          "tMax": 33,
+          "tMin": 21.4,
+          "rain": 6,
+          "code": 80,
+          "cloud": 63,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 132.1,
-        "rainForecast7": 139.2,
-        "minForecast7": 20.3,
+        "rain14": 134.3,
+        "rainForecast7": 154.8,
+        "minForecast7": 20.1,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "139 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "155 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3574,72 +3568,24 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-24T23:11:13.407Z",
+      "fetchedAt": "2026-12-25T12:55:22.643Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "'We are suffering': parts of south-west Brazil submerged by flooding - video",
-          "summary": "Brazil's south-western state of Mato Grosso do Sul has been hit by flooding of a severity that one resident says he has not witnessed in his 71 years living in the region. Countries across Latin America have been battered by rains during this year’s so-called…",
-          "url": "https://www.theguardian.com/world/video/2026/dec/23/we-are-suffering-parts-of-south-west-brazil-submerged-by-flooding-video",
+          "title": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
+          "summary": "Street party bands inspired by the classic British music stars have been multiplying in recent years The unmistakable two-note bass line from David Bowie and Queen’s Under Pressure filled the auditorium in downtown Rio. But when the drums kicked in, it wasn’t…",
+          "url": "https://www.theguardian.com/world/2026/dec/25/brazil-carnival-groups-british-invasion-queen-bowie-beatles-blocos",
           "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Wed, 23 Dec 2026 15:20:06 GMT"
+          "published": "Fri, 25 Dec 2026 08:00:47 GMT"
         },
         {
-          "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
-          "summary": "Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ response Index on Censorship said it had been blocked in Vietnam and Turkey after publishing its “tyrant of the year” list and had faced threats that…",
-          "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
-          "publisher": "The Guardian",
-          "region": "Vietnam",
-          "published": "Thu, 24 Dec 2026 18:00:30 GMT"
-        },
-        {
-          "title": "Jakarta, Kuala Lumpur among world’s cheapest major cities for apartment rent",
-          "summary": "Jakarta and Kuala Lumpur had the second- and third-lowest apartment rents among 48 major cities in a recent study.",
-          "url": "https://e.vnexpress.net/news/business/economy/jakarta-kuala-lumpur-among-world-s-cheapest-major-cities-for-apartment-rent-5157111.html",
-          "publisher": "VnExpress International",
-          "region": "Indonesia",
-          "published": "Fri, 18 Dec 2026 07:03:02 +0700"
-        },
-        {
-          "title": "Could bacteria found on a mango tree help clean up air pollution?",
-          "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is…",
-          "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
-          "publisher": "The Guardian",
-          "region": "Colombia",
-          "published": "Mon, 21 Dec 2026 12:00:34 GMT"
-        },
-        {
-          "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-          "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "region": "South & Central America",
-          "published": "Thu, 24 Dec 2026 16:36:17 +0000"
-        },
-        {
-          "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-          "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-          "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "region": "East Africa",
-          "published": "Thu, 24 Dec 2026 18:01:52 +0000"
-        },
-        {
-          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-          "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
-          "region": "Brazil",
-          "published": "Wed, 23 Dec 2026 00:36:26 GMT"
-        },
-        {
-          "title": "Thousands pack churches as Christmas Eve crowds fill Vietnam's streets",
-          "summary": "Thousands of residents and tourists poured into churches and downtown streets in Ho Chi Minh City and Hanoi on Thursday evening to celebrate Christmas Eve.",
-          "url": "https://e.vnexpress.net/photo/news/thousands-pack-churches-as-christmas-eve-crowds-fill-vietnams-streets-5159911.html",
+          "title": "Vietnamese billionaires grow $12.6B richer in 2026",
+          "summary": "The combined net worth of Vietnam’s billionaires has increased by US$12.6 billion, or 32%, this year, driven largely by the growing fortune of the country’s richest man, Pham Nhat Vuong, and the addition of two female billionaires.",
+          "url": "https://e.vnexpress.net/news/business/billionaires/vietnamese-billionaires-grow-12-6b-richer-in-2026-5160052.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 24 Dec 2026 21:10:38 +0700"
+          "published": "Fri, 25 Dec 2026 16:21:13 +0700"
         },
         {
           "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
@@ -3650,6 +3596,54 @@
           "published": "Sat, 12 Dec 2026 19:00:43 GMT"
         },
         {
+          "title": "Could bacteria found on a mango tree help clean up air pollution?",
+          "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is…",
+          "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
+          "publisher": "The Guardian",
+          "region": "Colombia",
+          "published": "Mon, 21 Dec 2026 12:00:34 GMT"
+        },
+        {
+          "title": "A Christmas of grief for Venezuela families six months after earthquake",
+          "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "region": "South & Central America",
+          "published": "Fri, 25 Dec 2026 08:46:24 +0000"
+        },
+        {
+          "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+          "summary": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "region": "East Africa",
+          "published": "Fri, 25 Dec 2026 12:05:27 +0000"
+        },
+        {
+          "title": "Malaysian tycoon's Yinson secures $3.6B oil-processing vessel contracts",
+          "summary": "Yinson Production, part of Malaysian tycoon Lim Han Weng's Yinson Holdings, has clinched contracts worth RM15 billion (US$3.6 billion) to build, sell and operate an oil-processing ship for Brazil's Petrobras.",
+          "url": "https://e.vnexpress.net/news/business/companies/malaysian-tycoon-s-yinson-secures-3-6b-oil-processing-vessel-contracts-5160064.html",
+          "publisher": "VnExpress International",
+          "region": "Brazil",
+          "published": "Fri, 25 Dec 2026 10:36:43 +0700"
+        },
+        {
+          "title": "Woman dies after abdominal liposuction at Hanoi hospital",
+          "summary": "A 35-year-old woman has died following abdominal liposuction at Ha Thanh General Hospital in Hanoi, prompting the Ministry of Health to order an urgent investigation.",
+          "url": "https://e.vnexpress.net/news/news/woman-dies-after-abdominal-liposuction-at-hanoi-hospital-5160158.html",
+          "publisher": "VnExpress International",
+          "region": "Vietnam",
+          "published": "Fri, 25 Dec 2026 14:05:06 +0700"
+        },
+        {
+          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across…",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "publisher": "The Guardian",
+          "region": "Indonesia",
+          "published": "Fri, 04 Dec 2026 14:46:45 GMT"
+        },
+        {
           "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
           "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president…",
           "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
@@ -3658,51 +3652,46 @@
           "published": "Mon, 14 Dec 2026 14:34:54 GMT"
         },
         {
-          "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-          "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods…",
-          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-          "publisher": "The Guardian",
+          "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+          "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
+          "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Thu, 24 Dec 2026 15:23:55 GMT"
+          "published": "Fri, 25 Dec 2026 08:15:01 +0000"
         },
         {
-          "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-          "summary": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
-          "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+          "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+          "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
           "publisher": "Al Jazeera",
           "region": "East Africa",
-          "published": "Thu, 24 Dec 2026 16:57:21 +0000"
+          "published": "Fri, 25 Dec 2026 10:04:12 +0000"
         },
         {
-          "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-          "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no…",
-          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+          "title": "'We are suffering': parts of south-west Brazil submerged by flooding - video",
+          "summary": "Brazil's south-western state of Mato Grosso do Sul has been hit by flooding of a severity that one resident says he has not witnessed in his 71 years living in the region. Countries across Latin America have been battered by rains during this year’s so-called…",
+          "url": "https://www.theguardian.com/world/video/2026/dec/23/we-are-suffering-parts-of-south-west-brazil-submerged-by-flooding-video",
           "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Sat, 19 Dec 2026 11:00:36 GMT"
+          "published": "Wed, 23 Dec 2026 15:20:06 GMT"
         },
         {
-          "title": "Vietnam eases travel restrictions on tax debtors",
-          "summary": "Many individuals with outstanding tax obligations have had their exit bans lifted, even though their cases have yet to be fully resolved.",
-          "url": "https://e.vnexpress.net/news/business/economy/vietnam-eases-travel-restrictions-on-tax-debtors-5159812.html",
+          "title": "Focus Media expands Vietnam elevator ad network to over 19,000 screens",
+          "summary": "Focus Media has expanded its elevator advertising network to more than 19,000 screens across four Vietnamese cities, investing in display technology, remote content management and interactive advertising.",
+          "url": "https://e.vnexpress.net/news/business/focus-media-expands-vietnam-elevator-ad-network-to-over-19-000-screens-5159861.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 24 Dec 2026 18:05:12 +0700"
+          "published": "Fri, 25 Dec 2026 14:00:00 +0700"
         }
       ],
-      "totalTagged": 97,
+      "totalTagged": 108,
       "feedsQueried": 14,
-      "errors": [
-        {
-          "feed": "The Guardian / Africa",
-          "error": "HTTP 403 for https://www.theguardian.com/world/africa/rss"
-        }
-      ],
+      "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-24T23:11:12.047Z",
+      "fetchedAt": "2026-12-25T12:55:21.765Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3818,7 +3807,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-24T23:11:11.150Z",
+      "fetchedAt": "2026-12-25T12:55:20.726Z",
       "article": {
         "title": "Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash",
         "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Rabobank Identifies Potential for Deforestation-Free Coffee...",
@@ -4146,38 +4135,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 247
+      "ms": 204
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 300
+      "ms": 326
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1199
-    },
-    {
-      "source": "ico-report",
-      "ok": false,
-      "ms": 1428,
-      "error": "Table 5 (certified stocks) not found"
-    },
-    {
-      "source": "fx",
-      "ok": true,
-      "ms": 1438
+      "ms": 1368
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 2153
+      "ms": 2059
+    },
+    {
+      "source": "fx",
+      "ok": true,
+      "ms": 2241
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2562
+      "ms": 2249
+    },
+    {
+      "source": "ico-report",
+      "ok": false,
+      "ms": 2490,
+      "error": "Table 5 (certified stocks) not found"
     }
   ]
 }

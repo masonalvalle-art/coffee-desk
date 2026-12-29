@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:02:58.309Z",
+  "generatedAt": "2026-12-29T14:22:33.531Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCH27",
         "label": "Mar 2027",
-        "close": 287.8,
-        "volume": 10590
+        "close": 284.45,
+        "volume": 4879
       },
       "rolled": false,
       "mostActive": "KCH27",
@@ -35,60 +35,52 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 287.8,
-          "volume": 10590
+          "close": 284.45,
+          "volume": 4879
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 279.55,
-          "volume": 4503
+          "close": 275.8,
+          "volume": 1793
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 273.9,
-          "volume": 1855
+          "close": 269.7,
+          "volume": 605
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 268.5,
-          "volume": 1049
+          "close": 264.35,
+          "volume": 180
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 262.5,
-          "volume": 362
+          "close": 258.05,
+          "volume": 38
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
           "close": 257.85,
-          "volume": 56
+          "volume": 3
         }
       ],
       "quote": {
-        "last": 279.3,
-        "open": 283.3500061035156,
-        "high": 283.54998779296875,
-        "low": 277.70001220703125,
-        "previousClose": 285,
-        "change": -5.7,
-        "changePct": -2,
-        "volume": 0,
-        "asOf": "2026-12-28T18:29:55.000Z"
+        "last": 276,
+        "open": 281.3500061035156,
+        "high": 281.8999938964844,
+        "low": 274.75,
+        "previousClose": 279.54998779296875,
+        "change": -3.55,
+        "changePct": -1.27,
+        "volume": 1723,
+        "asOf": "2026-12-29T14:02:10.000Z"
       },
       "bars": [
-        {
-          "date": "2025-09-19",
-          "open": 289.5,
-          "high": 289.5,
-          "low": 279.1000061035156,
-          "close": 286.5,
-          "volume": 160
-        },
         {
           "date": "2025-09-22",
           "open": 287.45001220703125,
@@ -2631,22 +2623,30 @@
           "high": 287.29998779296875,
           "low": 282.3999938964844,
           "close": 285,
-          "volume": 0
+          "volume": 8252
         },
         {
           "date": "2026-12-28",
           "open": 283.3500061035156,
           "high": 283.54998779296875,
           "low": 277.70001220703125,
-          "close": 279.29998779296875,
-          "volume": 0
+          "close": 279.54998779296875,
+          "volume": 8252
+        },
+        {
+          "date": "2026-12-29",
+          "open": 281.3500061035156,
+          "high": 281.8999938964844,
+          "low": 274.75,
+          "close": 276,
+          "volume": 1723
         }
       ],
       "crossCheck": {
-        "tradingView": 279.55,
-        "yahoo": 279.3,
-        "diff": 0.25,
-        "diffPct": 0.09,
+        "tradingView": 275.8,
+        "yahoo": 276,
+        "diff": -0.2,
+        "diffPct": -0.072,
         "agree": true
       },
       "sources": [
@@ -2662,17 +2662,17 @@
         }
       ],
       "technicals": {
-        "observations": 502,
-        "sma20": 268.8100021362305,
-        "sma50": 271.60100219726564,
-        "sma200": 274.13724952697754,
-        "rsi14": 57.371103633907346,
+        "observations": 503,
+        "sma20": 269.4975021362305,
+        "sma50": 271.3160021972656,
+        "sma200": 274.2057495880127,
+        "rsi14": 54.04204987480439,
         "macd": {
-          "line": 3.3696998960248834,
-          "signal": 1.1198981111279616,
-          "histogram": 2.249801784896922
+          "line": 3.2319527139006823,
+          "signal": 1.545499914873397,
+          "histogram": 1.6864527990272853
         },
-        "atr14": 8.273685226893296,
+        "atr14": 8.193421560435516,
         "donchian20": {
           "high": 287.29998779296875,
           "low": 256.95001220703125,
@@ -2681,30 +2681,30 @@
         "levels": {
           "support": [
             {
-              "price": 279.1000061035156,
-              "date": "2025-09-19"
-            },
-            {
               "price": 273.3999938964844,
               "date": "2026-10-12"
             },
             {
               "price": 273.3500061035156,
               "date": "2025-03-27"
+            },
+            {
+              "price": 267.5,
+              "date": "2026-02-06"
             }
           ],
           "resistance": [
             {
+              "price": 277.1499938964844,
+              "date": "2026-11-17"
+            },
+            {
+              "price": 278.29998779296875,
+              "date": "2026-03-26"
+            },
+            {
               "price": 280,
               "date": "2026-03-09"
-            },
-            {
-              "price": 280.20001220703125,
-              "date": "2026-04-24"
-            },
-            {
-              "price": 282.3999938964844,
-              "date": "2025-03-05"
             }
           ]
         },
@@ -2713,10 +2713,10 @@
           "low": 226.25
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
-        "basis": "502 daily bars for KCK27"
+        "basis": "503 daily bars for KCK27"
       },
       "barsPublished": 320,
-      "barsAnalysed": 502
+      "barsAnalysed": 503
     }
   },
   "fx": {
@@ -3246,7 +3246,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-29T02:02:56.535Z",
+    "fetchedAt": "2026-12-29T14:22:30.826Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3281,9 +3281,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 49.3,
-        "rainForecast7": 19.5,
-        "minForecast7": 20.4,
+        "rain14": 49,
+        "rainForecast7": 17.3,
+        "minForecast7": 20.2,
         "alerts": []
       },
       {
@@ -3304,9 +3304,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 24.2,
-        "rainForecast7": 3.3,
-        "minForecast7": 20.7,
+        "rain14": 21.7,
+        "rainForecast7": 16.7,
+        "minForecast7": 20.5,
         "alerts": []
       },
       {
@@ -3327,10 +3327,16 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 5.7,
-        "rainForecast7": 7.7,
-        "minForecast7": 24.3,
-        "alerts": []
+        "rain14": 4.4,
+        "rainForecast7": 9.8,
+        "minForecast7": 24.2,
+        "alerts": [
+          {
+            "type": "dry",
+            "severity": "watch",
+            "text": "Only 4 mm in the past 14 days — moisture stress."
+          }
+        ]
       },
       {
         "key": "dak-lak",
@@ -3351,7 +3357,7 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 4,
-        "rainForecast7": 0.6,
+        "rainForecast7": 0.3,
         "minForecast7": 17.3,
         "alerts": [
           {
@@ -3380,7 +3386,7 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 8.1,
-        "rainForecast7": 5.5,
+        "rainForecast7": 7.9,
         "minForecast7": 15.1,
         "alerts": []
       },
@@ -3395,16 +3401,16 @@
           "date": "2026-12-28",
           "tMax": 27.6,
           "tMin": 19.7,
-          "rain": 6.6,
+          "rain": 6.8,
           "code": 81,
           "cloud": 91,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 59,
-        "rainForecast7": 44,
-        "minForecast7": 17.2,
+        "rain14": 57.1,
+        "rainForecast7": 47.5,
+        "minForecast7": 18.2,
         "alerts": []
       },
       {
@@ -3420,14 +3426,14 @@
           "tMin": 18.8,
           "rain": 5.1,
           "code": 81,
-          "cloud": 51,
+          "cloud": 54,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 13.9,
-        "rainForecast7": 22,
-        "minForecast7": 16.4,
+        "rainForecast7": 20.8,
+        "minForecast7": 17.1,
         "alerts": []
       },
       {
@@ -3449,13 +3455,13 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 101.3,
-        "rainForecast7": 61.3,
-        "minForecast7": 16.8,
+        "rainForecast7": 64.4,
+        "minForecast7": 16.7,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "61 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "64 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3478,13 +3484,13 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 316.6,
-        "rainForecast7": 67.1,
-        "minForecast7": 24.4,
+        "rainForecast7": 68.5,
+        "minForecast7": 24.3,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "67 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "69 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3507,8 +3513,8 @@
         "condition": "dry",
         "conditionLabel": "Clear / dry",
         "rain14": 7.2,
-        "rainForecast7": 4.4,
-        "minForecast7": 14.9,
+        "rainForecast7": 8.8,
+        "minForecast7": 15,
         "alerts": []
       },
       {
@@ -3522,16 +3528,16 @@
           "date": "2026-12-28",
           "tMax": 20,
           "tMin": 15.1,
-          "rain": 3,
+          "rain": 3.2,
           "code": 53,
           "cloud": 100,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 39.2,
-        "rainForecast7": 9.9,
-        "minForecast7": 9.5,
+        "rain14": 39.4,
+        "rainForecast7": 9.7,
+        "minForecast7": 11.4,
         "alerts": []
       },
       {
@@ -3544,22 +3550,22 @@
         "current": {
           "date": "2026-12-28",
           "tMax": 24.6,
-          "tMin": 21.3,
-          "rain": 26.5,
+          "tMin": 21,
+          "rain": 31,
           "code": 81,
           "cloud": 100,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 228.2,
-        "rainForecast7": 96.5,
-        "minForecast7": 20.7,
+        "rain14": 227.4,
+        "rainForecast7": 138,
+        "minForecast7": 20.6,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "97 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "138 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3574,32 +3580,32 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-29T02:02:58.265Z",
+      "fetchedAt": "2026-12-29T14:22:33.530Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-          "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s…",
-          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
-          "publisher": "The Guardian",
+          "title": "Brazil’s corporate defaults reach highest level in a decade",
+          "summary": "Elevated interest rates put pressure on companies",
+          "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "Brazil",
-          "published": "Mon, 28 Dec 2026 18:00:26 GMT"
+          "published": "Tue, 29 Dec 2026 11:00:02 GMT"
         },
         {
-          "title": "HCMC's 100-year plan to ease downtown congestion",
-          "summary": "To reduce traffic entering its downtown area, Ho Chi Minh City's master plan, with a 100-year vision, proposes a transport network extending in multiple directions so vehicles no longer have to pass through the urban core.",
-          "url": "https://e.vnexpress.net/news/traffic/hcmcs-100-year-plan-to-ease-downtown-congestion-5160891.html",
+          "title": "Vietnamese twin brothers secure fully funded US PhD scholarships before university graduation",
+          "summary": "A pair of twin brothers in Ho Chi Minh City secured fully funded PhD scholarships in computer engineering at the University of Houston in the U.S. even before receiving their university degrees with distinction.",
+          "url": "https://e.vnexpress.net/news/news/education/vietnamese-twin-brothers-secure-fully-funded-us-phd-scholarships-before-university-graduation-5160932.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Tue, 29 Dec 2026 06:00:32 +0700"
+          "published": "Tue, 29 Dec 2026 19:31:00 +0700"
         },
         {
-          "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day – video",
-          "summary": "CCTV footage captured the moment a landslide crashed down a hillside in the Indonesian province of West Sumatra. The country's National Disaster Management Agency confirmed the Christmas Day landslide, which was accompanied by flooding in the area of Mandeh…",
-          "url": "https://www.theguardian.com/world/video/2026/dec/27/landslide-indonesia-hillside-collapse-christmas-day-video",
-          "publisher": "The Guardian",
+          "title": "Indonesia levy on miners’ profits hits shares",
+          "summary": "President Prabowo Subianto has sought to squeeze commodities export industries for state revenue",
+          "url": "https://www.ft.com/content/e8cc4d48-c9f2-4b89-bcbe-70c8c79df759?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "Indonesia",
-          "published": "Sun, 27 Dec 2026 14:41:33 GMT"
+          "published": "Tue, 29 Dec 2026 08:30:07 GMT"
         },
         {
           "title": "Could bacteria found on a mango tree help clean up air pollution?",
@@ -3610,44 +3616,44 @@
           "published": "Mon, 21 Dec 2026 12:00:34 GMT"
         },
         {
-          "title": "How Trump’s Cuba campaign unfolded",
-          "summary": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
-          "url": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "Eating 12 grapes for good luck in 2027? Inside New Year’s Eve rituals tied to Venezuelan culture",
+          "summary": "Venezuelans in the US connect to their homeland through various superstitions on the last night of the year Harianned Chaurel has long rung in the new year by wearing yellow underwear beneath new clothes and shoes. In her Venezuelan culture, people wear…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/venezuelan-new-years-eve-rituals",
+          "publisher": "The Guardian",
           "region": "South & Central America",
-          "published": "Mon, 28 Dec 2026 21:35:27 GMT"
+          "published": "Tue, 29 Dec 2026 12:00:51 GMT"
         },
         {
-          "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-          "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+          "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+          "summary": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
           "publisher": "Al Jazeera",
           "region": "East Africa",
-          "published": "Mon, 28 Dec 2026 19:57:42 +0000"
+          "published": "Tue, 29 Dec 2026 11:55:12 +0000"
         },
         {
-          "title": "Was 2026 the beginning of a progressive revival? – video",
-          "summary": "In Brazil, Israel, Serbia and the US, pivotal elections in the autumn saw a surge in the success of grassroots activism pushing back against authoritarianism. A few months earlier, Viktor Orbán was ousted as the nationalist leader of Hungary. These fragile…",
-          "url": "https://www.theguardian.com/world/video/2026/dec/23/was-2026-the-beginning-of-a-progressive-revival-video",
+          "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+          "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s…",
+          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
           "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Sun, 27 Dec 2026 09:11:36 GMT"
+          "published": "Mon, 28 Dec 2026 18:00:26 GMT"
         },
         {
-          "title": "Vietnam calls for immediate cessation of military operations targeting Cuba",
-          "summary": "Vietnam calls for an immediate end to military operations targeting Cuba, the prevention of any escalation in tensions and conflict, and the resolution of disagreements through peaceful means, on the basis of respect for international law and the United…",
-          "url": "https://e.vnexpress.net/news/news/politics/vietnam-calls-for-immediate-cessation-of-military-operations-targeting-cuba-5161227.html",
+          "title": "Vietnamese private university earns same Singapore work visa points as Harvard",
+          "summary": "Graduates of three Vietnamese universities will keep earning half of the 40 points needed for a Singapore Employment Pass under an updated list that takes effect on Friday.",
+          "url": "https://e.vnexpress.net/news/news/education/vietnamese-private-university-earns-same-singapore-work-visa-points-as-harvard-5161230.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Mon, 28 Dec 2026 21:18:37 +0700"
+          "published": "Tue, 29 Dec 2026 17:29:00 +0700"
         },
         {
-          "title": "Indonesia pushes ahead with first floating nuclear plant project",
-          "summary": "Indonesia is ramping up human resource preparation for its floating nuclear power plant project in the eastern part of the country, scheduled to go into operation in 2032 with technological and expert support from Russia.",
-          "url": "https://e.vnexpress.net/news/news/indonesia-pushes-ahead-with-first-floating-nuclear-plant-project-5160645.html",
-          "publisher": "VnExpress International",
+          "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day – video",
+          "summary": "CCTV footage captured the moment a landslide crashed down a hillside in the Indonesian province of West Sumatra. The country's National Disaster Management Agency confirmed the Christmas Day landslide, which was accompanied by flooding in the area of Mandeh…",
+          "url": "https://www.theguardian.com/world/video/2026/dec/27/landslide-indonesia-hillside-collapse-christmas-day-video",
+          "publisher": "The Guardian",
           "region": "Indonesia",
-          "published": "Sun, 27 Dec 2026 09:56:56 +0700"
+          "published": "Sun, 27 Dec 2026 14:41:33 GMT"
         },
         {
           "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
@@ -3658,52 +3664,61 @@
           "published": "Mon, 14 Dec 2026 14:34:54 GMT"
         },
         {
-          "title": "Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
-          "summary": "The US president is pursuing another Venezuela-style takeover, ignoring the reality on the ground and his own weakened position In The Godfather Part II, the mafia boss Michael Corleone visits Havana in 1958 with a view to expanding his criminal empire. The…",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
-          "publisher": "The Guardian",
+          "title": "Tempted to keep the holiday going — in Costa Rica?",
+          "summary": "The owners of an ‘if you know you know’ hotel in a surf spot have bought a 37-acre pocket of land to create a 49-eco-villa community embedded in the tropical canopy",
+          "url": "https://www.ft.com/content/84026622-55ce-4a20-af1d-e1e422f0e2b2",
+          "publisher": "Financial Times",
           "region": "South & Central America",
-          "published": "Mon, 28 Dec 2026 13:05:23 GMT"
+          "published": "Tue, 29 Dec 2026 05:00:03 GMT"
         },
         {
-          "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
-          "summary": "The diplomatic row comes amid escalating fighting along the border between the two countries.",
-          "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&amp;at_campaign=rss",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&amp;at_campaign=rss",
           "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Mon, 28 Dec 2026 06:34:34 GMT"
+          "published": "Tue, 29 Dec 2026 11:22:35 GMT"
         },
         {
-          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-          "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
+          "title": "Was 2026 the beginning of a progressive revival? – video",
+          "summary": "In Brazil, Israel, Serbia and the US, pivotal elections in the autumn saw a surge in the success of grassroots activism pushing back against authoritarianism. A few months earlier, Viktor Orbán was ousted as the nationalist leader of Hungary. These fragile…",
+          "url": "https://www.theguardian.com/world/video/2026/dec/23/was-2026-the-beginning-of-a-progressive-revival-video",
+          "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Sat, 26 Dec 2026 12:10:29 GMT"
+          "published": "Sun, 27 Dec 2026 09:11:36 GMT"
         },
         {
-          "title": "Gold prices decline",
-          "summary": "Vietnam's gold prices fell on Monday as the metal dropped over 1% on global markets.",
-          "url": "https://e.vnexpress.net/news/business/markets/gold-prices-decline-5160991.html",
+          "title": "Mekong Delta projects link lotus and shrimp farming to ecosystem restoration",
+          "summary": "Two Mekong Delta projects are helping farmers diversify incomes through lotus cultivation and sustainable aquaculture while improving floodwater retention and restoring coastal mangroves.",
+          "url": "https://e.vnexpress.net/news/business/mekong-delta-projects-link-lotus-and-shrimp-farming-to-ecosystem-restoration-5161522.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Mon, 28 Dec 2026 13:01:08 +0700"
+          "published": "Tue, 29 Dec 2026 16:30:00 +0700"
         }
       ],
-      "totalTagged": 108,
+      "totalTagged": 106,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-29T02:02:57.698Z",
+      "fetchedAt": "2026-12-29T14:22:31.869Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
         "Fresh Cup"
       ],
       "items": [
+        {
+          "headline": "The EU’s Deforestation Law Takes Effect Tomorrow. Is Coffee Ready?",
+          "summary": "The EU’s deforestation regulation requires importers to prove their coffee hasn’t contributed to deforestation. Exporters are ready, but many suppliers are not. The post The EU’s Deforestation Law Takes Effect Tomorrow. Is Coffee Ready? appeared first on…",
+          "url": "https://freshcup.com/the-eus-deforestation-law-takes-effect-tomorrow-is-coffee-ready/",
+          "publisher": "Fresh Cup",
+          "published": "Tue, 29 Dec 2026 13:02:00 +0000",
+          "date": "Tue, 29 Dec",
+          "section": "Top stories of the week"
+        },
         {
           "headline": "2026 in Review: Coffee Grinding Gets Increasingly Specialized",
           "summary": "Among makers of coffee grinding equipment around the world in 2026, an apparent consensus emerged: One size no longer fits all. Whether through modularity or hyperspecificity, several new grinders this...",
@@ -3747,7 +3762,7 @@
           "publisher": "Fresh Cup",
           "published": "Mon, 28 Dec 2026 13:00:00 +0000",
           "date": "Mon, 28 Dec",
-          "section": "Top stories of the week"
+          "section": "Roasting & retail"
         },
         {
           "headline": "2026 in Review: New Commercial Espresso and Brewing Equipment",
@@ -3793,15 +3808,6 @@
           "published": "Wed, 23 Dec 2026 13:43:47 +0000",
           "date": "Wed, 23 Dec",
           "section": "Roasting & retail"
-        },
-        {
-          "headline": "2026 in Review: Standout New Coffee Shops in the Rockies, Plains and Southwest",
-          "summary": "Expansion was the name of the game for a number of established independent specialty coffee purveyors in the Plains, Rockies and Southwestern United States this year. While every new location...",
-          "url": "https://dailycoffeenews.com/2026/12/23/2026-in-review-standout-new-coffee-shops-in-the-rockies-plains-and-southwest/",
-          "publisher": "Daily Coffee News",
-          "published": "Wed, 23 Dec 2026 13:41:40 +0000",
-          "date": "Wed, 23 Dec",
-          "section": "Roasting & retail"
         }
       ],
       "errors": [
@@ -3813,7 +3819,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-29T02:02:57.139Z",
+      "fetchedAt": "2026-12-29T14:22:30.964Z",
       "article": {
         "title": "Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash",
         "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Rabobank Identifies Potential for Deforestation-Free Coffee...",
@@ -4141,38 +4147,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 236
+      "ms": 278
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 832
-    },
-    {
-      "source": "ico-report",
-      "ok": false,
-      "ms": 1234,
-      "error": "Table 5 (certified stocks) not found"
+      "ms": 411
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1394
+      "ms": 1318
+    },
+    {
+      "source": "ico-report",
+      "ok": false,
+      "ms": 1838,
+      "error": "Table 5 (certified stocks) not found"
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 1850
-    },
-    {
-      "source": "origin-wire",
-      "ok": true,
-      "ms": 1965
+      "ms": 2221
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 2067
+      "ms": 2265
+    },
+    {
+      "source": "origin-wire",
+      "ok": true,
+      "ms": 2981
     }
   ]
 }

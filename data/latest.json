@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:53:15.844Z",
+  "generatedAt": "2026-12-30T13:30:21.828Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCH27",
         "label": "Mar 2027",
-        "close": 282.05,
-        "volume": 12059
+        "close": 282.4,
+        "volume": 3131
       },
       "rolled": false,
       "mostActive": "KCH27",
@@ -35,60 +35,52 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 282.05,
-          "volume": 12059
+          "close": 282.4,
+          "volume": 3131
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 273.75,
-          "volume": 5506
+          "close": 273.95,
+          "volume": 927
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 268.4,
-          "volume": 2341
+          "close": 268.35,
+          "volume": 357
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 263.25,
-          "volume": 673
+          "close": 263.1,
+          "volume": 145
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 257.6,
-          "volume": 130
+          "close": 256.45,
+          "volume": 42
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 253.15,
-          "volume": 28
+          "close": 251.75,
+          "volume": 23
         }
       ],
       "quote": {
-        "last": 273.75,
-        "open": 281.3500061035156,
-        "high": 281.8999938964844,
-        "low": 273.29998779296875,
-        "previousClose": 279.54998779296875,
-        "change": -5.8,
-        "changePct": -2.075,
-        "volume": 5506,
-        "asOf": "2026-12-29T18:29:58.000Z"
+        "last": 272.55,
+        "open": 275.29998779296875,
+        "high": 275.29998779296875,
+        "low": 271.04998779296875,
+        "previousClose": 274.3999938964844,
+        "change": -1.85,
+        "changePct": -0.674,
+        "volume": 882,
+        "asOf": "2026-12-30T13:09:57.000Z"
       },
       "bars": [
-        {
-          "date": "2025-09-22",
-          "open": 287.45001220703125,
-          "high": 287.45001220703125,
-          "low": 287.45001220703125,
-          "close": 287.45001220703125,
-          "volume": 38
-        },
         {
           "date": "2025-09-23",
           "open": 291.20001220703125,
@@ -2631,22 +2623,30 @@
           "high": 283.54998779296875,
           "low": 277.70001220703125,
           "close": 279.54998779296875,
-          "volume": 8252
+          "volume": 4503
         },
         {
           "date": "2026-12-29",
           "open": 281.3500061035156,
           "high": 281.8999938964844,
-          "low": 273.29998779296875,
-          "close": 273.75,
-          "volume": 5506
+          "low": 273.20001220703125,
+          "close": 274.3999938964844,
+          "volume": 4503
+        },
+        {
+          "date": "2026-12-30",
+          "open": 275.29998779296875,
+          "high": 275.29998779296875,
+          "low": 271.04998779296875,
+          "close": 272.54998779296875,
+          "volume": 882
         }
       ],
       "crossCheck": {
-        "tradingView": 273.75,
-        "yahoo": 273.75,
-        "diff": 0,
-        "diffPct": 0,
+        "tradingView": 273.95,
+        "yahoo": 272.55,
+        "diff": 1.4,
+        "diffPct": 0.514,
         "agree": true
       },
       "sources": [
@@ -2662,35 +2662,35 @@
         }
       ],
       "technicals": {
-        "observations": 503,
-        "sma20": 269.38500213623047,
-        "sma50": 271.2710021972656,
-        "sma200": 274.1944995880127,
-        "rsi14": 51.99596484081117,
+        "observations": 504,
+        "sma20": 270.1500015258789,
+        "sma50": 270.78600158691404,
+        "sma200": 274.22924949645994,
+        "rsi14": 50.84745493018141,
         "macd": {
-          "line": 3.052465534413443,
-          "signal": 1.509602478975949,
-          "histogram": 1.542863055437494
+          "line": 2.697815209748569,
+          "signal": 1.7555412435243531,
+          "histogram": 0.9422739662242159
         },
-        "atr14": 8.296993860937748,
+        "atr14": 8.014553904631928,
         "donchian20": {
           "high": 287.29998779296875,
-          "low": 256.95001220703125,
+          "low": 257.45001220703125,
           "period": 20
         },
         "levels": {
           "support": [
             {
-              "price": 273.3999938964844,
-              "date": "2026-10-12"
-            },
-            {
-              "price": 273.3500061035156,
-              "date": "2025-03-27"
-            },
-            {
               "price": 267.5,
               "date": "2026-02-06"
+            },
+            {
+              "price": 262.79998779296875,
+              "date": "2025-04-07"
+            },
+            {
+              "price": 260.1499938964844,
+              "date": "2026-09-23"
             }
           ],
           "resistance": [
@@ -2713,10 +2713,10 @@
           "low": 226.25
         },
         "method": "Wilder RSI(14); MACD(12,26,9) on EMA; ATR(14); pivots = 5-bar swing highs/lows; Donchian(20).",
-        "basis": "503 daily bars for KCK27"
+        "basis": "504 daily bars for KCK27"
       },
       "barsPublished": 320,
-      "barsAnalysed": 503
+      "barsAnalysed": 504
     }
   },
   "fx": {
@@ -3246,7 +3246,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-29T23:53:13.902Z",
+    "fetchedAt": "2026-12-30T13:30:19.222Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3271,19 +3271,19 @@
         "lat": -21.55,
         "lon": -45.43,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 32.6,
-          "tMin": 19.3,
-          "rain": 0.6,
-          "code": 53,
-          "cloud": 10,
+          "date": "2026-12-29",
+          "tMax": 33.3,
+          "tMin": 20.4,
+          "rain": 0,
+          "code": 0,
+          "cloud": 1,
           "observed": true
         },
-        "condition": "cloudy",
-        "conditionLabel": "Cloudy",
-        "rain14": 49,
-        "rainForecast7": 6.5,
-        "minForecast7": 20,
+        "condition": "dry",
+        "conditionLabel": "Clear / dry",
+        "rain14": 46.7,
+        "rainForecast7": 32.2,
+        "minForecast7": 18.9,
         "alerts": []
       },
       {
@@ -3294,19 +3294,19 @@
         "lat": -18.94,
         "lon": -46.99,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 32.3,
-          "tMin": 21,
-          "rain": 0.3,
-          "code": 51,
-          "cloud": 8,
+          "date": "2026-12-29",
+          "tMax": 31.8,
+          "tMin": 22,
+          "rain": 0,
+          "code": 1,
+          "cloud": 3,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 21.7,
-        "rainForecast7": 9.3,
-        "minForecast7": 20.2,
+        "rain14": 21.6,
+        "rainForecast7": 33.5,
+        "minForecast7": 19.5,
         "alerts": []
       },
       {
@@ -3317,24 +3317,24 @@
         "lat": -19.39,
         "lon": -40.07,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 33.8,
-          "tMin": 25,
-          "rain": 0.2,
+          "date": "2026-12-29",
+          "tMax": 34.4,
+          "tMin": 24.7,
+          "rain": 0.5,
           "code": 51,
-          "cloud": 30,
+          "cloud": 24,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 4.4,
-        "rainForecast7": 4.3,
-        "minForecast7": 24.7,
+        "rain14": 4.9,
+        "rainForecast7": 17.6,
+        "minForecast7": 23.2,
         "alerts": [
           {
             "type": "dry",
             "severity": "watch",
-            "text": "Only 4 mm in the past 14 days — moisture stress."
+            "text": "Only 5 mm in the past 14 days — moisture stress."
           }
         ]
       },
@@ -3346,19 +3346,19 @@
         "lat": 12.68,
         "lon": 108.05,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 25.4,
-          "tMin": 15.5,
+          "date": "2026-12-29",
+          "tMax": 28.6,
+          "tMin": 17.3,
           "rain": 0,
           "code": 3,
-          "cloud": 73,
+          "cloud": 41,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 4,
-        "rainForecast7": 0.3,
-        "minForecast7": 17.3,
+        "rainForecast7": 0,
+        "minForecast7": 19.5,
         "alerts": [
           {
             "type": "dry",
@@ -3375,19 +3375,19 @@
         "lat": 11.55,
         "lon": 107.81,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 27.1,
-          "tMin": 13.2,
+          "date": "2026-12-29",
+          "tMax": 29.2,
+          "tMin": 15.1,
           "rain": 0,
           "code": 45,
-          "cloud": 79,
+          "cloud": 39,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 8.1,
-        "rainForecast7": 9.1,
-        "minForecast7": 15.1,
+        "rainForecast7": 7.9,
+        "minForecast7": 15.3,
         "alerts": []
       },
       {
@@ -3398,20 +3398,26 @@
         "lat": 1.85,
         "lon": -76.05,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 27.6,
-          "tMin": 19.7,
-          "rain": 6.8,
+          "date": "2026-12-29",
+          "tMax": 28.9,
+          "tMin": 18.2,
+          "rain": 7.3,
           "code": 81,
-          "cloud": 91,
+          "cloud": 72,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 57.1,
-        "rainForecast7": 30.5,
-        "minForecast7": 18,
-        "alerts": []
+        "rain14": 62.2,
+        "rainForecast7": 50.7,
+        "minForecast7": 18.1,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "51 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "antioquia",
@@ -3421,18 +3427,18 @@
         "lat": 6.25,
         "lon": -75.56,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 29,
-          "tMin": 18.8,
-          "rain": 5.1,
-          "code": 81,
-          "cloud": 54,
+          "date": "2026-12-29",
+          "tMax": 28.4,
+          "tMin": 18.1,
+          "rain": 1,
+          "code": 51,
+          "cloud": 95,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 13.9,
-        "rainForecast7": 18.5,
+        "rain14": 14.9,
+        "rainForecast7": 30.3,
         "minForecast7": 17.3,
         "alerts": []
       },
@@ -3444,20 +3450,26 @@
         "lat": 4.63,
         "lon": 96.85,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 26.9,
+          "date": "2026-12-29",
+          "tMax": 26.3,
           "tMin": 18.4,
-          "rain": 13.3,
-          "code": 81,
-          "cloud": 86,
+          "rain": 3.2,
+          "code": 53,
+          "cloud": 89,
           "observed": true
         },
-        "condition": "very-wet",
-        "conditionLabel": "Very wet",
-        "rain14": 98.2,
-        "rainForecast7": 48.5,
-        "minForecast7": 16.6,
-        "alerts": []
+        "condition": "wet",
+        "conditionLabel": "Wet",
+        "rain14": 101.4,
+        "rainForecast7": 52.2,
+        "minForecast7": 16.8,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "52 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "lampung",
@@ -3467,24 +3479,24 @@
         "lat": -5.45,
         "lon": 105.27,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 31,
-          "tMin": 25.5,
-          "rain": 24.2,
-          "code": 95,
-          "cloud": 97,
+          "date": "2026-12-29",
+          "tMax": 30.8,
+          "tMin": 26,
+          "rain": 10.7,
+          "code": 81,
+          "cloud": 87,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 303.8,
-        "rainForecast7": 82.2,
-        "minForecast7": 24.2,
+        "rain14": 314.5,
+        "rainForecast7": 67.2,
+        "minForecast7": 24.1,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "82 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "67 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3496,19 +3508,19 @@
         "lat": 7.67,
         "lon": 36.83,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 26.5,
-          "tMin": 15.6,
-          "rain": 0.4,
+          "date": "2026-12-29",
+          "tMax": 26.3,
+          "tMin": 15.4,
+          "rain": 0.2,
           "code": 51,
-          "cloud": 46,
+          "cloud": 49,
           "observed": true
         },
         "condition": "dry",
         "conditionLabel": "Clear / dry",
-        "rain14": 7.2,
-        "rainForecast7": 2,
-        "minForecast7": 14.6,
+        "rain14": 7.4,
+        "rainForecast7": 6.9,
+        "minForecast7": 14.9,
         "alerts": []
       },
       {
@@ -3519,19 +3531,19 @@
         "lat": 14.16,
         "lon": -88.02,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 20,
-          "tMin": 15.1,
-          "rain": 3.2,
-          "code": 53,
+          "date": "2026-12-29",
+          "tMax": 18.4,
+          "tMin": 13.9,
+          "rain": 4.6,
+          "code": 51,
           "cloud": 100,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 39.4,
-        "rainForecast7": 8,
-        "minForecast7": 10.5,
+        "rain14": 42.6,
+        "rainForecast7": 7.1,
+        "minForecast7": 9.1,
         "alerts": []
       },
       {
@@ -3542,24 +3554,24 @@
         "lat": -11.05,
         "lon": -75.33,
         "current": {
-          "date": "2026-12-28",
-          "tMax": 24.6,
-          "tMin": 21,
-          "rain": 31,
-          "code": 81,
-          "cloud": 100,
+          "date": "2026-12-29",
+          "tMax": 26.7,
+          "tMin": 20.6,
+          "rain": 9.5,
+          "code": 80,
+          "cloud": 99,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 227.4,
-        "rainForecast7": 98.5,
-        "minForecast7": 20.6,
+        "rain14": 223.1,
+        "rainForecast7": 92.2,
+        "minForecast7": 20.2,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "99 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "92 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3574,32 +3586,32 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-29T23:53:15.841Z",
+      "fetchedAt": "2026-12-30T13:30:21.825Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-          "summary": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
-          "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+          "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+          "summary": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
+          "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
           "publisher": "Al Jazeera",
           "region": "Brazil",
-          "published": "Tue, 29 Dec 2026 18:01:22 +0000"
+          "published": "Wed, 30 Dec 2026 13:10:22 +0000"
         },
         {
-          "title": "Da Nang villagers carry building materials up mountain to build school",
-          "summary": "Unable to drive along the final 7 km of steep mountain road, more than 100 Ca Dong households in Hamlet 6A in Da Nang's Tra Van Commune took turns carrying cement, bricks and steel on their backs to build a new preschool.",
-          "url": "https://e.vnexpress.net/news/news/da-nang-villagers-carry-building-materials-up-mountain-to-build-school-5161387.html",
+          "title": "Stavian Industrial Metal named among Vietnam's top 100 brands",
+          "summary": "Stavian Industrial Metal entered the Top 100 at the 2026 Vietnam Gold Star Awards for the first time, recognizing its business performance and competitiveness in the industrial metals sector.",
+          "url": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-100-brands-5161877.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 30 Dec 2026 06:38:12 +0700"
+          "published": "Wed, 30 Dec 2026 18:30:00 +0700"
         },
         {
-          "title": "Indonesia levy on miners’ profits hits shares",
-          "summary": "President Prabowo Subianto has sought to squeeze commodities export industries for state revenue",
-          "url": "https://www.ft.com/content/e8cc4d48-c9f2-4b89-bcbe-70c8c79df759?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "Indonesia to tighten measures against misuse of investor visas",
+          "summary": "Indonesia's immigration authorities are reviewing visa regulations, including those governing investor visas, to crack down on foreigners who use them for unintended purposes.",
+          "url": "https://e.vnexpress.net/news/news/indonesia-to-tighten-measures-against-misuse-of-investor-visas-4911684.html",
+          "publisher": "VnExpress International",
           "region": "Indonesia",
-          "published": "Tue, 29 Dec 2026 08:30:07 GMT"
+          "published": "Wed, 30 Dec 2026 13:03:53 +0700"
         },
         {
           "title": "Could bacteria found on a mango tree help clean up air pollution?",
@@ -3610,36 +3622,36 @@
           "published": "Mon, 21 Dec 2026 12:00:34 GMT"
         },
         {
-          "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-          "summary": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
-          "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Germany joins growing international criticism of US attack on Cuba, warns against dividing world into ‘spheres of influence’ – live updates",
+          "summary": "Trump claims Rubio held ‘good talks’ with Cuba but gave no more details as he hosted Latin American leaders US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical…",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+          "publisher": "The Guardian",
           "region": "South & Central America",
-          "published": "Tue, 29 Dec 2026 20:10:37 +0000"
+          "published": "Wed, 30 Dec 2026 12:45:20 GMT"
         },
         {
-          "title": "MSF suspends South Sudan clinics after staff attacks",
-          "summary": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
-          "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
           "region": "East Africa",
-          "published": "Tue, 29 Dec 2026 20:01:23 +0000"
+          "published": "Tue, 29 Dec 2026 11:22:35 GMT"
         },
         {
-          "title": "Brazil’s corporate defaults reach highest level in a decade",
-          "summary": "Elevated interest rates put pressure on companies",
-          "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+          "summary": "25-year-old dies with young son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state, ‌local authorities and…",
+          "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+          "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Tue, 29 Dec 2026 11:00:02 GMT"
+          "published": "Wed, 30 Dec 2026 12:51:40 GMT"
         },
         {
-          "title": "Preschool teacher devotes career to remote mountain village",
-          "summary": "At 25, fresh out of preschool teacher training, Nong Van Long volunteered to teach Hmong children in Sang Xoay Hamlet in Vietnamese northern mountainous province of Cao Bang, pledging to stay until retirement.",
-          "url": "https://e.vnexpress.net/news/news/preschool-teacher-devotes-career-to-remote-mountain-village-5161385.html",
+          "title": "Dollar rises against dong",
+          "summary": "The U.S. dollar strengthened against the Vietnamese dong on Wednesday.",
+          "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5161776.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 30 Dec 2026 06:38:00 +0700"
+          "published": "Wed, 30 Dec 2026 11:26:38 +0700"
         },
         {
           "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day – video",
@@ -3658,20 +3670,20 @@
           "published": "Mon, 14 Dec 2026 14:34:54 GMT"
         },
         {
-          "title": "Death toll climbs as El Niño ravages South America",
-          "summary": "State of emergency declared across several nations with health and economic concerns as dengue fever spikes in Peru",
-          "url": "https://www.ft.com/content/0a780d37-a83b-442a-894d-78a8cbcc775c?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "Giant hailstones pelt Argentina during severe storm",
+          "summary": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Tue, 29 Dec 2026 20:09:43 GMT"
+          "published": "Wed, 30 Dec 2026 11:59:18 +0000"
         },
         {
-          "title": "Ethiopia has a new emperor",
-          "summary": "Constitutional amendments could keep Abiy Ahmed in power until 2039",
-          "url": "https://www.ft.com/content/3d196191-2a78-4063-93ce-4ee2f0c796ca?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "We can be heroes: the inspiring people we met around the world in 2026",
+          "summary": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan…",
+          "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
+          "publisher": "The Guardian",
           "region": "East Africa",
-          "published": "Tue, 29 Dec 2026 15:13:09 GMT"
+          "published": "Fri, 25 Dec 2026 13:00:53 GMT"
         },
         {
           "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
@@ -3682,28 +3694,46 @@
           "published": "Mon, 28 Dec 2026 18:00:26 GMT"
         },
         {
-          "title": "Vinamilk CEO Mai Kieu Lien to step down after 34 years",
-          "summary": "Mai Kieu Lien, who rose from factory engineer to run Vietnam's largest dairy company, Vinamilk, for more than 34 years, will step down as CEO in January.",
-          "url": "https://e.vnexpress.net/news/business/companies/vinamilk-ceo-mai-kieu-lien-to-step-down-after-34-years-5161608.html",
+          "title": "Gold prices fall to 15-month low",
+          "summary": "Vietnam's gold prices dropped to their lowest in more than 15 months on Wednesday as bullion hovered at a one-month trough on global markets.",
+          "url": "https://e.vnexpress.net/news/business/markets/gold-prices-fall-to-15-month-low-5161764.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 30 Dec 2026 06:37:30 +0700"
+          "published": "Wed, 30 Dec 2026 11:19:05 +0700"
         }
       ],
-      "totalTagged": 105,
+      "totalTagged": 103,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-29T23:53:14.789Z",
+      "fetchedAt": "2026-12-30T13:30:20.307Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
         "Fresh Cup"
       ],
       "items": [
+        {
+          "headline": "2026 in Review: Coffee Science Challenges Conventional Wisdom",
+          "summary": "Across numerous disciplines of coffee science in 2026, researchers delved deeper into questions surrounding coffee production, brewing and human health while often challenging conventional industry thinking. In agricultural research, a...",
+          "url": "https://dailycoffeenews.com/2026/12/30/2026-in-review-coffee-science-challenges-conventional-wisdom/",
+          "publisher": "Daily Coffee News",
+          "published": "Wed, 30 Dec 2026 13:24:25 +0000",
+          "date": "Wed, 30 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "The Best of Fresh Cup 2026",
+          "summary": "We published a lot of stories in 2026. These are the 10 we’re proudest of. The post The Best of Fresh Cup 2026 appeared first on Fresh Cup .",
+          "url": "https://freshcup.com/the-best-of-fresh-cup-2026/",
+          "publisher": "Fresh Cup",
+          "published": "Wed, 30 Dec 2026 13:00:00 +0000",
+          "date": "Wed, 30 Dec",
+          "section": "Top stories of the week"
+        },
         {
           "headline": "2026 in Review: Coffee Accessories Go Beyond the Brew",
           "summary": "Some of the year’s most interesting innovations in coffee equipment had little to do with brewing itself. From preparing water and coffee grounds to analyzing and manipulating the finished beverage,...",
@@ -3720,7 +3750,7 @@
           "publisher": "Daily Coffee News",
           "published": "Tue, 29 Dec 2026 13:51:17 +0000",
           "date": "Tue, 29 Dec",
-          "section": "Top stories of the week"
+          "section": "Roasting & retail"
         },
         {
           "headline": "2026 in Review: New Rules, Old Problems in Green Coffee",
@@ -3747,7 +3777,7 @@
           "publisher": "Daily Coffee News",
           "published": "Mon, 28 Dec 2026 15:04:50 +0000",
           "date": "Mon, 28 Dec",
-          "section": "Top stories of the week"
+          "section": "Roasting & retail"
         },
         {
           "headline": "27 New and Expanded Coffee Roasters to Check Out in 2027",
@@ -3777,24 +3807,6 @@
           "section": "Roasting & retail"
         },
         {
-          "headline": "The 10 Most-Read Fresh Cup Stories of 2026",
-          "summary": "From wholesale pricing data to coffee shops walking away from Instagram, see where Fresh Cup readers spent the most time in 2026. The post The 10 Most-Read Fresh Cup Stories of 2026 appeared first on Fresh Cup .",
-          "url": "https://freshcup.com/the-10-most-read-fresh-cup-stories-of-2026/",
-          "publisher": "Fresh Cup",
-          "published": "Mon, 28 Dec 2026 13:00:00 +0000",
-          "date": "Mon, 28 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "2026 in Review: New Commercial Espresso and Brewing Equipment",
-          "summary": "If there’s a handy maxim to sum up the direction of commercial coffee brewing and espresso equipment in 2026, it might be: Tight, flight, out of sight. Tight are the...",
-          "url": "https://dailycoffeenews.com/2026/12/24/2026-in-review-new-commercial-espresso-and-brewing-equipment/",
-          "publisher": "Daily Coffee News",
-          "published": "Thu, 24 Dec 2026 13:57:09 +0000",
-          "date": "Thu, 24 Dec",
-          "section": "Roasting & retail"
-        },
-        {
           "headline": "Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash",
           "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Rabobank Identifies Potential for Deforestation-Free Coffee...",
           "url": "https://dailycoffeenews.com/2026/12/24/weekly-coffee-news-coffee-reforestation-in-brazil-nespresso-capsule-weight-backlash/",
@@ -3813,7 +3825,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-29T23:53:13.947Z",
+      "fetchedAt": "2026-12-30T13:30:19.366Z",
       "article": {
         "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
         "summary": "No single issue loomed larger over the global green coffee trade in 2026 than the European Union Deforestation Regulation (EUDR). Following years of debate, lobbying, delays and considerable investment in...",
@@ -4141,38 +4153,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 81
+      "ms": 252
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 120
+      "ms": 388
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 964
-    },
-    {
-      "source": "fx",
-      "ok": true,
-      "ms": 1240
+      "ms": 1332
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 1544,
+      "ms": 1531,
       "error": "Table 5 (certified stocks) not found"
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 2044
+      "ms": 2098
+    },
+    {
+      "source": "fx",
+      "ok": true,
+      "ms": 2544
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2019
+      "ms": 2854
     }
   ]
 }

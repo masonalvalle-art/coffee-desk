@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:30:21.828Z",
+  "generatedAt": "2026-12-30T23:54:51.369Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCH27",
         "label": "Mar 2027",
-        "close": 282.4,
-        "volume": 3131
+        "close": 283.6,
+        "volume": 9614
       },
       "rolled": false,
       "mostActive": "KCH27",
@@ -35,50 +35,50 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 282.4,
-          "volume": 3131
+          "close": 283.6,
+          "volume": 9614
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 273.95,
-          "volume": 927
+          "close": 275.35,
+          "volume": 4498
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 268.35,
-          "volume": 357
+          "close": 268.65,
+          "volume": 2342
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 263.1,
-          "volume": 145
+          "close": 262,
+          "volume": 1339
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 256.45,
-          "volume": 42
+          "close": 256,
+          "volume": 178
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 251.75,
-          "volume": 23
+          "close": 251.1,
+          "volume": 60
         }
       ],
       "quote": {
-        "last": 272.55,
+        "last": 275.35,
         "open": 275.29998779296875,
-        "high": 275.29998779296875,
-        "low": 271.04998779296875,
+        "high": 275.3999938964844,
+        "low": 270.6499938964844,
         "previousClose": 274.3999938964844,
-        "change": -1.85,
-        "changePct": -0.674,
-        "volume": 882,
-        "asOf": "2026-12-30T13:09:57.000Z"
+        "change": 0.95,
+        "changePct": 0.346,
+        "volume": 4498,
+        "asOf": "2026-12-30T18:29:55.000Z"
       },
       "bars": [
         {
@@ -2636,17 +2636,17 @@
         {
           "date": "2026-12-30",
           "open": 275.29998779296875,
-          "high": 275.29998779296875,
-          "low": 271.04998779296875,
-          "close": 272.54998779296875,
-          "volume": 882
+          "high": 275.3999938964844,
+          "low": 270.6499938964844,
+          "close": 275.3500061035156,
+          "volume": 4498
         }
       ],
       "crossCheck": {
-        "tradingView": 273.95,
-        "yahoo": 272.55,
-        "diff": 1.4,
-        "diffPct": 0.514,
+        "tradingView": 275.35,
+        "yahoo": 275.35,
+        "diff": 0,
+        "diffPct": 0,
         "agree": true
       },
       "sources": [
@@ -2663,16 +2663,16 @@
       ],
       "technicals": {
         "observations": 504,
-        "sma20": 270.1500015258789,
-        "sma50": 270.78600158691404,
-        "sma200": 274.22924949645994,
-        "rsi14": 50.84745493018141,
+        "sma20": 270.2900024414063,
+        "sma50": 270.842001953125,
+        "sma200": 274.2432495880127,
+        "rsi14": 53.382387570102665,
         "macd": {
-          "line": 2.697815209748569,
-          "signal": 1.7555412435243531,
-          "histogram": 0.9422739662242159
+          "line": 2.921178493780758,
+          "signal": 1.8002139003307907,
+          "histogram": 1.1209645934499672
         },
-        "atr14": 8.014553904631928,
+        "atr14": 8.050268190346213,
         "donchian20": {
           "high": 287.29998779296875,
           "low": 257.45001220703125,
@@ -2681,30 +2681,30 @@
         "levels": {
           "support": [
             {
+              "price": 273.3999938964844,
+              "date": "2026-10-12"
+            },
+            {
+              "price": 273.3500061035156,
+              "date": "2025-03-27"
+            },
+            {
               "price": 267.5,
               "date": "2026-02-06"
-            },
-            {
-              "price": 262.79998779296875,
-              "date": "2025-04-07"
-            },
-            {
-              "price": 260.1499938964844,
-              "date": "2026-09-23"
             }
           ],
           "resistance": [
             {
-              "price": 273.8500061035156,
-              "date": "2026-05-05"
-            },
-            {
-              "price": 274.29998779296875,
-              "date": "2026-11-27"
-            },
-            {
               "price": 277.1499938964844,
               "date": "2026-11-17"
+            },
+            {
+              "price": 278.29998779296875,
+              "date": "2026-03-26"
+            },
+            {
+              "price": 280,
+              "date": "2026-03-09"
             }
           ]
         },
@@ -2720,22 +2720,18 @@
     }
   },
   "fx": {
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "pairs": {
       "GBPUSD": {
         "pair": "GBP/USD",
-        "rate": 1.2782,
-        "previous": 1.2781,
+        "rate": 1.2699,
+        "previous": 1.2782,
         "dp": 4,
         "note": "Sterling stronger means a dollar-priced contract costs a UK buyer less.",
-        "change": 0.0001,
-        "changePct": 0.008,
-        "change1m": -2.59,
+        "change": -0.0083,
+        "changePct": -0.649,
+        "change1m": -2.67,
         "history": [
-          {
-            "date": "2026-10-06",
-            "rate": 1.3276
-          },
           {
             "date": "2026-10-07",
             "rate": 1.3205
@@ -2971,23 +2967,23 @@
           {
             "date": "2026-12-29",
             "rate": 1.2782
+          },
+          {
+            "date": "2026-12-30",
+            "rate": 1.2699
           }
         ]
       },
       "USDBRL": {
         "pair": "USD/BRL",
-        "rate": 5.6804,
-        "previous": 5.6777,
+        "rate": 5.6718,
+        "previous": 5.6804,
         "dp": 4,
         "note": "A weaker real encourages Brazilian producer selling.",
-        "change": 0.0027,
-        "changePct": 0.048,
-        "change1m": 3.31,
+        "change": -0.0086,
+        "changePct": -0.151,
+        "change1m": 2.02,
         "history": [
-          {
-            "date": "2026-10-06",
-            "rate": 4.9686
-          },
           {
             "date": "2026-10-07",
             "rate": 5.0061
@@ -3223,14 +3219,18 @@
           {
             "date": "2026-12-29",
             "rate": 5.6804
+          },
+          {
+            "date": "2026-12-30",
+            "rate": 5.6718
           }
         ]
       }
     },
     "ptax": {
-      "buy": 5.6791,
-      "sell": 5.6797,
-      "quotedAt": "2026-12-29 13:07:21.339198"
+      "buy": 5.6762,
+      "sell": 5.6768,
+      "quotedAt": "2026-12-30 13:03:42.590059"
     },
     "sources": [
       {
@@ -3246,7 +3246,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-30T13:30:19.222Z",
+    "fetchedAt": "2026-12-30T23:54:49.602Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3282,8 +3282,8 @@
         "condition": "dry",
         "conditionLabel": "Clear / dry",
         "rain14": 46.7,
-        "rainForecast7": 32.2,
-        "minForecast7": 18.9,
+        "rainForecast7": 27.4,
+        "minForecast7": 19,
         "alerts": []
       },
       {
@@ -3305,8 +3305,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 21.6,
-        "rainForecast7": 33.5,
-        "minForecast7": 19.5,
+        "rainForecast7": 42.7,
+        "minForecast7": 18.9,
         "alerts": []
       },
       {
@@ -3328,8 +3328,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 4.9,
-        "rainForecast7": 17.6,
-        "minForecast7": 23.2,
+        "rainForecast7": 16,
+        "minForecast7": 23.6,
         "alerts": [
           {
             "type": "dry",
@@ -3356,9 +3356,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 4,
+        "rain14": 3.8,
         "rainForecast7": 0,
-        "minForecast7": 19.5,
+        "minForecast7": 19.4,
         "alerts": [
           {
             "type": "dry",
@@ -3386,8 +3386,8 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 8.1,
-        "rainForecast7": 7.9,
-        "minForecast7": 15.3,
+        "rainForecast7": 11.5,
+        "minForecast7": 14.9,
         "alerts": []
       },
       {
@@ -3409,15 +3409,9 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 62.2,
-        "rainForecast7": 50.7,
+        "rainForecast7": 41.7,
         "minForecast7": 18.1,
-        "alerts": [
-          {
-            "type": "wet",
-            "severity": "watch",
-            "text": "51 mm forecast over 7 days — harvest/drying disruption risk."
-          }
-        ]
+        "alerts": []
       },
       {
         "key": "antioquia",
@@ -3438,8 +3432,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 14.9,
-        "rainForecast7": 30.3,
-        "minForecast7": 17.3,
+        "rainForecast7": 18.1,
+        "minForecast7": 16.4,
         "alerts": []
       },
       {
@@ -3460,14 +3454,14 @@
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 101.4,
-        "rainForecast7": 52.2,
-        "minForecast7": 16.8,
+        "rain14": 96,
+        "rainForecast7": 59.3,
+        "minForecast7": 17,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "52 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "59 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3489,14 +3483,14 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 314.5,
-        "rainForecast7": 67.2,
-        "minForecast7": 24.1,
+        "rain14": 307.7,
+        "rainForecast7": 76.8,
+        "minForecast7": 24,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "67 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "77 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3519,8 +3513,8 @@
         "condition": "dry",
         "conditionLabel": "Clear / dry",
         "rain14": 7.4,
-        "rainForecast7": 6.9,
-        "minForecast7": 14.9,
+        "rainForecast7": 6.3,
+        "minForecast7": 14.3,
         "alerts": []
       },
       {
@@ -3542,8 +3536,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 42.6,
-        "rainForecast7": 7.1,
-        "minForecast7": 9.1,
+        "rainForecast7": 8.8,
+        "minForecast7": 9,
         "alerts": []
       },
       {
@@ -3565,13 +3559,13 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 223.1,
-        "rainForecast7": 92.2,
-        "minForecast7": 20.2,
+        "rainForecast7": 81.9,
+        "minForecast7": 20.6,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "92 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "82 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3586,24 +3580,24 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-30T13:30:21.825Z",
+      "fetchedAt": "2026-12-30T23:54:51.360Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
-          "summary": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
-          "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+          "summary": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The…",
+          "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+          "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Wed, 30 Dec 2026 13:10:22 +0000"
+          "published": "Wed, 30 Dec 2026 15:43:44 GMT"
         },
         {
-          "title": "Stavian Industrial Metal named among Vietnam's top 100 brands",
-          "summary": "Stavian Industrial Metal entered the Top 100 at the 2026 Vietnam Gold Star Awards for the first time, recognizing its business performance and competitiveness in the industrial metals sector.",
-          "url": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-100-brands-5161877.html",
+          "title": "10 developments that shaped Vietnam in 2026",
+          "summary": "In 2026, Vietnam formed a new government, pushed quarterly growth close to 10%, and passed $1 trillion in trade.",
+          "url": "https://e.vnexpress.net/news/news/10-developments-that-shaped-vietnam-in-2026-5161839.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 30 Dec 2026 18:30:00 +0700"
+          "published": "Thu, 31 Dec 2026 00:00:00 +0700"
         },
         {
           "title": "Indonesia to tighten measures against misuse of investor visas",
@@ -3614,76 +3608,28 @@
           "published": "Wed, 30 Dec 2026 13:03:53 +0700"
         },
         {
-          "title": "Could bacteria found on a mango tree help clean up air pollution?",
-          "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is…",
-          "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
-          "publisher": "The Guardian",
+          "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+          "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+          "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Colombia",
-          "published": "Mon, 21 Dec 2026 12:00:34 GMT"
+          "published": "Wed, 30 Dec 2026 20:41:40 +0000"
         },
         {
-          "title": "Germany joins growing international criticism of US attack on Cuba, warns against dividing world into ‘spheres of influence’ – live updates",
-          "summary": "Trump claims Rubio held ‘good talks’ with Cuba but gave no more details as he hosted Latin American leaders US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical…",
-          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-          "publisher": "The Guardian",
-          "region": "South & Central America",
-          "published": "Wed, 30 Dec 2026 12:45:20 GMT"
-        },
-        {
-          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-          "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
-          "region": "East Africa",
-          "published": "Tue, 29 Dec 2026 11:22:35 GMT"
-        },
-        {
-          "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-          "summary": "25-year-old dies with young son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state, ‌local authorities and…",
-          "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-          "publisher": "The Guardian",
-          "region": "Brazil",
-          "published": "Wed, 30 Dec 2026 12:51:40 GMT"
-        },
-        {
-          "title": "Dollar rises against dong",
-          "summary": "The U.S. dollar strengthened against the Vietnamese dong on Wednesday.",
-          "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5161776.html",
-          "publisher": "VnExpress International",
-          "region": "Vietnam",
-          "published": "Wed, 30 Dec 2026 11:26:38 +0700"
-        },
-        {
-          "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day – video",
-          "summary": "CCTV footage captured the moment a landslide crashed down a hillside in the Indonesian province of West Sumatra. The country's National Disaster Management Agency confirmed the Christmas Day landslide, which was accompanied by flooding in the area of Mandeh…",
-          "url": "https://www.theguardian.com/world/video/2026/dec/27/landslide-indonesia-hillside-collapse-christmas-day-video",
-          "publisher": "The Guardian",
-          "region": "Indonesia",
-          "published": "Sun, 27 Dec 2026 14:41:33 GMT"
-        },
-        {
-          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president…",
-          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-          "publisher": "The Guardian",
-          "region": "Colombia",
-          "published": "Mon, 14 Dec 2026 14:34:54 GMT"
-        },
-        {
-          "title": "Giant hailstones pelt Argentina during severe storm",
-          "summary": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
+          "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+          "summary": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
+          "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
           "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Wed, 30 Dec 2026 11:59:18 +0000"
+          "published": "Wed, 30 Dec 2026 18:56:01 +0000"
         },
         {
-          "title": "We can be heroes: the inspiring people we met around the world in 2026",
-          "summary": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan…",
-          "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
-          "publisher": "The Guardian",
+          "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+          "summary": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "East Africa",
-          "published": "Fri, 25 Dec 2026 13:00:53 GMT"
+          "published": "Wed, 30 Dec 2026 21:48:32 +0000"
         },
         {
           "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
@@ -3694,28 +3640,94 @@
           "published": "Mon, 28 Dec 2026 18:00:26 GMT"
         },
         {
-          "title": "Gold prices fall to 15-month low",
-          "summary": "Vietnam's gold prices dropped to their lowest in more than 15 months on Wednesday as bullion hovered at a one-month trough on global markets.",
-          "url": "https://e.vnexpress.net/news/business/markets/gold-prices-fall-to-15-month-low-5161764.html",
+          "title": "Stavian Industrial Metal named among Vietnam's top 100 brands",
+          "summary": "Stavian Industrial Metal entered the Top 100 at the 2026 Vietnam Gold Star Awards for the first time, recognizing its business performance and competitiveness in the industrial metals sector.",
+          "url": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-100-brands-5161877.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 30 Dec 2026 11:19:05 +0700"
+          "published": "Wed, 30 Dec 2026 18:30:00 +0700"
+        },
+        {
+          "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day – video",
+          "summary": "CCTV footage captured the moment a landslide crashed down a hillside in the Indonesian province of West Sumatra. The country's National Disaster Management Agency confirmed the Christmas Day landslide, which was accompanied by flooding in the area of Mandeh…",
+          "url": "https://www.theguardian.com/world/video/2026/dec/27/landslide-indonesia-hillside-collapse-christmas-day-video",
+          "publisher": "The Guardian",
+          "region": "Indonesia",
+          "published": "Sun, 27 Dec 2026 14:41:33 GMT"
+        },
+        {
+          "title": "Could bacteria found on a mango tree help clean up air pollution?",
+          "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is…",
+          "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
+          "publisher": "The Guardian",
+          "region": "Colombia",
+          "published": "Mon, 21 Dec 2026 12:00:34 GMT"
+        },
+        {
+          "title": "‘Who is living there?’ Argentinian film-maker’s passion project reveals Falkland islanders as they are",
+          "summary": "Pablo Aparo spent eight years making The Victors about the inhabitants of the south Atlantic archipelago long claimed by Buenos Aires It was not the review that Pablo Aparo had been hoping for. “They told me I was a British spy,” the Argentinian…",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are",
+          "publisher": "The Guardian",
+          "region": "South & Central America",
+          "published": "Wed, 30 Dec 2026 17:00:27 GMT"
+        },
+        {
+          "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+          "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "region": "East Africa",
+          "published": "Wed, 30 Dec 2026 19:21:54 +0000"
+        },
+        {
+          "title": "Was 2026 the beginning of a progressive revival? – video",
+          "summary": "In Brazil, Israel, Serbia and the US, pivotal elections in the autumn saw a surge in the success of grassroots activism pushing back against authoritarianism. A few months earlier, Viktor Orbán was ousted as the nationalist leader of Hungary. These fragile…",
+          "url": "https://www.theguardian.com/world/video/2026/dec/23/was-2026-the-beginning-of-a-progressive-revival-video",
+          "publisher": "The Guardian",
+          "region": "Brazil",
+          "published": "Sun, 27 Dec 2026 09:11:36 GMT"
+        },
+        {
+          "title": "Dollar rises against dong",
+          "summary": "The U.S. dollar strengthened against the Vietnamese dong on Wednesday.",
+          "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5161776.html",
+          "publisher": "VnExpress International",
+          "region": "Vietnam",
+          "published": "Wed, 30 Dec 2026 11:26:38 +0700"
         }
       ],
-      "totalTagged": 103,
+      "totalTagged": 101,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-30T13:30:20.307Z",
+      "fetchedAt": "2026-12-30T23:54:50.406Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
         "Fresh Cup"
       ],
       "items": [
+        {
+          "headline": "Design Details: A Sea of Light at Demer Coffee Roasters in Busan",
+          "summary": "Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior design, packaging design or branding. If you are a...",
+          "url": "https://dailycoffeenews.com/2026/12/30/design-details-a-sea-of-light-at-demer-coffee-roasters-in-busan/",
+          "publisher": "Daily Coffee News",
+          "published": "Wed, 30 Dec 2026 15:57:59 +0000",
+          "date": "Wed, 30 Dec",
+          "section": "Top stories of the week"
+        },
+        {
+          "headline": "Coffee Drinkers Show Differences in Gut Bacteria and Intestinal Movement",
+          "summary": "People who regularly drink coffee may have a richer assortment of gut bacteria and measurable differences in how their intestines function, according to a new study involving 61 healthy adults...",
+          "url": "https://dailycoffeenews.com/2026/12/30/coffee-drinkers-show-differences-in-gut-bacteria-and-intestinal-movement/",
+          "publisher": "Daily Coffee News",
+          "published": "Wed, 30 Dec 2026 14:54:45 +0000",
+          "date": "Wed, 30 Dec",
+          "section": "Top stories of the week"
+        },
         {
           "headline": "2026 in Review: Coffee Science Challenges Conventional Wisdom",
           "summary": "Across numerous disciplines of coffee science in 2026, researchers delved deeper into questions surrounding coffee production, brewing and human health while often challenging conventional industry thinking. In agricultural research, a...",
@@ -3741,7 +3753,7 @@
           "publisher": "Daily Coffee News",
           "published": "Tue, 29 Dec 2026 13:51:52 +0000",
           "date": "Tue, 29 Dec",
-          "section": "Top stories of the week"
+          "section": "Roasting & retail"
         },
         {
           "headline": "2026 in Review: Home Coffee Equipment Adds Complexity and Automation",
@@ -3796,24 +3808,6 @@
           "published": "Mon, 28 Dec 2026 13:29:40 +0000",
           "date": "Mon, 28 Dec",
           "section": "Roasting & retail"
-        },
-        {
-          "headline": "2026 in Review: Coffee Roasting Equipment Big on Small Batches",
-          "summary": "The new technology and equipment that launched for coffee roasting professionals this year show an industry inspired to move forward, but not without prudence. For all the audacity involved in...",
-          "url": "https://dailycoffeenews.com/2026/12/28/2026-in-review-coffee-roasting-equipment-big-on-small-batches/",
-          "publisher": "Daily Coffee News",
-          "published": "Mon, 28 Dec 2026 13:26:44 +0000",
-          "date": "Mon, 28 Dec",
-          "section": "Roasting & retail"
-        },
-        {
-          "headline": "Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash",
-          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Rabobank Identifies Potential for Deforestation-Free Coffee...",
-          "url": "https://dailycoffeenews.com/2026/12/24/weekly-coffee-news-coffee-reforestation-in-brazil-nespresso-capsule-weight-backlash/",
-          "publisher": "Daily Coffee News",
-          "published": "Thu, 24 Dec 2026 13:55:28 +0000",
-          "date": "Thu, 24 Dec",
-          "section": "Top stories of the week"
         }
       ],
       "errors": [
@@ -3825,7 +3819,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-30T13:30:19.366Z",
+      "fetchedAt": "2026-12-30T23:54:49.611Z",
       "article": {
         "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
         "summary": "No single issue loomed larger over the global green coffee trade in 2026 than the European Union Deforestation Regulation (EUDR). Following years of debate, lobbying, delays and considerable investment in...",
@@ -4153,38 +4147,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 252
+      "ms": 242
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 388
-    },
-    {
-      "source": "weekly-recap",
-      "ok": true,
-      "ms": 1332
-    },
-    {
-      "source": "ico-report",
-      "ok": false,
-      "ms": 1531,
-      "error": "Table 5 (certified stocks) not found"
-    },
-    {
-      "source": "arabica-futures",
-      "ok": true,
-      "ms": 2098
+      "ms": 243
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 2544
+      "ms": 678
+    },
+    {
+      "source": "weekly-recap",
+      "ok": true,
+      "ms": 1041
+    },
+    {
+      "source": "ico-report",
+      "ok": false,
+      "ms": 1799,
+      "error": "Table 5 (certified stocks) not found"
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2854
+      "ms": 1999
+    },
+    {
+      "source": "arabica-futures",
+      "ok": true,
+      "ms": 2067
     }
   ]
 }

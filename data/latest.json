@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:45:32.893Z",
+  "generatedAt": "2026-12-31T23:50:24.540Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCH27",
         "label": "Mar 2027",
-        "close": 281.75,
-        "volume": 2503
+        "close": 281.45,
+        "volume": 8604
       },
       "rolled": false,
       "mostActive": "KCH27",
@@ -35,50 +35,50 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 281.75,
-          "volume": 2503
+          "close": 281.45,
+          "volume": 8604
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 273.9,
-          "volume": 814
+          "close": 273.55,
+          "volume": 4082
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 268.15,
-          "volume": 288
+          "close": 267.7,
+          "volume": 2148
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 261.2,
-          "volume": 136
+          "close": 261.95,
+          "volume": 1160
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 255,
-          "volume": 49
+          "close": 256,
+          "volume": 516
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 250,
-          "volume": 8
+          "close": 251.3,
+          "volume": 83
         }
       ],
       "quote": {
         "last": 273.55,
         "open": 275.6499938964844,
         "high": 276.54998779296875,
-        "low": 273,
+        "low": 272.29998779296875,
         "previousClose": 275.25,
         "change": -1.7,
         "changePct": -0.618,
-        "volume": 778,
-        "asOf": "2026-12-31T13:23:41.000Z"
+        "volume": 4082,
+        "asOf": "2026-12-31T18:29:19.000Z"
       },
       "bars": [
         {
@@ -2637,16 +2637,16 @@
           "date": "2026-12-31",
           "open": 275.6499938964844,
           "high": 276.54998779296875,
-          "low": 273,
+          "low": 272.29998779296875,
           "close": 273.54998779296875,
-          "volume": 778
+          "volume": 4082
         }
       ],
       "crossCheck": {
-        "tradingView": 273.9,
+        "tradingView": 273.55,
         "yahoo": 273.55,
-        "diff": 0.35,
-        "diffPct": 0.128,
+        "diff": 0,
+        "diffPct": 0,
         "agree": true
       },
       "sources": [
@@ -2672,7 +2672,7 @@
           "signal": 1.9578254057804947,
           "histogram": 0.6368281776926943
         },
-        "atr14": 7.728819590533537,
+        "atr14": 7.77882046246434,
         "donchian20": {
           "high": 287.29998779296875,
           "low": 257.45001220703125,
@@ -2720,22 +2720,18 @@
     }
   },
   "fx": {
-    "asOf": "2026-12-30",
+    "asOf": "2026-12-31",
     "pairs": {
       "GBPUSD": {
         "pair": "GBP/USD",
-        "rate": 1.2699,
-        "previous": 1.2782,
+        "rate": 1.2707,
+        "previous": 1.2699,
         "dp": 4,
         "note": "Sterling stronger means a dollar-priced contract costs a UK buyer less.",
-        "change": -0.0083,
-        "changePct": -0.649,
+        "change": 0.0008,
+        "changePct": 0.063,
         "change1m": -2.67,
         "history": [
-          {
-            "date": "2026-10-07",
-            "rate": 1.3205
-          },
           {
             "date": "2026-10-08",
             "rate": 1.3207
@@ -2971,23 +2967,23 @@
           {
             "date": "2026-12-30",
             "rate": 1.2699
+          },
+          {
+            "date": "2026-12-31",
+            "rate": 1.2707
           }
         ]
       },
       "USDBRL": {
         "pair": "USD/BRL",
-        "rate": 5.6718,
-        "previous": 5.6804,
+        "rate": 5.7177,
+        "previous": 5.6718,
         "dp": 4,
         "note": "A weaker real encourages Brazilian producer selling.",
-        "change": -0.0086,
-        "changePct": -0.151,
-        "change1m": 2.02,
+        "change": 0.0459,
+        "changePct": 0.809,
+        "change1m": 2.9,
         "history": [
-          {
-            "date": "2026-10-07",
-            "rate": 5.0061
-          },
           {
             "date": "2026-10-08",
             "rate": 5.0168
@@ -3223,6 +3219,10 @@
           {
             "date": "2026-12-30",
             "rate": 5.6718
+          },
+          {
+            "date": "2026-12-31",
+            "rate": 5.7177
           }
         ]
       }
@@ -3246,7 +3246,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-31T13:45:30.365Z",
+    "fetchedAt": "2026-12-31T23:50:21.712Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3282,13 +3282,13 @@
         "condition": "dry",
         "conditionLabel": "Clear / dry",
         "rain14": 30.7,
-        "rainForecast7": 62,
-        "minForecast7": 18.9,
+        "rainForecast7": 60.5,
+        "minForecast7": 18.7,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "62 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "61 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3311,13 +3311,13 @@
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 21.1,
-        "rainForecast7": 55,
-        "minForecast7": 18.2,
+        "rainForecast7": 54.1,
+        "minForecast7": 19.3,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "55 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "54 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3340,8 +3340,8 @@
         "condition": "dry",
         "conditionLabel": "Clear / dry",
         "rain14": 5.6,
-        "rainForecast7": 24.6,
-        "minForecast7": 22.9,
+        "rainForecast7": 29.6,
+        "minForecast7": 22.7,
         "alerts": []
       },
       {
@@ -3362,14 +3362,14 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 3.8,
-        "rainForecast7": 0.1,
-        "minForecast7": 19.4,
+        "rain14": 3.4,
+        "rainForecast7": 0.2,
+        "minForecast7": 18.6,
         "alerts": [
           {
             "type": "dry",
             "severity": "watch",
-            "text": "Only 4 mm in the past 14 days — moisture stress."
+            "text": "Only 3 mm in the past 14 days — moisture stress."
           }
         ]
       },
@@ -3391,9 +3391,9 @@
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 9.4,
-        "rainForecast7": 7.8,
-        "minForecast7": 15.7,
+        "rain14": 8.1,
+        "rainForecast7": 6.6,
+        "minForecast7": 15.6,
         "alerts": []
       },
       {
@@ -3415,7 +3415,7 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 64.1,
-        "rainForecast7": 45.7,
+        "rainForecast7": 30.7,
         "minForecast7": 17.9,
         "alerts": []
       },
@@ -3438,8 +3438,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 15.4,
-        "rainForecast7": 16.4,
-        "minForecast7": 16.6,
+        "rainForecast7": 21.7,
+        "minForecast7": 17,
         "alerts": []
       },
       {
@@ -3460,14 +3460,14 @@
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 103.6,
-        "rainForecast7": 60.8,
-        "minForecast7": 17.1,
+        "rain14": 98.4,
+        "rainForecast7": 55.6,
+        "minForecast7": 15.4,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "61 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "56 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3489,14 +3489,14 @@
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 326.8,
-        "rainForecast7": 53.7,
-        "minForecast7": 24,
+        "rain14": 313.8,
+        "rainForecast7": 73.4,
+        "minForecast7": 24.2,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "54 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "73 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3519,8 +3519,8 @@
         "condition": "dry",
         "conditionLabel": "Clear / dry",
         "rain14": 7.6,
-        "rainForecast7": 7.7,
-        "minForecast7": 15,
+        "rainForecast7": 6.4,
+        "minForecast7": 14.8,
         "alerts": []
       },
       {
@@ -3542,8 +3542,8 @@
         "condition": "wet",
         "conditionLabel": "Wet",
         "rain14": 39.3,
-        "rainForecast7": 8.6,
-        "minForecast7": 10.1,
+        "rainForecast7": 7.8,
+        "minForecast7": 10.7,
         "alerts": []
       },
       {
@@ -3565,13 +3565,13 @@
         "condition": "very-wet",
         "conditionLabel": "Very wet",
         "rain14": 219.5,
-        "rainForecast7": 93.8,
-        "minForecast7": 20.8,
+        "rainForecast7": 102.4,
+        "minForecast7": 20.5,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "94 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "102 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3586,21 +3586,21 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-31T13:45:32.891Z",
+      "fetchedAt": "2026-12-31T23:50:23.911Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "The world’s most complex tax system is going to get simpler. Just not yet",
-          "summary": "Overhaul of Brazil’s labyrinthine consumption levies due to be implemented in earnest from 2027",
-          "url": "https://www.ft.com/content/89cc64cd-8352-4186-a030-621b1ac00e61?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
+          "title": "Lula excludes former environment minister from new cabinet",
+          "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+          "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Brazil",
-          "published": "Thu, 31 Dec 2026 05:00:27 GMT"
+          "published": "Thu, 31 Dec 2026 20:56:00 +0000"
         },
         {
-          "title": "Vietnam gears up for 2027 New Year celebrations",
-          "summary": "Crowds began flocking to public squares and pedestrian streets in Hanoi, Ho Chi Minh City and other urban centers early Thursday evening to welcome 2027 with countdown events and fireworks.",
-          "url": "https://e.vnexpress.net/evolution/news/vietnam-gears-up-for-2027-new-year-celebrations-5162367.html",
+          "title": "Fireworks light up Vietnam as millions welcome 2027",
+          "summary": "Fireworks illuminated the skies across Vietnam as millions of people counted down to midnight, exchanged wishes for peace and looked forward to the year ahead with hope.",
+          "url": "https://e.vnexpress.net/evolution/news/fireworks-light-up-vietnam-as-millions-welcome-2027-5162367.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
           "published": "Thu, 31 Dec 2026 19:22:35 +0700"
@@ -3614,36 +3614,36 @@
           "published": "Wed, 30 Dec 2026 13:03:53 +0700"
         },
         {
-          "title": "Could bacteria found on a mango tree help clean up air pollution?",
-          "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is…",
-          "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
-          "publisher": "The Guardian",
+          "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+          "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+          "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Colombia",
-          "published": "Mon, 21 Dec 2026 12:00:34 GMT"
+          "published": "Thu, 31 Dec 2026 20:34:16 +0000"
         },
         {
-          "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-          "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate…",
-          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-          "publisher": "The Guardian",
+          "title": "2026 in review: Wars, elections and the year’s biggest stories",
+          "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Thu, 31 Dec 2026 11:00:49 GMT"
+          "published": "Thu, 31 Dec 2026 17:06:28 +0000"
         },
         {
-          "title": "We can be heroes: the inspiring people we met around the world in 2026",
-          "summary": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan…",
-          "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
-          "publisher": "The Guardian",
+          "title": "Could the war in Sudan spread beyond its borders?",
+          "summary": "Tensions between Khartoum and Addis Ababa are surging.",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "East Africa",
-          "published": "Fri, 25 Dec 2026 13:00:53 GMT"
+          "published": "Thu, 31 Dec 2026 19:24:50 +0000"
         },
         {
-          "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-          "summary": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The…",
-          "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-          "publisher": "The Guardian",
+          "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+          "summary": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+          "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+          "publisher": "Al Jazeera",
           "region": "Brazil",
-          "published": "Wed, 30 Dec 2026 15:43:44 GMT"
+          "published": "Thu, 31 Dec 2026 16:58:52 +0000"
         },
         {
           "title": "Hanoi, Ho Chi Minh City gateways jammed on last working day of 2026",
@@ -3662,36 +3662,36 @@
           "published": "Sun, 27 Dec 2026 14:41:33 GMT"
         },
         {
-          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president…",
-          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+          "title": "Could bacteria found on a mango tree help clean up air pollution?",
+          "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is…",
+          "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
           "publisher": "The Guardian",
           "region": "Colombia",
-          "published": "Mon, 14 Dec 2026 14:34:54 GMT"
+          "published": "Mon, 21 Dec 2026 12:00:34 GMT"
         },
         {
-          "title": "Guatemala receives final US deportees as 73,000 return in 2026",
-          "summary": "Guatemala receives final US deportees as 73,000 return in 2026",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+          "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+          "summary": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
           "publisher": "Al Jazeera",
           "region": "South & Central America",
-          "published": "Thu, 31 Dec 2026 09:14:17 +0000"
+          "published": "Thu, 31 Dec 2026 16:33:09 +0000"
         },
         {
-          "title": "The Nairobi roundabout home to 50 churches",
-          "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&amp;at_campaign=rss",
-          "publisher": "BBC News",
-          "region": "East Africa",
-          "published": "Fri, 25 Dec 2026 00:09:13 GMT"
-        },
-        {
-          "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-          "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s…",
-          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+          "title": "We can be heroes: the inspiring people we met around the world in 2026",
+          "summary": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan…",
+          "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
           "publisher": "The Guardian",
+          "region": "East Africa",
+          "published": "Fri, 25 Dec 2026 13:00:53 GMT"
+        },
+        {
+          "title": "The world’s most complex tax system is going to get simpler. Just not yet",
+          "summary": "Overhaul of Brazil’s labyrinthine consumption levies due to be implemented in earnest from 2027",
+          "url": "https://www.ft.com/content/89cc64cd-8352-4186-a030-621b1ac00e61?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "Brazil",
-          "published": "Mon, 28 Dec 2026 18:00:26 GMT"
+          "published": "Thu, 31 Dec 2026 05:00:27 GMT"
         },
         {
           "title": "Over 1.2 billion HD Securities shares begin trading on HoSE",
@@ -3704,18 +3704,32 @@
       ],
       "totalTagged": 102,
       "feedsQueried": 14,
-      "errors": [],
+      "errors": [
+        {
+          "feed": "The Guardian / Americas",
+          "error": "HTTP 403 for https://www.theguardian.com/world/americas/rss"
+        }
+      ],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-31T13:45:31.263Z",
+      "fetchedAt": "2026-12-31T23:50:22.885Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
         "Fresh Cup"
       ],
       "items": [
+        {
+          "headline": "As EUDR Takes Effect, Coffee Producers Face Uneven Prospects",
+          "summary": "After two years of delays, Europe’s landmark anti-deforestation law began applying yesterday, with potentially far-reaching implications for global coffee producers and buyers — including in the United States. The European...",
+          "url": "https://dailycoffeenews.com/2026/12/31/as-eudr-takes-effect-coffee-producers-face-uneven-prospects/",
+          "publisher": "Daily Coffee News",
+          "published": "Thu, 31 Dec 2026 15:01:34 +0000",
+          "date": "Thu, 31 Dec",
+          "section": "Top stories of the week"
+        },
         {
           "headline": "Design Details: A Sea of Light at Demer Coffee Roasters in Busan",
           "summary": "Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior design, packaging design or branding. If you are a...",
@@ -3750,7 +3764,7 @@
           "publisher": "Fresh Cup",
           "published": "Wed, 30 Dec 2026 13:00:00 +0000",
           "date": "Wed, 30 Dec",
-          "section": "Top stories of the week"
+          "section": "Roasting & retail"
         },
         {
           "headline": "2026 in Review: Coffee Accessories Go Beyond the Brew",
@@ -3805,15 +3819,6 @@
           "published": "Mon, 28 Dec 2026 13:30:12 +0000",
           "date": "Mon, 28 Dec",
           "section": "Roasting & retail"
-        },
-        {
-          "headline": "2026 in Review: The Art of the Coffee Space",
-          "summary": "One of the joys of editing our ongoing Design Details series is discovering how differently coffee professionals and architects might describe the very same room. For coffee people, it might...",
-          "url": "https://dailycoffeenews.com/2026/12/28/2026-in-review-the-art-of-the-coffee-space/",
-          "publisher": "Daily Coffee News",
-          "published": "Mon, 28 Dec 2026 13:29:40 +0000",
-          "date": "Mon, 28 Dec",
-          "section": "Roasting & retail"
         }
       ],
       "errors": [
@@ -3825,13 +3830,13 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-31T13:45:30.411Z",
+      "fetchedAt": "2026-12-31T23:50:21.766Z",
       "article": {
-        "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
-        "summary": "No single issue loomed larger over the global green coffee trade in 2026 than the European Union Deforestation Regulation (EUDR). Following years of debate, lobbying, delays and considerable investment in...",
-        "url": "https://dailycoffeenews.com/2026/12/29/2026-in-review-new-rules-old-problems-in-green-coffee/",
+        "title": "As EUDR Takes Effect, Coffee Producers Face Uneven Prospects",
+        "summary": "After two years of delays, Europe’s landmark anti-deforestation law began applying yesterday, with potentially far-reaching implications for global coffee producers and buyers — including in the United States. The European...",
+        "url": "https://dailycoffeenews.com/2026/12/31/as-eudr-takes-effect-coffee-producers-face-uneven-prospects/",
         "publisher": "Daily Coffee News",
-        "published": "Tue, 29 Dec 2026 13:48:45 +0000"
+        "published": "Thu, 31 Dec 2026 15:01:34 +0000"
       },
       "considered": 10
     }
@@ -4153,38 +4158,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 196
+      "ms": 195
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 234
-    },
-    {
-      "source": "weekly-recap",
-      "ok": true,
-      "ms": 1089
+      "ms": 243
     },
     {
       "source": "fx",
       "ok": true,
-      "ms": 1122
+      "ms": 1158
     },
     {
-      "source": "ico-report",
-      "ok": false,
-      "ms": 1576,
-      "error": "Table 5 (certified stocks) not found"
+      "source": "weekly-recap",
+      "ok": true,
+      "ms": 1365
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 2181
+      "ms": 2058
     },
     {
       "source": "origin-wire",
       "ok": true,
-      "ms": 2721
+      "ms": 2394
+    },
+    {
+      "source": "ico-report",
+      "ok": false,
+      "ms": 3015,
+      "error": "Table 5 (certified stocks) not found"
     }
   ]
 }

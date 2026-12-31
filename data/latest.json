@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:54:51.369Z",
+  "generatedAt": "2026-12-31T13:45:32.893Z",
   "schema": 5,
   "schedule": {
     "slotsUtc": [
@@ -26,8 +26,8 @@
       "frontMonth": {
         "code": "KCH27",
         "label": "Mar 2027",
-        "close": 283.6,
-        "volume": 9614
+        "close": 281.75,
+        "volume": 2503
       },
       "rolled": false,
       "mostActive": "KCH27",
@@ -35,60 +35,52 @@
         {
           "code": "KCH27",
           "label": "Mar 2027",
-          "close": 283.6,
-          "volume": 9614
+          "close": 281.75,
+          "volume": 2503
         },
         {
           "code": "KCK27",
           "label": "May 2027",
-          "close": 275.35,
-          "volume": 4498
+          "close": 273.9,
+          "volume": 814
         },
         {
           "code": "KCN27",
           "label": "Jul 2027",
-          "close": 268.65,
-          "volume": 2342
+          "close": 268.15,
+          "volume": 288
         },
         {
           "code": "KCU27",
           "label": "Sep 2027",
-          "close": 262,
-          "volume": 1339
+          "close": 261.2,
+          "volume": 136
         },
         {
           "code": "KCZ27",
           "label": "Dec 2027",
-          "close": 256,
-          "volume": 178
+          "close": 255,
+          "volume": 49
         },
         {
           "code": "KCH28",
           "label": "Mar 2028",
-          "close": 251.1,
-          "volume": 60
+          "close": 250,
+          "volume": 8
         }
       ],
       "quote": {
-        "last": 275.35,
-        "open": 275.29998779296875,
-        "high": 275.3999938964844,
-        "low": 270.6499938964844,
-        "previousClose": 274.3999938964844,
-        "change": 0.95,
-        "changePct": 0.346,
-        "volume": 4498,
-        "asOf": "2026-12-30T18:29:55.000Z"
+        "last": 273.55,
+        "open": 275.6499938964844,
+        "high": 276.54998779296875,
+        "low": 273,
+        "previousClose": 275.25,
+        "change": -1.7,
+        "changePct": -0.618,
+        "volume": 778,
+        "asOf": "2026-12-31T13:23:41.000Z"
       },
       "bars": [
-        {
-          "date": "2025-09-23",
-          "open": 291.20001220703125,
-          "high": 291.20001220703125,
-          "low": 291.20001220703125,
-          "close": 281.25,
-          "volume": 86
-        },
         {
           "date": "2025-09-24",
           "open": 283.1000061035156,
@@ -2631,22 +2623,30 @@
           "high": 281.8999938964844,
           "low": 273.20001220703125,
           "close": 274.3999938964844,
-          "volume": 4503
+          "volume": 5506
         },
         {
           "date": "2026-12-30",
           "open": 275.29998779296875,
           "high": 275.3999938964844,
           "low": 270.6499938964844,
-          "close": 275.3500061035156,
-          "volume": 4498
+          "close": 275.25,
+          "volume": 5506
+        },
+        {
+          "date": "2026-12-31",
+          "open": 275.6499938964844,
+          "high": 276.54998779296875,
+          "low": 273,
+          "close": 273.54998779296875,
+          "volume": 778
         }
       ],
       "crossCheck": {
-        "tradingView": 275.35,
-        "yahoo": 275.35,
-        "diff": 0,
-        "diffPct": 0,
+        "tradingView": 273.9,
+        "yahoo": 273.55,
+        "diff": 0.35,
+        "diffPct": 0.128,
         "agree": true
       },
       "sources": [
@@ -2663,16 +2663,16 @@
       ],
       "technicals": {
         "observations": 504,
-        "sma20": 270.2900024414063,
-        "sma50": 270.842001953125,
-        "sma200": 274.2432495880127,
-        "rsi14": 53.382387570102665,
+        "sma20": 270.9125015258789,
+        "sma50": 270.4250018310547,
+        "sma200": 274.27749946594236,
+        "rsi14": 51.594175357782014,
         "macd": {
-          "line": 2.921178493780758,
-          "signal": 1.8002139003307907,
-          "histogram": 1.1209645934499672
+          "line": 2.594653583473189,
+          "signal": 1.9578254057804947,
+          "histogram": 0.6368281776926943
         },
-        "atr14": 8.050268190346213,
+        "atr14": 7.728819590533537,
         "donchian20": {
           "high": 287.29998779296875,
           "low": 257.45001220703125,
@@ -2695,16 +2695,16 @@
           ],
           "resistance": [
             {
+              "price": 273.8500061035156,
+              "date": "2026-05-05"
+            },
+            {
+              "price": 274.29998779296875,
+              "date": "2026-11-27"
+            },
+            {
               "price": 277.1499938964844,
               "date": "2026-11-17"
-            },
-            {
-              "price": 278.29998779296875,
-              "date": "2026-03-26"
-            },
-            {
-              "price": 280,
-              "date": "2026-03-09"
             }
           ]
         },
@@ -3230,7 +3230,7 @@
     "ptax": {
       "buy": 5.6762,
       "sell": 5.6768,
-      "quotedAt": "2026-12-30 13:03:42.590059"
+      "quotedAt": "2026-12-31 10:03:51.686719"
     },
     "sources": [
       {
@@ -3246,7 +3246,7 @@
     ]
   },
   "weather": {
-    "fetchedAt": "2026-12-30T23:54:49.602Z",
+    "fetchedAt": "2026-12-31T13:45:30.365Z",
     "thresholds": {
       "frostC": 4,
       "heavyRainMm": 50,
@@ -3271,20 +3271,26 @@
         "lat": -21.55,
         "lon": -45.43,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 33.3,
-          "tMin": 20.4,
+          "date": "2026-12-30",
+          "tMax": 33.4,
+          "tMin": 19.9,
           "rain": 0,
           "code": 0,
-          "cloud": 1,
+          "cloud": 0,
           "observed": true
         },
         "condition": "dry",
         "conditionLabel": "Clear / dry",
-        "rain14": 46.7,
-        "rainForecast7": 27.4,
-        "minForecast7": 19,
-        "alerts": []
+        "rain14": 30.7,
+        "rainForecast7": 62,
+        "minForecast7": 18.9,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "62 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "cerrado",
@@ -3294,20 +3300,26 @@
         "lat": -18.94,
         "lon": -46.99,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 31.8,
-          "tMin": 22,
+          "date": "2026-12-30",
+          "tMax": 31.5,
+          "tMin": 20.9,
           "rain": 0,
-          "code": 1,
-          "cloud": 3,
+          "code": 2,
+          "cloud": 5,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 21.6,
-        "rainForecast7": 42.7,
-        "minForecast7": 18.9,
-        "alerts": []
+        "rain14": 21.1,
+        "rainForecast7": 55,
+        "minForecast7": 18.2,
+        "alerts": [
+          {
+            "type": "wet",
+            "severity": "watch",
+            "text": "55 mm forecast over 7 days — harvest/drying disruption risk."
+          }
+        ]
       },
       {
         "key": "espirito-santo",
@@ -3317,26 +3329,20 @@
         "lat": -19.39,
         "lon": -40.07,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 34.4,
-          "tMin": 24.7,
-          "rain": 0.5,
+          "date": "2026-12-30",
+          "tMax": 32.9,
+          "tMin": 24.9,
+          "rain": 1.3,
           "code": 51,
-          "cloud": 24,
+          "cloud": 14,
           "observed": true
         },
-        "condition": "cloudy",
-        "conditionLabel": "Cloudy",
-        "rain14": 4.9,
-        "rainForecast7": 16,
-        "minForecast7": 23.6,
-        "alerts": [
-          {
-            "type": "dry",
-            "severity": "watch",
-            "text": "Only 5 mm in the past 14 days — moisture stress."
-          }
-        ]
+        "condition": "dry",
+        "conditionLabel": "Clear / dry",
+        "rain14": 5.6,
+        "rainForecast7": 24.6,
+        "minForecast7": 22.9,
+        "alerts": []
       },
       {
         "key": "dak-lak",
@@ -3346,18 +3352,18 @@
         "lat": 12.68,
         "lon": 108.05,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 28.6,
-          "tMin": 17.3,
+          "date": "2026-12-30",
+          "tMax": 28.9,
+          "tMin": 20.3,
           "rain": 0,
           "code": 3,
-          "cloud": 41,
+          "cloud": 72,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
         "rain14": 3.8,
-        "rainForecast7": 0,
+        "rainForecast7": 0.1,
         "minForecast7": 19.4,
         "alerts": [
           {
@@ -3375,19 +3381,19 @@
         "lat": 11.55,
         "lon": 107.81,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 29.2,
-          "tMin": 15.1,
-          "rain": 0,
-          "code": 45,
-          "cloud": 39,
+          "date": "2026-12-30",
+          "tMax": 28.8,
+          "tMin": 15.3,
+          "rain": 1.3,
+          "code": 51,
+          "cloud": 78,
           "observed": true
         },
         "condition": "cloudy",
         "conditionLabel": "Cloudy",
-        "rain14": 8.1,
-        "rainForecast7": 11.5,
-        "minForecast7": 14.9,
+        "rain14": 9.4,
+        "rainForecast7": 7.8,
+        "minForecast7": 15.7,
         "alerts": []
       },
       {
@@ -3398,19 +3404,19 @@
         "lat": 1.85,
         "lon": -76.05,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 28.9,
-          "tMin": 18.2,
-          "rain": 7.3,
-          "code": 81,
-          "cloud": 72,
+          "date": "2026-12-30",
+          "tMax": 27.8,
+          "tMin": 19.6,
+          "rain": 3,
+          "code": 53,
+          "cloud": 80,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 62.2,
-        "rainForecast7": 41.7,
-        "minForecast7": 18.1,
+        "rain14": 64.1,
+        "rainForecast7": 45.7,
+        "minForecast7": 17.9,
         "alerts": []
       },
       {
@@ -3421,19 +3427,19 @@
         "lat": 6.25,
         "lon": -75.56,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 28.4,
-          "tMin": 18.1,
-          "rain": 1,
+          "date": "2026-12-30",
+          "tMax": 28.9,
+          "tMin": 18.9,
+          "rain": 0.5,
           "code": 51,
-          "cloud": 95,
+          "cloud": 84,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 14.9,
-        "rainForecast7": 18.1,
-        "minForecast7": 16.4,
+        "rain14": 15.4,
+        "rainForecast7": 16.4,
+        "minForecast7": 16.6,
         "alerts": []
       },
       {
@@ -3444,24 +3450,24 @@
         "lat": 4.63,
         "lon": 96.85,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 26.3,
-          "tMin": 18.4,
-          "rain": 3.2,
-          "code": 53,
-          "cloud": 89,
+          "date": "2026-12-30",
+          "tMax": 25.7,
+          "tMin": 17.7,
+          "rain": 7.6,
+          "code": 81,
+          "cloud": 88,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 96,
-        "rainForecast7": 59.3,
-        "minForecast7": 17,
+        "rain14": 103.6,
+        "rainForecast7": 60.8,
+        "minForecast7": 17.1,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "59 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "61 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3473,24 +3479,24 @@
         "lat": -5.45,
         "lon": 105.27,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 30.8,
-          "tMin": 26,
-          "rain": 10.7,
+          "date": "2026-12-30",
+          "tMax": 28.7,
+          "tMin": 25.7,
+          "rain": 19.1,
           "code": 81,
-          "cloud": 87,
+          "cloud": 97,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 307.7,
-        "rainForecast7": 76.8,
+        "rain14": 326.8,
+        "rainForecast7": 53.7,
         "minForecast7": 24,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "77 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "54 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       },
@@ -3502,19 +3508,19 @@
         "lat": 7.67,
         "lon": 36.83,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 26.3,
-          "tMin": 15.4,
+          "date": "2026-12-30",
+          "tMax": 26.1,
+          "tMin": 15.1,
           "rain": 0.2,
           "code": 51,
-          "cloud": 49,
+          "cloud": 66,
           "observed": true
         },
         "condition": "dry",
         "conditionLabel": "Clear / dry",
-        "rain14": 7.4,
-        "rainForecast7": 6.3,
-        "minForecast7": 14.3,
+        "rain14": 7.6,
+        "rainForecast7": 7.7,
+        "minForecast7": 15,
         "alerts": []
       },
       {
@@ -3525,19 +3531,19 @@
         "lat": 14.16,
         "lon": -88.02,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 18.4,
-          "tMin": 13.9,
-          "rain": 4.6,
+          "date": "2026-12-30",
+          "tMax": 21.3,
+          "tMin": 13.5,
+          "rain": 2.3,
           "code": 51,
-          "cloud": 100,
+          "cloud": 98,
           "observed": true
         },
         "condition": "wet",
         "conditionLabel": "Wet",
-        "rain14": 42.6,
-        "rainForecast7": 8.8,
-        "minForecast7": 9,
+        "rain14": 39.3,
+        "rainForecast7": 8.6,
+        "minForecast7": 10.1,
         "alerts": []
       },
       {
@@ -3548,24 +3554,24 @@
         "lat": -11.05,
         "lon": -75.33,
         "current": {
-          "date": "2026-12-29",
-          "tMax": 26.7,
-          "tMin": 20.6,
-          "rain": 9.5,
+          "date": "2026-12-30",
+          "tMax": 26.6,
+          "tMin": 21.1,
+          "rain": 4.5,
           "code": 80,
-          "cloud": 99,
+          "cloud": 93,
           "observed": true
         },
         "condition": "very-wet",
         "conditionLabel": "Very wet",
-        "rain14": 223.1,
-        "rainForecast7": 81.9,
-        "minForecast7": 20.6,
+        "rain14": 219.5,
+        "rainForecast7": 93.8,
+        "minForecast7": 20.8,
         "alerts": [
           {
             "type": "wet",
             "severity": "watch",
-            "text": "82 mm forecast over 7 days — harvest/drying disruption risk."
+            "text": "94 mm forecast over 7 days — harvest/drying disruption risk."
           }
         ]
       }
@@ -3580,24 +3586,24 @@
   },
   "news": {
     "originWire": {
-      "fetchedAt": "2026-12-30T23:54:51.360Z",
+      "fetchedAt": "2026-12-31T13:45:32.891Z",
       "lookbackHours": 504,
       "headlines": [
         {
-          "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-          "summary": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The…",
-          "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-          "publisher": "The Guardian",
+          "title": "The world’s most complex tax system is going to get simpler. Just not yet",
+          "summary": "Overhaul of Brazil’s labyrinthine consumption levies due to be implemented in earnest from 2027",
+          "url": "https://www.ft.com/content/89cc64cd-8352-4186-a030-621b1ac00e61?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
           "region": "Brazil",
-          "published": "Wed, 30 Dec 2026 15:43:44 GMT"
+          "published": "Thu, 31 Dec 2026 05:00:27 GMT"
         },
         {
-          "title": "10 developments that shaped Vietnam in 2026",
-          "summary": "In 2026, Vietnam formed a new government, pushed quarterly growth close to 10%, and passed $1 trillion in trade.",
-          "url": "https://e.vnexpress.net/news/news/10-developments-that-shaped-vietnam-in-2026-5161839.html",
+          "title": "Vietnam gears up for 2027 New Year celebrations",
+          "summary": "Crowds began flocking to public squares and pedestrian streets in Hanoi, Ho Chi Minh City and other urban centers early Thursday evening to welcome 2027 with countdown events and fireworks.",
+          "url": "https://e.vnexpress.net/evolution/news/vietnam-gears-up-for-2027-new-year-celebrations-5162367.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Thu, 31 Dec 2026 00:00:00 +0700"
+          "published": "Thu, 31 Dec 2026 19:22:35 +0700"
         },
         {
           "title": "Indonesia to tighten measures against misuse of investor visas",
@@ -3608,44 +3614,44 @@
           "published": "Wed, 30 Dec 2026 13:03:53 +0700"
         },
         {
-          "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-          "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
-          "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Could bacteria found on a mango tree help clean up air pollution?",
+          "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is…",
+          "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
+          "publisher": "The Guardian",
           "region": "Colombia",
-          "published": "Wed, 30 Dec 2026 20:41:40 +0000"
+          "published": "Mon, 21 Dec 2026 12:00:34 GMT"
         },
         {
-          "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-          "summary": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
-          "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+          "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate…",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+          "publisher": "The Guardian",
           "region": "South & Central America",
-          "published": "Wed, 30 Dec 2026 18:56:01 +0000"
+          "published": "Thu, 31 Dec 2026 11:00:49 GMT"
         },
         {
-          "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-          "summary": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "We can be heroes: the inspiring people we met around the world in 2026",
+          "summary": "From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out Edwin Lusichi had planned on being a priest. As a young man, he left his Kenyan…",
+          "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
+          "publisher": "The Guardian",
           "region": "East Africa",
-          "published": "Wed, 30 Dec 2026 21:48:32 +0000"
+          "published": "Fri, 25 Dec 2026 13:00:53 GMT"
         },
         {
-          "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-          "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s…",
-          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+          "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+          "summary": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The…",
+          "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
           "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Mon, 28 Dec 2026 18:00:26 GMT"
+          "published": "Wed, 30 Dec 2026 15:43:44 GMT"
         },
         {
-          "title": "Stavian Industrial Metal named among Vietnam's top 100 brands",
-          "summary": "Stavian Industrial Metal entered the Top 100 at the 2026 Vietnam Gold Star Awards for the first time, recognizing its business performance and competitiveness in the industrial metals sector.",
-          "url": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-100-brands-5161877.html",
+          "title": "Hanoi, Ho Chi Minh City gateways jammed on last working day of 2026",
+          "summary": "Many roads at the gateways to Hanoi and Ho Chi Minh City were jammed on Thursday afternoon as people left the cities for a three-day New Year holiday.",
+          "url": "https://e.vnexpress.net/photo/traffic/hanoi-ho-chi-minh-city-gateways-jammed-on-last-working-day-of-2026-5162424.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 30 Dec 2026 18:30:00 +0700"
+          "published": "Thu, 31 Dec 2026 17:42:46 +0700"
         },
         {
           "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day – video",
@@ -3656,54 +3662,54 @@
           "published": "Sun, 27 Dec 2026 14:41:33 GMT"
         },
         {
-          "title": "Could bacteria found on a mango tree help clean up air pollution?",
-          "summary": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is…",
-          "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
+          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president…",
+          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
           "publisher": "The Guardian",
           "region": "Colombia",
-          "published": "Mon, 21 Dec 2026 12:00:34 GMT"
+          "published": "Mon, 14 Dec 2026 14:34:54 GMT"
         },
         {
-          "title": "‘Who is living there?’ Argentinian film-maker’s passion project reveals Falkland islanders as they are",
-          "summary": "Pablo Aparo spent eight years making The Victors about the inhabitants of the south Atlantic archipelago long claimed by Buenos Aires It was not the review that Pablo Aparo had been hoping for. “They told me I was a British spy,” the Argentinian…",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are",
-          "publisher": "The Guardian",
-          "region": "South & Central America",
-          "published": "Wed, 30 Dec 2026 17:00:27 GMT"
-        },
-        {
-          "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-          "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+          "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+          "summary": "Guatemala receives final US deportees as 73,000 return in 2026",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
           "publisher": "Al Jazeera",
-          "region": "East Africa",
-          "published": "Wed, 30 Dec 2026 19:21:54 +0000"
+          "region": "South & Central America",
+          "published": "Thu, 31 Dec 2026 09:14:17 +0000"
         },
         {
-          "title": "Was 2026 the beginning of a progressive revival? – video",
-          "summary": "In Brazil, Israel, Serbia and the US, pivotal elections in the autumn saw a surge in the success of grassroots activism pushing back against authoritarianism. A few months earlier, Viktor Orbán was ousted as the nationalist leader of Hungary. These fragile…",
-          "url": "https://www.theguardian.com/world/video/2026/dec/23/was-2026-the-beginning-of-a-progressive-revival-video",
+          "title": "The Nairobi roundabout home to 50 churches",
+          "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&amp;at_campaign=rss",
+          "publisher": "BBC News",
+          "region": "East Africa",
+          "published": "Fri, 25 Dec 2026 00:09:13 GMT"
+        },
+        {
+          "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+          "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s…",
+          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
           "publisher": "The Guardian",
           "region": "Brazil",
-          "published": "Sun, 27 Dec 2026 09:11:36 GMT"
+          "published": "Mon, 28 Dec 2026 18:00:26 GMT"
         },
         {
-          "title": "Dollar rises against dong",
-          "summary": "The U.S. dollar strengthened against the Vietnamese dong on Wednesday.",
-          "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5161776.html",
+          "title": "Over 1.2 billion HD Securities shares begin trading on HoSE",
+          "summary": "More than 1.21 billion HD Securities shares debuted on the Ho Chi Minh Stock Exchange (HoSE) on Thursday at a reference price of VND38,900 each, valuing the brokerage at nearly VND47.4 trillion (US$1.8 billion).",
+          "url": "https://e.vnexpress.net/news/business/over-1-2-billion-hd-securities-shares-begin-trading-on-hose-5162330.html",
           "publisher": "VnExpress International",
           "region": "Vietnam",
-          "published": "Wed, 30 Dec 2026 11:26:38 +0700"
+          "published": "Thu, 31 Dec 2026 17:15:00 +0700"
         }
       ],
-      "totalTagged": 101,
+      "totalTagged": 102,
       "feedsQueried": 14,
       "errors": [],
       "note": "General headlines from the growing regions, taken from outlets of record and tagged to a region by the countries and cities they name."
     },
     "roundup": {
       "source": "assembled",
-      "fetchedAt": "2026-12-30T23:54:50.406Z",
+      "fetchedAt": "2026-12-31T13:45:31.263Z",
       "windowDays": 7,
       "publishers": [
         "Daily Coffee News",
@@ -3819,7 +3825,7 @@
       "note": "Assembled from the coffee trade press over the past seven days, ranked by relevance to the physical trade. Headlines and links are each publisher’s own."
     },
     "dailyRead": {
-      "fetchedAt": "2026-12-30T23:54:49.611Z",
+      "fetchedAt": "2026-12-31T13:45:30.411Z",
       "article": {
         "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
         "summary": "No single issue loomed larger over the global green coffee trade in 2026 than the European Union Deforestation Regulation (EUDR). Following years of debate, lobbying, delays and considerable investment in...",
@@ -4147,38 +4153,38 @@
     {
       "source": "weather",
       "ok": true,
-      "ms": 242
+      "ms": 196
     },
     {
       "source": "daily-read",
       "ok": true,
-      "ms": 243
-    },
-    {
-      "source": "fx",
-      "ok": true,
-      "ms": 678
+      "ms": 234
     },
     {
       "source": "weekly-recap",
       "ok": true,
-      "ms": 1041
+      "ms": 1089
+    },
+    {
+      "source": "fx",
+      "ok": true,
+      "ms": 1122
     },
     {
       "source": "ico-report",
       "ok": false,
-      "ms": 1799,
+      "ms": 1576,
       "error": "Table 5 (certified stocks) not found"
-    },
-    {
-      "source": "origin-wire",
-      "ok": true,
-      "ms": 1999
     },
     {
       "source": "arabica-futures",
       "ok": true,
-      "ms": 2067
+      "ms": 2181
+    },
+    {
+      "source": "origin-wire",
+      "ok": true,
+      "ms": 2721
     }
   ]
 }
